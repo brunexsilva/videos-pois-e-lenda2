@@ -57,4 +57,4 @@ const SEG=[
 const FIM=27.5;
 window.draw=(t,cap=true)=>{T=t;let k=0;SEG.forEach((q,i)=>{if(t>=q[0])k=i});g.setTransform(1,0,0,1,0,0);const one=i=>{const q=SEG[i],en=SEG[i+1]?.[0]??FIM,z=1+.02*(t-q[0])/(en-q[0]);g.save();g.translate(540,960);g.scale(z,z);g.translate(-540,-960);q[1](t-q[0]);g.restore()};
  const u=k?P(t,SEG[k][0],.3):1;if(u<1){one(k-1);const y=lerp(H+60,0,io(u)),e=[];for(let i=0;i<=22;i++)e.push([i*52-20,y-30-(i%2)*22-rnd(i+k)*18]);e.push([1130,H+40],[-40,H+40]);if(y<H+50){g.save();sh(40,-14,.55);path(e);g.fillStyle=K.white;g.fill();g.restore();g.save();path(e.map(([a,b],i)=>i<23?[a,b+16]:[a,b]));g.clip();g.translate(0,Math.max(0,y*.35));one(k);g.restore()}}else one(k);
- if(t>26.4){g.globalAlpha=P(t,26.4,.2);txt('Voz: elevenlabs.io',540,1500,46,K.cream);g.globalAlpha=1}g.drawImage(N,0,0);if(cap)caps(t)};
+g.drawImage(N,0,0);if(cap)caps(t)};
