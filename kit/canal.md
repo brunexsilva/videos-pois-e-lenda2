@@ -35,14 +35,16 @@ Não há estilo fixo. Siga `variedade.md`. Comum a todos: 1080x1920, legenda leg
 O mascote e as cores do canal ficam só na foto e na capa do canal.
 
 ## Voz
-- Troque a cada vídeo, conforme `variedade.md`. Modelo `eleven_v4`, `generations_count: 1`.
-- Texto entre 220 e 400 caracteres, com média de 300 por vídeo no mês, para os créditos durarem.
+- Troque a cada vídeo, conforme `variedade.md`.
+- **Conta grátis do ElevenLabs (tier "free"): não use.** Ela exige o nome da empresa no título, e o dono do canal não quer crédito de marca nos vídeos; também proíbe uso comercial.
+- **Padrão:** vozes gratuitas de `ferramentas/voz_local.py`. São 13, sem crédito de marca e com uso comercial permitido. A licença da Supertonic pede avisar que a fala é gerada por máquina: ponha "Narração com voz de IA." na descrição.
+- **Se `account_get_usage` mostrar plano pago:** use o ElevenLabs, com as vozes da tabela abaixo, e deixe de fora o nome da empresa.
 - `creative_get_flow_run_status` traz `media[].url` (baixar com `curl`) e `media[].words` (tempo de cada palavra; ignore as marcas entre colchetes).
-- Plano grátis: "Voz: elevenlabs.io" na tela, no fim, e na descrição, e sem monetização. Uma conta só.
-- Geração que falhou: confira o saldo antes de repetir. Sem créditos: pare e avise.
+- Geração paga que falhou: confira o saldo antes de repetir.
+- Confira a transcrição. Se uma palavra sair errada, mude o texto, a pontuação ou a velocidade daquela frase.
 
 ## Título e descrição
-Varie o formato do título (pergunta, afirmação surpreendente, cena). A descrição tem uma frase própria do vídeo, as fontes, uma pergunta diferente a cada dia e o crédito da voz.
+Varie o formato do título (pergunta, afirmação surpreendente, cena). A descrição tem uma frase própria do vídeo, as fontes, uma pergunta diferente a cada dia e "Narração com voz de IA.".
 
 ## Já publicados
 A lista fica em `publicados.md`. Não repita assunto.

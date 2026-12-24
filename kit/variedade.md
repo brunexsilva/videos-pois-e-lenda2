@@ -41,7 +41,11 @@ detetive; tribunal; fase de jogo; telejornal de época; carta de alguém do pass
 
 O veredito nem sempre vem no fim, nem sempre é "lenda", e a palavra muda conforme a forma de contar.
 
-## Vozes (ElevenLabs, eleven_v4)
+## Vozes gratuitas (padrão)
+Femininas: st0, st1 (viva), st2 (grave), st3 (rápida), st4, pf_dora. Masculinas: st5 (expressiva), st6 (grave), st7 (rápida), st8, st9 (mais grave), pm_alex, pm_santa.
+Mude também a velocidade (0,9 a 1,15) e o jeito de escrever a fala. Dois personagens conversando, com duas vozes, dão muita vida.
+
+## Vozes do ElevenLabs (só com plano pago, modelo eleven_v4, generations_count 1)
 | Voz | voice_id | Combina com |
 |---|---|---|
 | Ana Dias | MZxV5lN3cv7hi1376O0m | jornal, documentário |

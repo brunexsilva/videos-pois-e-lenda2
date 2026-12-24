@@ -9,5 +9,5 @@
 O principal suspeito é o refrigerante, mas os desenhos do século 19 contam outra história. Você acertou o culpado antes do fim da fase?
 
 Fontes: The Coca-Cola Company, The Ferret Fact Service, Public Domain Review.
-Voz: elevenlabs.io
+Narração com voz de IA.
 #shorts #natal #curiosidades

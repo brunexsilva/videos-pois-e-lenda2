@@ -1,6 +1,9 @@
 import numpy as np,soundfile as sf
-sr=44100;D=26.2;N=int(D*sr);R=np.random.default_rng(5);mu=np.zeros(N+sr);fx=np.zeros(N+sr)
+sr=44100;D=24.2;N=int(D*sr);R=np.random.default_rng(5);mu=np.zeros(N+sr);fx=np.zeros(N+sr)
+X=np.array([[0, 0], [0.08, 0.08], [3.803, 3.8], [4.123, 4.0], [6.245, 6.4], [6.345, 6.48], [9.034, 9.0], [9.384, 9.16], [10.271, 10.4], [10.471, 10.44], [10.969, 11.44], [11.269, 11.56], [12.322, 12.96], [12.522, 13.08], [14.127, 15.0], [14.427, 15.28], [15.492, 16.48], [15.612, 16.52], [17.504, 19.04], [17.854, 19.08], [18.749, 20.16], [18.969, 20.2], [20.558, 22.4], [20.908, 22.52], [21.999, 23.84], [22.219, 23.88], [22.909, 24.72], [24.2, 26.2]])
+wp=lambda t:np.interp(t,X[:,0],X[:,1])
 def add(b,x,t,v):
+    if b is fx: t=np.interp(t,X[:,1],X[:,0])
     i=int(t*sr);n=min(len(x),len(b)-i);b[i:i+n]+=x[:n]*v
 f=lambda m:440*2**((m-69)/12)
 def sq(m,d,duty=.5,dec=6):
@@ -13,7 +16,7 @@ P={'A':[(57,[69,72,76]),(53,[69,72,77]),(48,[67,72,76]),(55,[67,71,74])],'B':[(4
 mel={'A':[81,0,79,76,0,74,76,0],'B':[69,0,0,70,0,0,69,68],'C':[84,0,83,84,88,0,86,84]}
 t=0;i=0
 while t<D-1.4:
-    s='A' if t<3.9 else 'B' if t<11.4 else None if t<13 else 'A' if t<22.4 else 'C'
+    u=wp(t);s='A' if u<3.9 else 'B' if u<11.4 else None if u<13 else 'A' if u<22.4 else 'C'
     if s:
         ba,ch=P[s][(i//8)%4];k=i%8
         add(mu,tri(ba-12 if k%4==0 else ba,b*.9),t,.5)

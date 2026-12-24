@@ -5,7 +5,7 @@
 3. **Fatos:** confirme em pelo menos duas fontes confiáveis e independentes, abertas de verdade. Se elas divergirem no ponto central, escolha outra pauta. Fale só o que as fontes sustentam ("não há prova" é diferente de "é falso").
 4. **Combinação do dia:** leia `variedade.md` e defina estilo, voz, forma de contar, protagonista e trilha. Escreva a escolha antes de começar e confira contra `publicados.md`.
 5. **Roteiro:** 220 a 400 caracteres, na forma de contar escolhida. Evite palavras que emendam e mudam o sentido ("não há prova" soa como "não aprova").
-6. **Voz:** uma geração. Baixe em `voz.mp3`.
+6. **Voz:** siga a seção Voz de `canal.md`. O resultado fica em `voz.mp3`, com os tempos de cada fala.
 7. **Cenas:** escreva o código do estilo do zero, em uma página com `window.draw(t)`, `window.ready` e a tela em `C`. 6 a 8 cenas, cada batida presa ao tempo da palavra. Letras: `npm i @fontsource/NOME`. Teste com `python3 gravar.py q 1.2 5 9 ...` e olhe um quadro de cada cena. Corrija texto cortado, sobreposição, acento errado e rosto coberto.
 8. **Som:** componha a trilha e os efeitos do zero em Python, no gênero escolhido, gerando `trilha.wav` e `efeitos.wav`. Veja `ferramentas/som.py` e `exemplos/videogame/som8.py` só como referência técnica. Em `montar.sh`, troque a linha do som pelo seu arquivo.
 9. **Montagem:** `bash montar.sh saida.mp4 DURACAO`. Duração = fim da voz + 1,2 s.
