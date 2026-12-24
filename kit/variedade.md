@@ -5,8 +5,8 @@ O YouTube não monetiza conteúdo repetitivo, produzido em massa ou feito com mo
 ## Antes de criar
 Leia `publicados.md` e escolha uma combinação que respeite tudo isto:
 - **Estilo visual:** não usado nos últimos 10 vídeos.
-- **Voz:** não usada nos últimos 7. Alterne também homem e mulher.
-- **Forma de contar:** não usada nos últimos 6.
+- **Voz:** não usada nos últimos 7. No mesmo dia, uma feminina e uma masculina.
+- **Forma de contar:** não usada nos últimos 8.
 - **Protagonista:** novo sempre. Nunca reaproveite personagem.
 - **Trilha:** gênero e andamento não usados nos últimos 5. Componha do zero.
 - **Legenda, transição, abertura e final:** próprios do estilo. Nada de "Te contaram que..." e carimbo em todo vídeo.

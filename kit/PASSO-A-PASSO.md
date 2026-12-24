@@ -10,6 +10,9 @@
 8. **Som:** componha a trilha e os efeitos do zero em Python, no gênero escolhido, gerando `trilha.wav` e `efeitos.wav`. Veja `ferramentas/som.py` e `exemplos/videogame/som8.py` só como referência técnica. Em `montar.sh`, troque a linha do som pelo seu arquivo.
 9. **Montagem:** `bash montar.sh saida.mp4 DURACAO`. Duração = fim da voz + 1,2 s.
 10. **Conferência:** faça o teste final de `variedade.md`, olhe quadros do arquivo final, confirme duração, volume perto de -15 LUFS e nenhuma tela preta.
-11. **Registro:** copie para `videos/AAAA-MM-DD-tema.mp4` e acrescente a linha em `publicados.md`.
+11. **Registro:** copie para `videos/AAAA-MM-DD-tema.mp4`, acrescente a linha em `publicados.md` e crie o arquivo do vídeo em `fila/` (veja `fila/LEIA.md`).
+
+## Os 9 departamentos, em cada vídeo
+Cumpra as nove etapas, uma de cada vez, sem pular: 1 pauta, 2 roteiro, 3 voz, 4 visual, 5 animação, 6 som, 7 montagem, 8 capa (o primeiro segundo tem que funcionar como capa: personagem grande e imagem clara), 9 postagem (título, descrição e fila). Faça um vídeo inteiro antes de começar o outro.
 
 Dependências: `pip install --break-system-packages soundfile scipy numpy`, Playwright com Chromium e ffmpeg.
