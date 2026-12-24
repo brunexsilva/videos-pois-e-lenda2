@@ -10,10 +10,10 @@ Leia este arquivo antes de qualquer etapa. Ele vale mais que as regras gerais do
 
 ## Teste de entrada da pauta
 Só entra pauta que responda "sim" às quatro perguntas:
-1. Dá para começar com "Te contaram que..."?
+1. É uma história que as pessoas repetem como verdade?
 2. Muita gente no Brasil já ouviu isso?
 3. Existe fonte confiável que confirme ou desminta?
-4. Dá para mostrar com desenhos de papel?
+4. Dá para mostrar bem em desenho animado?
 
 O assunto em alta é o **gancho**, não o tema: a data ou a notícia só ajuda a escolher qual crença testar. Notícia sem crença popular por trás fica fora.
 
