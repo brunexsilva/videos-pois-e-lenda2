@@ -1,6 +1,6 @@
 # Vídeos do canal
 
-| Data | Crença | Veredito | Campo | YouTube | Fontes |
-|---|---|---|---|---|---|
-| 2026-12-24 | O panetone nasceu de um erro do Toni | LENDA | comida | knPtBOHfGKQ | Alimentarium, History Today, O Hoje |
-| 2026-12-25 | O Papai Noel é vermelho por causa da Coca-Cola | LENDA | datas | (a preencher) | The Coca-Cola Company, The Ferret, Public Domain Review |
+| Data | Crença | Veredito | Campo | Estilo | Voz | Forma de contar | Protagonista | Trilha | YouTube | Fontes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-24 | O panetone nasceu de um erro do Toni | LENDA | comida | papel recortado | Ana Dias | te contaram que | panetone com rosto | valsa com sininhos | knPtBOHfGKQ | Alimentarium, History Today, O Hoje |
+| 2026-12-25 | O Papai Noel é vermelho por causa da Coca-Cola | LENDA | datas | videogame pixel | Elvis | fase de jogo | detetive em pixel | 8-bit rápido | (a preencher) | The Coca-Cola Company, The Ferret, Public Domain Review |

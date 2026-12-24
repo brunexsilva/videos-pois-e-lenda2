@@ -27,40 +27,22 @@ Escolha pelo que a fonte sustenta, nunca pelo que dá mais graça:
 - **É VERDADE!** — confirmado. Use de vez em quando, para ninguém adivinhar o final.
 - **MEIO A MEIO** — uma parte é verdade; diga qual.
 
-## Formato fixo do roteiro
-1. **Te contaram que...** (até 4 s): a crença, em uma frase.
-2. **A história**: a versão popular, com graça.
-3. **A prova**: o que a fonte mostra.
-4. **A virada**: o fato que ninguém esperava.
-5. **Final leve**: uma frase boa de repetir, sem pedir inscrição toda vez.
-
-Duração: 28 a 50 segundos.
+## Roteiro
+Conte cada vídeo de um jeito, conforme `variedade.md`. O que não muda: gancho nos 3 primeiros segundos, fatos com fonte, uma surpresa, final leve e linguagem falada. Traga sempre uma ideia ou comparação própria, não só o resumo do fato.
 
 ## Visual
-- Papel recortado, com sombra e leve tremida de stop-motion.
-- Cores: vermelho `#9E1F23`, creme `#F7E8CA`, dourado `#E5A93B`, verde `#1F5140`, azul-petróleo `#2E6E74`, tinta `#2B1512`.
-- Letra: Lilita One. IM Fell English só para livros e documentos antigos.
-- **Carimbo** com o veredito em todo vídeo, batendo junto com a palavra falada.
-- **Mascote:** o balão de fala desconfiado. Aparece em pelo menos um momento de cada vídeo.
-- Legenda palavra por palavra, com a palavra falada em amarelo.
-- Títulos na parte de cima, legenda por volta de 78% da altura, nada importante no quinto de baixo.
-
-As peças prontas estão em `modelo/`: copie a pasta para a área de trabalho, escreva as cenas do vídeo e grave com `gravar.py`. Não redesenhe o mascote nem o carimbo.
+Não há estilo fixo. Siga `variedade.md`. Comum a todos: 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logotipo, personagem protegido ou rosto de pessoa real. Evite luz piscando mais de 3 vezes por segundo. Confira se a letra escolhida tem todos os acentos, inclusive em maiúsculas.
+O mascote e as cores do canal ficam só na foto e na capa do canal.
 
 ## Voz
-- **Ana Dias**, do ElevenLabs: `voice_id` `MZxV5lN3cv7hi1376O0m`, modelo `eleven_v4`, `generations_count: 1`.
-- Texto entre 280 e 330 caracteres (cerca de 26 s). Cada caractere gasta 1 crédito.
-- A resposta de `creative_get_flow_run_status`, quando completa, traz `media[].url` (baixar com `curl`) e `media[].words` (início e fim de cada palavra). Use esses tempos na legenda e nas cenas.
-- Plano grátis: o vídeo leva "Voz: elevenlabs.io" na tela, no fim, e na descrição, e não pode ser monetizado. Uma conta só; não reveze contas.
-- Geração que falhou: confira o saldo antes de tentar de novo, porque a chamada repetida cobra outra vez.
-- Sem créditos: não troque de voz nem improvise. Avise o dono do canal.
-
-## Capa do vídeo
-Fundo com raios, o objeto do tema com cara de personagem, a crença em até 5 palavras e o carimbo cobrindo parte do objeto. Não entregue o veredito na capa quando ele for "É VERDADE!" ou "MEIO A MEIO": use "SERÁ?".
+- Troque a cada vídeo, conforme `variedade.md`. Modelo `eleven_v4`, `generations_count: 1`.
+- Texto entre 220 e 400 caracteres, com média de 300 por vídeo no mês, para os créditos durarem.
+- `creative_get_flow_run_status` traz `media[].url` (baixar com `curl`) e `media[].words` (tempo de cada palavra; ignore as marcas entre colchetes).
+- Plano grátis: "Voz: elevenlabs.io" na tela, no fim, e na descrição, e sem monetização. Uma conta só.
+- Geração que falhou: confira o saldo antes de repetir. Sem créditos: pare e avise.
 
 ## Título e descrição
-- Título: a crença em forma de dúvida ou surpresa, sem mentir.
-- Descrição: uma frase, as fontes usadas, a pergunta "Qual versão te contaram?" e o crédito da voz quando for exigido.
+Varie o formato do título (pergunta, afirmação surpreendente, cena). A descrição tem uma frase própria do vídeo, as fontes, uma pergunta diferente a cada dia e o crédito da voz.
 
 ## Já publicados
 A lista fica em `publicados.md`. Não repita assunto.
