@@ -13,6 +13,6 @@
 11. **Registro:** copie para `videos/AAAA-MM-DD-tema.mp4`, acrescente a linha em `publicados.md` e crie o arquivo do vídeo em `fila/` (veja `fila/LEIA.md`).
 
 ## Os 9 departamentos, em cada vídeo
-Cumpra as nove etapas, uma de cada vez, sem pular: 1 pauta, 2 roteiro, 3 voz, 4 visual, 5 animação, 6 som, 7 montagem, 8 capa (o primeiro segundo tem que funcionar como capa: personagem grande e imagem clara), 9 postagem (título, descrição e fila). Faça um vídeo inteiro antes de começar o outro.
+Cumpra as nove etapas, uma de cada vez, sem pular: 1 pauta, 2 roteiro, 3 voz, 4 visual, 5 animação, 6 som, 7 montagem, 8 capa (o primeiro segundo tem que funcionar como capa: personagem grande e imagem clara), 9 postagem (título, descrição e fila).
 
 Dependências: `pip install --break-system-packages soundfile scipy numpy`, Playwright com Chromium e ffmpeg.
