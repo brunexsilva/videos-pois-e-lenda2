@@ -1,0 +1,41 @@
+# Como prender, fazer curtir, compartilhar e inscrever
+
+O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. As técnicas de 1 a 7 vêm do vídeo que ele indicou como principal referência (animação 3D de bloquinhos que ensina retenção); as outras, de estudos de 2026 e da ajuda do YouTube. Siga as técnicas, nunca copie personagem, frase, cenário ou roteiro de outro criador.
+
+## Obrigatório em todo vídeo
+1. **Zero apresentação.** Nada de "oi", "no vídeo de hoje", vinheta ou nome do canal. A pessoa decide em até 3 segundos.
+2. **Primeiro quadro já é a cena mais forte:** personagem grande, com emoção clara, no meio de um problema. Tem que funcionar parado e sem som.
+3. **Quem assiste entra na história:** fale com a pessoa, faça o personagem olhar para ela, pedir ajuda, avisar algo.
+4. **Abra uma pergunta e não responda logo.** Uma caixa fechada, um segredo, um sumiço. Dê uma pista no meio e a resposta só no fim.
+5. **Quando a pessoa parou, piore o problema** ("calma, que piora"). A situação sobe pelo menos duas vezes antes da virada.
+6. **Troque a cena antes de cansar:** lugar, câmera ou tamanho muda a cada 2 a 4 segundos. Um exagero visual engraçado por vídeo.
+7. **Contador na tela** com o que está em jogo (dias, quilômetros, quantos faltam), quando combinar.
+8. **História de verdade:** alguém quer algo, algo atrapalha, há uma virada e um final com emoção (riso, espanto ou ternura). Fato solto não segura.
+9. **Personagem fala em primeira pessoa** ou dois personagens discutem. Humor de situação do dia a dia.
+10. **Legenda:** 1 a 3 palavras por vez, grande, contorno grosso, palavra importante em outra cor, em cima da fala, por volta de y 1330, sem cobrir rosto.
+11. **Som:** efeito em cada ação, trilha que muda com a emoção, meio segundo de silêncio antes da revelação.
+12. **Final:** a última frase paga a promessa e, se der, emenda com a primeira. No máximo UM pedido, ligado à história ("conta aí se você já achou um"). Nada de "curte, comenta, compartilha e se inscreve".
+
+## O que faz cada coisa
+- **Inscrever:** série em partes, com a próxima já marcada; promessa clara do canal.
+- **Compartilhar:** surpresa que dá vontade de contar para alguém; piada com que a pessoa se identifica.
+- **Comentar:** pergunta simples, que qualquer um responde em 3 palavras; escolha entre dois lados.
+- **Rever:** final que emenda no começo; detalhe escondido no cenário.
+
+## Histórias em duas partes
+- Faça uma por semana, em dias seguidos. A parte 1 conta uma história completa com uma virada, e deixa uma pergunta maior aberta. Nunca corte no meio só para obrigar.
+- A parte 2 se entende sozinha nos 3 primeiros segundos.
+- Título com "(Parte 1)" e "(Parte 2)". Na descrição da parte 2, o link da parte 1 (está em `publicados.md`).
+- As duas partes têm o mesmo estilo, personagem e voz. Isso é série, e a regra do YouTube permite.
+
+## Assuntos (canal geral)
+Alterne: história real absurda; bicho com comportamento estranho; "e se..." com resposta científica; objeto do dia a dia que conta a própria vida; mistério resolvido; invenção por acidente; recorde maluco; crença testada; comparação de tamanho; o que tem dentro de alguma coisa. Antes de escolher, faça uma busca pelos Shorts em alta no Brasil e pegue o **formato** ou o **tema** que está subindo, nunca o vídeo.
+
+## Monetização (ajuda do YouTube, política de conteúdo original)
+- **Pode:** série com os mesmos personagens; IA para dar vida a personagens e narrativas criados por você; vídeos em que a maior parte do conteúdo muda.
+- **Não pode:** histórias com o mesmo modelo de enredo; IA genérica com cara de produção em massa; trechos sem história, só para chocar; **animal em perigo repetidamente** ou manipulação emocional; imagem enganosa.
+- Os revisores olham tema principal, mais vistos, mais recentes, títulos, descrições e a seção Sobre. Portanto: título verdadeiro, fonte na descrição e uma ideia própria em cada roteiro.
+- Ninguém pode garantir monetização. Metas para vender anúncio: 1.000 inscritos e 10 milhões de visualizações de Shorts em 90 dias; a partir de 1/2/2027, 20 milhões para quem entrar. Vídeo longo é outro caminho: 4.000 horas em 12 meses, e 8.000 a partir de 1/2/2027.
+
+## Medir (toda semana)
+Compare no próprio canal: `engaged_views`, `average_view_percentage`, curtidas, comentários e inscritos por vídeo. Repita o **tipo** de abertura e de história dos 2 melhores com assunto e visual novos; aposente o que ficou em último duas vezes.

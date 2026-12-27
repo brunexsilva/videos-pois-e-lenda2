@@ -10,7 +10,8 @@ Leia `publicados.md` e escolha uma combinação que respeite tudo isto:
 - **Protagonista:** novo sempre. Nunca reaproveite personagem.
 - **Trilha:** gênero e andamento não usados nos últimos 5. Componha do zero.
 - **Legenda, transição, abertura e final:** próprios do estilo. Nada de "Te contaram que..." e carimbo em todo vídeo.
-- **Duração:** varie entre 20 e 40 s.
+- **Duração:** varie entre 20 e 45 s.
+- **Exceção:** história em duas partes mantém estilo, personagem e voz nas duas.
 
 Escreva o código das cenas do zero para o estilo do dia. Os exemplos mostram a **qualidade** esperada; não copie o desenho, a estrutura nem os textos deles. `ferramentas/` serve só para gravar e montar.
 
@@ -35,6 +36,9 @@ Escreva o código das cenas do zero para o estilo do dia. Os exemplos mostram a 
 | azulejo | painel azul e branco que ganha vida, ladrilho a ladrilho | serifada |
 | bordado | pontos de linha sobre tecido | arredondada |
 | massinha | volumes com luz, marcas de dedo, 12 quadros por segundo | arredondada |
+
+## Estilos em 3D (use em pelo menos metade dos vídeos)
+Preparo em `ferramentas/3d/LEIA.md`. Contam como estilos diferentes: brinquedo brilhante; massinha 3D; facetado de poucos polígonos; bonecos de bloquinho; miniatura vista de cima; neon à noite; mundo de papelão; pelúcia e feltro; comida que fala; espaço e planetas; fundo do mar; corte por dentro das coisas.
 
 ## Formas de contar
 detetive; tribunal; fase de jogo; telejornal de época; carta de alguém do passado; o objeto conta a própria história; três pistas; duelo entre lenda e fato; receita passo a passo; linha do tempo ao contrário; pergunta de criança; documentário de natureza; leilão; anúncio antigo; conversa entre dois objetos.
