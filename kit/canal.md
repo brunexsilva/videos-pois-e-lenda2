@@ -55,10 +55,10 @@ Só 3D. 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logot
 
 ## Voz
 - Troque a cada vídeo, conforme `variedade.md`.
-- **Pedido do dono em 27/12/2026, 21h:** personagem ou narrador que é PESSOA usa voz do ElevenLabs; bicho e objeto continuam com a voz grátis afinada (a do pato fica como está).
+- **Pedido do dono em 27/12/2026, 21h:** TODOS os vídeos produzidos a partir de agora usam voz do ElevenLabs, inclusive bicho e objeto (nesses, afine a voz depois, para ficar engraçada como a do pato que ele aprovou). Os dois vídeos de 28/12 já estão prontos e ficam como estão. Economize crédito: gere uma vez só, com o roteiro já fechado, e use um narrador por vídeo.
 - **Conta grátis do ElevenLabs (tier "free"):** o dono aceitou o crédito SÓ no título. Todo vídeo com qualquer fala do ElevenLabs termina o título com ` | voz: elevenlabs.io` (obrigatório pela regra deles; confira que o título inteiro cabe em 100 caracteres e grave-o já assim no arquivo da fila). Não fale nem escreva o nome dentro do vídeo. Antes de gerar, veja o saldo (10 mil créditos por mês); se não der para o roteiro inteiro, use a voz grátis mais natural, sem afinar, e sem crédito no título. **A conta grátis proíbe uso comercial:** se o canal for monetizado ou o vídeo for propaganda, não use mais a conta grátis.
-- **Bicho, objeto e reserva:** vozes gratuitas de `ferramentas/voz_local.py`. São 13, sem crédito de marca e com uso comercial permitido. A licença da Supertonic pede avisar que a fala é gerada por máquina: ponha "Narração com voz de IA." na descrição.
-- **Se `account_get_usage` mostrar plano pago:** use o ElevenLabs nas pessoas, com as vozes da tabela de `variedade.md`, e deixe de fora o nome da empresa.
+- **Reserva, só quando o crédito não der para o roteiro inteiro:** vozes gratuitas de `ferramentas/voz_local.py`. São 13, sem crédito de marca e com uso comercial permitido. A licença da Supertonic pede avisar que a fala é gerada por máquina: ponha "Narração com voz de IA." na descrição.
+- **Se `account_get_usage` mostrar plano pago:** use o ElevenLabs em todos, com as vozes da tabela de `variedade.md`, e deixe de fora o nome da empresa.
 - `creative_get_flow_run_status` traz `media[].url` (baixar com `curl`) e `media[].words` (tempo de cada palavra; ignore as marcas entre colchetes).
 - Geração paga que falhou: confira o saldo antes de repetir.
 - Confira a transcrição. Se uma palavra sair errada, mude o texto, a pontuação ou a velocidade daquela frase.
