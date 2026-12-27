@@ -37,7 +37,10 @@ Escreva o código das cenas do zero para o estilo do dia. Os exemplos mostram a 
 | bordado | pontos de linha sobre tecido | arredondada |
 | massinha | volumes com luz, marcas de dedo, 12 quadros por segundo | arredondada |
 
-## Estilos em 3D (use em pelo menos metade dos vídeos)
+## Estilos em 3D (use em cerca de 3 de cada 4 vídeos)
+Em 27/12/2026 o dono do canal disse que quer a maioria dos vídeos em 3D. Isso vale sobre qualquer texto que fale em "metade". O vídeo restante de cada 4 usa outro estilo, para o canal não ficar repetitivo e para comparar resultados.
+Dois vídeos 3D seguidos nunca têm o mesmo estilo, personagem, cenário, luz e cores (exceção: as duas partes de uma história).
+Depois de 21 vídeos públicos, compare 3D com os outros em visualizações e tempo médio assistido e ajuste a proporção para o que rende mais.
 Preparo em `ferramentas/3d/LEIA.md`. Contam como estilos diferentes: brinquedo brilhante; massinha 3D; facetado de poucos polígonos; bonecos de bloquinho; miniatura vista de cima; neon à noite; mundo de papelão; pelúcia e feltro; comida que fala; espaço e planetas; fundo do mar; corte por dentro das coisas.
 
 ## Formas de contar
