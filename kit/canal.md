@@ -1,13 +1,13 @@
-# IDENTIDADE DO CANAL: Vixelândia
+# IDENTIDADE DO CANAL: Conto Maluco
 
-**Nome trocado em 27/12/2026, 17h:** já existe um canal chamado "Vixe, que história!". Onde algum texto ou tarefa disser esse nome, leia Vixelândia.
+**Nome escolhido pelo dono em 27/12/2026:** Conto Maluco (@contomaluco3d). Onde algum texto ou tarefa disser "Vixe, Que História!" como nome do canal, leia Conto Maluco. O dono achou "Vixelândia" feio: não usar como nome do canal nem falar esse nome nos vídeos; nas histórias de cidade, dizer só "nessa cidade".
 
 **Mudança pedida pelo dono em 27/12/2026, 9h24. Vale sobre qualquer texto mais antigo, inclusive o das tarefas.** Ele não quer mais lenda, verdade ou curiosidade, nem estilo que não seja 3D ("aquele vídeo do peixe" foi reprovado). Quer **contação de história, inventada, sempre em 3D**. Ele gostou dos patinhos.
 
 O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o YouTube ainda mostrar um nome antigo, o dono ainda não trocou; não cite nome de canal nos vídeos.
 
 ## O canal
-- **Nome:** Vixelândia (a cidade inventada onde as histórias podem acontecer)
+- **Nome:** Conto Maluco
 - **Frase:** Historinhas em 3D todo dia
 - **Promessa:** uma historinha inventada, engraçada e com virada, que dá vontade de ver a próxima.
 - **Tom:** humor primeiro, coração no fim. Nunca tristeza pura.
