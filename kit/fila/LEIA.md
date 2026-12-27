@@ -12,6 +12,9 @@ Um arquivo por vídeo: `AAAA-MM-DD-09h.md` ou `AAAA-MM-DD-19h.md` (sexta: `-16h.
 4. Encontrou `enviando` de uma execução anterior: confira os três lugares; se não estiver em nenhum, volte para `aguardando envio`.
 5. Um vídeo que falhou por uma ferramenta só pode ir pela outra depois de confirmado que não está em nenhum dos três lugares e que o post da primeira não está agendado.
 
+## Reserva antes de produzir
+Quem vai produzir primeiro cria o arquivo do horário na fila com `Situação: produzindo (data e hora de início)`, faz commit e push, e só então começa. Se o push for recusado porque outro chegou antes, puxe de novo e respeite a reserva do outro. Horário reservado ou ocupado não é produzido de novo: se todos os horários de amanhã já têm arquivo, termine com uma linha. Reserva com mais de 4 horas sem vídeo pode ser assumida. Vídeo `produzindo` nunca é enviado; ao terminar, mude para `aguardando envio`.
+
 ## Ordem
 - `Ordem` é um número que só cresce. Envie sempre do menor para o maior, e nunca agende um vídeo para antes de outro de número menor.
 - Pelo menos 5 horas entre dois vídeos, e no máximo 2 por dia.
