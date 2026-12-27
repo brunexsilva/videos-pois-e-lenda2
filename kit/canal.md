@@ -55,9 +55,10 @@ Só 3D. 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logot
 
 ## Voz
 - Troque a cada vídeo, conforme `variedade.md`.
+- **Pedido do dono em 27/12/2026:** personagem ou narrador que é PESSOA usa voz do ElevenLabs; bicho e objeto continuam com a voz grátis afinada, que ele achou engraçada (a do pato fica como está). Isso só vale quando `account_get_usage` mostrar plano pago. Enquanto a conta for "free", use nas pessoas a voz grátis mais natural, sem afinar, e não peça de novo que ele assine.
 - **Conta grátis do ElevenLabs (tier "free"): não use.** Ela exige o nome da empresa no título, e o dono do canal não quer crédito de marca nos vídeos; também proíbe uso comercial.
 - **Padrão:** vozes gratuitas de `ferramentas/voz_local.py`. São 13, sem crédito de marca e com uso comercial permitido. A licença da Supertonic pede avisar que a fala é gerada por máquina: ponha "Narração com voz de IA." na descrição.
-- **Se `account_get_usage` mostrar plano pago:** use o ElevenLabs, com as vozes da tabela abaixo, e deixe de fora o nome da empresa.
+- **Se `account_get_usage` mostrar plano pago:** use o ElevenLabs nas pessoas, com as vozes da tabela de `variedade.md`, e deixe de fora o nome da empresa.
 - `creative_get_flow_run_status` traz `media[].url` (baixar com `curl`) e `media[].words` (tempo de cada palavra; ignore as marcas entre colchetes).
 - Geração paga que falhou: confira o saldo antes de repetir.
 - Confira a transcrição. Se uma palavra sair errada, mude o texto, a pontuação ou a velocidade daquela frase.
