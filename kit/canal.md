@@ -1,34 +1,45 @@
-# IDENTIDADE DO CANAL — Pior Que É Verdade
+# IDENTIDADE DO CANAL: Vixe, Que História!
 
-O canal começou em 24/12/2026 como "Pois é Lenda". Em 27/12/2026 o dono pediu assunto geral, 3D, estilos variados, histórias em duas partes e nome novo. Leia também `atencao.md`: ele manda no roteiro.
+**Mudança pedida pelo dono em 27/12/2026, 9h24. Vale sobre qualquer texto mais antigo, inclusive o das tarefas.** Ele não quer mais lenda, verdade ou curiosidade, nem estilo que não seja 3D ("aquele vídeo do peixe" foi reprovado). Quer **contação de história, inventada, sempre em 3D**. Ele gostou dos patinhos.
+
+O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o YouTube ainda mostrar um nome antigo, o dono ainda não trocou; não cite nome de canal nos vídeos.
 
 ## O canal
-- **Nome:** Pior Que É Verdade (se o YouTube ainda mostrar "Pois é Lenda", o dono ainda não trocou; não cite nenhum nome nos vídeos)
-- **Frase:** Histórias reais que parecem mentira
-- **Promessa:** uma história curta, verdadeira e difícil de acreditar, em animação, com surpresa no fim.
-- **Tom:** divertido, com emoção e ritmo. Nunca debocha de quem acreditou.
+- **Nome:** Vixe, Que História!
+- **Frase:** Historinhas em 3D todo dia
+- **Promessa:** uma historinha inventada, engraçada e com virada, que dá vontade de ver a próxima.
+- **Tom:** humor primeiro, coração no fim. Nunca tristeza pura.
 
-## Teste de entrada da pauta
-Só entra pauta que responda "sim" às cinco perguntas:
-1. Contada em uma frase, dá vontade de dizer "duvido"?
-2. Qualquer brasileiro entende sem conhecer o assunto?
-3. Existe fonte confiável que confirme?
-4. Dá uma história com personagem, problema e virada?
-5. Dá para mostrar bem em animação?
+## Elenco fixo
+- **Socorro**, o pato de banheira amarelo. Todo mundo acha que o nome dele é esse porque, quando foi achado na praia, ele só gritava "socorro!". Medroso, exagerado, coração mole, fala direto com quem assiste. Voz: st7, velocidade perto de 1,05, tom 1,26. Usa crachá.
+- **O sapo verde, o castor vermelho e a tartaruga azul:** moram na banheira.
+- **O Sumido:** patinho com barba de fiapo, passou dois anos no ralo.
+- Casa: a banheira. A série pode sair dela (pia, máquina de lavar, quintal, mochila, praia).
+- Modelo 3D e código: `exemplos/3d-banheira`. Mantenha rosto, cores e voz. O que muda sempre é a história, o lugar, a luz, a câmera e o problema.
 
-O canal é geral: veja os tipos de assunto em `atencao.md`. Não repita o mesmo tipo em dois vídeos seguidos.
+## Programação
+- **Um dos dois vídeos do dia:** episódio do Socorro. Personagem que volta é o que faz alguém se inscrever.
+- **O outro:** historinha avulsa, em 3D, com elenco e mundo novos. Se uma avulsa render muito mais que o normal, vira série também.
+- Cada episódio se entende sozinho.
 
-**Fora:** política e eleições, fé e doutrina religiosa, pessoas vivas acusadas de algo, tragédias recentes, tratamento de doença e remédio. Crença sobre corpo ou alimento só entra com fonte médica ou científica, sem virar conselho de saúde.
+## Teste de entrada da história
+1. Em uma frase, dá para sentir a confusão chegando?
+2. Tem uma regra, proibição ou situação maluca, clara em 3 segundos?
+3. O personagem quer algo e faz besteira por causa disso?
+4. A virada muda o sentido de algo que já apareceu?
+5. A última frase é uma piada ou um susto bom?
+6. A busca no YouTube mostra que a ideia **não** está repetida? (veja `espionagem/2026-12-27-brasil-historinhas.md`)
 
-## Verdade
-Conte só o que a fonte sustenta. Dúvida se diz na fala ("teve gente jurando que..."). Exagero visual e piada podem; número, data e fato, não. Crença popular ainda pode ser tema, com veredito honesto.
+**Fora:** política, religião, pessoa real, marca ou personagem de outros, violência com sangue, morte de criança ou de bicho como isca, autolesão, conteúdo sexual, imitação perigosa (fogo, remédio, tomada, altura). Se citar um fato do mundo real, ele tem que ser verdadeiro.
+
+## Público
+Família em geral, a partir de uns 10 anos, com piada que adulto também pega. Não é canal feito para criança pequena: nada de aula, musiquinha infantil ou "amiguinhos".
 
 ## Roteiro
-Siga `atencao.md`. Fale como gente fala. De 75 a 105 palavras, 30 a 38 segundos (medidas em `agentes/02-roteirista.md`).
+Siga `atencao.md` e `agentes/02-roteirista.md`. 85 a 120 palavras, 32 a 40 segundos.
 
 ## Visual
-Não há estilo fixo. Siga `variedade.md`. Comum a todos: 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logotipo, personagem protegido ou rosto de pessoa real. Evite luz piscando mais de 3 vezes por segundo. Confira se a letra escolhida tem todos os acentos, inclusive em maiúsculas.
-O mascote e as cores do canal ficam só na foto e na capa do canal.
+Só 3D. 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logotipo ou personagem protegido. Evite luz piscando mais de 3 vezes por segundo.
 
 ## Voz
 - Troque a cada vídeo, conforme `variedade.md`.
@@ -40,7 +51,7 @@ O mascote e as cores do canal ficam só na foto e na capa do canal.
 - Confira a transcrição. Se uma palavra sair errada, mude o texto, a pontuação ou a velocidade daquela frase.
 
 ## Título e descrição
-Varie o formato do título (pergunta, afirmação surpreendente, cena). A descrição tem uma frase própria do vídeo, as fontes, uma pergunta diferente a cada dia e "Narração com voz de IA.".
+Título conta a situação maluca e para antes da virada, com 1 ou 2 palavras em maiúscula e até 1 emoji. Ex.: "É PROIBIDO puxar a tampa desta banheira". Descrição: uma frase, uma pergunta fácil, "História inventada. Narração com voz de IA." e até 3 hashtags (#shorts #historia #animacao3d).
 
 ## Já publicados
-A lista fica em `publicados.md`. Não repita assunto.
+A lista fica em `publicados.md`. Não repita ideia.

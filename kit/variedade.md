@@ -1,52 +1,21 @@
-# Variedade: a regra mais importante do canal
+# Variedade
 
-O YouTube não monetiza conteúdo repetitivo, produzido em massa ou feito com modelo genérico. O dono do canal pediu: estilo diferente, bonequinho diferente e voz diferente em **todos** os vídeos. Trocar cor ou nome não conta.
+O YouTube não monetiza conteúdo repetitivo ou de modelo pronto. O canal é 100% em 3D e tem elenco que volta, e a própria regra do YouTube aceita série com os mesmos personagens. O que não pode é a mesma história com outra roupa.
 
-## Antes de criar
-Leia `publicados.md` e escolha uma combinação que respeite tudo isto:
-- **Estilo visual:** não usado nos últimos 10 vídeos.
-- **Voz:** não usada nos últimos 7. No mesmo dia, uma feminina e uma masculina.
-- **Forma de contar:** não usada nos últimos 8.
-- **Protagonista:** novo sempre. Nunca reaproveite personagem.
-- **Trilha:** gênero e andamento não usados nos últimos 5. Componha do zero.
-- **Legenda, transição, abertura e final:** próprios do estilo. Nada de "Te contaram que..." e carimbo em todo vídeo.
-- **Duração:** em geral 30 a 38 s; fuja disso só quando a história pedir.
-- **Exceção:** história em duas partes mantém estilo, personagem e voz nas duas.
+## Em cada vídeo muda
+- **Problema, virada e final.** Nunca o mesmo esqueleto dos 3 últimos.
+- **Lugar, luz e paleta** em relação aos 4 últimos.
+- **Forma de contar, abertura e trilha** em relação aos 4 últimos.
+- **Nas avulsas:** elenco, voz e visual 3D novos.
+- **Nos episódios do Socorro:** rosto e voz iguais, todo o resto novo.
 
-Escreva o código das cenas do zero para o estilo do dia. Os exemplos mostram a **qualidade** esperada; não copie o desenho, a estrutura nem os textos deles. `ferramentas/` serve só para gravar e montar.
+**Teste final:** ponha 4 quadros ao lado dos 3 últimos vídeos. Dá para saber em um segundo que é outra história?
 
-**Teste final:** ponha 4 quadros do vídeo novo ao lado de quadros dos 3 últimos vídeos (baixe os arquivos de `videos/`). Se alguém pudesse achar que são do mesmo modelo, refaça.
-
-## Estilos visuais (invente outros quando puder)
-| Estilo | Como fazer | Letra |
-|---|---|---|
-| papel recortado | camadas com sombra | Lilita One |
-| videogame pixel | tela de 216x384 ampliada sem suavizar | Press Start 2P |
-| quadro-negro | traço de giz irregular que se desenha | Gochi Hand |
-| quadrinhos | contorno grosso, retícula de pontos, balões, quadros | Bangers |
-| jornal antigo | preto e branco, colagem, recortes, tinta falhada | Special Elite |
-| néon anos 80 | linhas brilhantes, grade em perspectiva, noite | Monoton e Oswald |
-| linha contínua | um traço só em fundo claro, cor em um único objeto | Fredoka fina |
-| teatro de sombras | silhuetas, luz quente, cortina, varetas | serifada |
-| planta técnica | fundo azul, cotas, setas, vista explodida | condensada |
-| isométrico | cubos e cenários em 3D simples girando | geométrica |
-| aquarela | manchas que se espalham, bordas molhadas | manuscrita |
-| cartaz geométrico | formas simples, três cores, composição ousada | sem serifa pesada |
-| conversa de celular | mensagens, áudios, figurinhas próprias | sem serifa |
-| azulejo | painel azul e branco que ganha vida, ladrilho a ladrilho | serifada |
-| bordado | pontos de linha sobre tecido | arredondada |
-| massinha | volumes com luz, marcas de dedo, 12 quadros por segundo | arredondada |
-
-## Estilos em 3D (use em cerca de 3 de cada 4 vídeos)
-Em 27/12/2026 o dono do canal disse que quer a maioria dos vídeos em 3D. Isso vale sobre qualquer texto que fale em "metade". O vídeo restante de cada 4 usa outro estilo, para o canal não ficar repetitivo e para comparar resultados.
-Dois vídeos 3D seguidos nunca têm o mesmo estilo, personagem, cenário, luz e cores (exceção: as duas partes de uma história).
-Depois de 21 vídeos públicos, compare 3D com os outros em visualizações e tempo médio assistido e ajuste a proporção para o que rende mais.
-Preparo em `ferramentas/3d/LEIA.md`. Contam como estilos diferentes: brinquedo brilhante; massinha 3D; facetado de poucos polígonos; bonecos de bloquinho; miniatura vista de cima; neon à noite; mundo de papelão; pelúcia e feltro; comida que fala; espaço e planetas; fundo do mar; corte por dentro das coisas.
+## Estilos em 3D (todos os vídeos, sem exceção)
+Preparo em `ferramentas/3d/LEIA.md`. Visuais para as avulsas: brinquedo brilhante; massinha; facetado; miniatura vista de cima; neon à noite; mundo de papelão; pelúcia e feltro; comida que fala; espaço; fundo do mar; dentro das coisas; casa vista por um inseto.
 
 ## Formas de contar
-detetive; tribunal; fase de jogo; telejornal de época; carta de alguém do passado; o objeto conta a própria história; três pistas; duelo entre lenda e fato; receita passo a passo; linha do tempo ao contrário; pergunta de criança; documentário de natureza; leilão; anúncio antigo; conversa entre dois objetos.
-
-O veredito nem sempre vem no fim, nem sempre é "lenda", e a palavra muda conforme a forma de contar.
+personagem confessa a besteira; regra proibida; contagem regressiva; o objeto conta a própria vida; plano que dá errado três vezes; vingança boba; mistério resolvido com humor; dois lados da mesma briga; mundo com uma lei maluca; tribunal dos objetos; bilhete achado; o vilão explica por que fez.
 
 ## Vozes gratuitas (padrão)
 Femininas: st0, st1 (viva), st2 (grave), st3 (rápida), st4, pf_dora. Masculinas: st5 (expressiva), st6 (grave), st7 (rápida), st8, st9 (mais grave), pm_alex, pm_santa.

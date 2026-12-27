@@ -16,4 +16,4 @@ Reduza a 180 x 320 e ponha ao lado dos 6 últimos quadros iniciais do canal. Em 
 - Formatos: como X funciona; por que fazem Y; o dia em que; imagina se; "(Parte 1)".
 - Verdadeiro: a pessoa sai sentindo que recebeu o prometido. Até 1 emoji. Sem CAIXA ALTA no título todo.
 
-**Porta de saída:** teste do dedo aprovado; título que não entrega a virada nem exagera o fato.
+**Porta de saída:** teste do dedo aprovado; título que não entrega a virada nem promete o que não acontece.

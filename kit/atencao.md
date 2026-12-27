@@ -10,7 +10,7 @@ O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. 
 5. **Quando a pessoa parou, piore o problema** ("calma, que piora"). A situação sobe pelo menos duas vezes antes da virada.
 6. **Troque a cena antes de cansar:** lugar, câmera ou tamanho muda a cada 1,7 a 3 segundos, e a primeira troca vem até 2,4 s. Um exagero visual engraçado por vídeo.
 7. **Contador na tela** com o que está em jogo (dias, quilômetros, quantos faltam), quando combinar.
-8. **História de verdade:** alguém quer algo, algo atrapalha, há uma virada e um final com emoção (riso, espanto ou ternura). Fato solto não segura.
+8. **História completa:** alguém quer algo, algo atrapalha, há uma virada e um final com emoção (riso, espanto ou ternura). Fato solto não segura.
 9. **Personagem fala em primeira pessoa**, dois personagens discutem, ou a história acontece com quem assiste ("imagina que você..."). Humor de situação do dia a dia.
 10. **Legenda:** 1 a 4 palavras por vez, grande, contorno grosso, palavra importante em outra cor, em cima da fala, por volta de y 1330, sem cobrir rosto.
 11. **Som:** efeito em cada ação, trilha que muda com a emoção, meio segundo de silêncio antes da revelação.
@@ -28,14 +28,25 @@ O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. 
 - Título com "(Parte 1)" e "(Parte 2)". Na descrição da parte 2, o link da parte 1 (está em `publicados.md`).
 - As duas partes têm o mesmo estilo, personagem e voz. Isso é série, e a regra do YouTube permite.
 
-## Assuntos (canal geral)
-Alterne: história real absurda; bicho com comportamento estranho; "e se..." com resposta científica; objeto do dia a dia que conta a própria vida; mistério resolvido; invenção por acidente; recorde maluco; crença testada; comparação de tamanho; o que tem dentro de alguma coisa. Antes de escolher, faça uma busca pelos Shorts em alta no Brasil e pegue o **formato** ou o **tema** que está subindo, nunca o vídeo.
+## Histórias (inventadas, sempre)
+Motores que servem para o canal: regra proibida que alguém quebra; palavra ou nome entendido errado; plano bobo que piora três vezes; objeto com um segredo; castigo engraçado; mundo com uma lei maluca que afeta a família ou a escola. Tristeza pura e lição de moral ficam de fora.
 
 ## Monetização (ajuda do YouTube, política de conteúdo original)
+- Nota: a história é inventada, então a descrição diz "História inventada".
 - **Pode:** série com os mesmos personagens; IA para dar vida a personagens e narrativas criados por você; vídeos em que a maior parte do conteúdo muda.
 - **Não pode:** histórias com o mesmo modelo de enredo; IA genérica com cara de produção em massa; trechos sem história, só para chocar; **animal em perigo repetidamente** ou manipulação emocional; imagem enganosa.
-- Os revisores olham tema principal, mais vistos, mais recentes, títulos, descrições e a seção Sobre. Portanto: título verdadeiro, fonte na descrição e uma ideia própria em cada roteiro.
+- Os revisores olham tema principal, mais vistos, mais recentes, títulos, descrições e a seção Sobre. Portanto: título que cumpre o que promete e uma ideia própria em cada roteiro.
 - Ninguém pode garantir monetização. Metas para vender anúncio: 1.000 inscritos e 10 milhões de visualizações de Shorts em 90 dias; a partir de 1/2/2027, 20 milhões para quem entrar. Vídeo longo é outro caminho: 4.000 horas em 12 meses, e 8.000 a partir de 1/2/2027.
 
 ## Medir (toda semana)
 Compare no próprio canal: `engaged_views`, `average_view_percentage`, curtidas, comentários e inscritos por vídeo. Repita o **tipo** de abertura e de história dos 2 melhores com assunto e visual novos; aposente o que ficou em último duas vezes.
+
+### Leitura de 27/12/2026, 9h24
+| Vídeo | Idade | Visualizações |
+|---|---|---|
+| Panetone | 2,5 dias | 2,0 mil (82% assistido em média, 1 inscrito) |
+| Jingle Bells | 2 dias | 1,2 mil |
+| Papai Noel | 14 horas | 423 |
+| Peixe | 23 minutos | ainda sem contagem |
+
+A queda parece maior do que é, porque os vídeos têm idades diferentes: compare sempre com a mesma idade. Mesmo assim, nenhum estourou, e o dono reprovou o visual fora do 3D. Hipótese em teste: 3D, personagem que volta e história inventada rendem mais. Compare os patinhos e o episódio 1 do Socorro com 48 horas de vida.

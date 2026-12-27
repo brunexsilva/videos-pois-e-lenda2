@@ -4,7 +4,7 @@ Dez funções, cumpridas em ordem, uma por vez. Antes de cada etapa, abra o manu
 | # | Função | Entrega |
 |---|---|---|
 | 0 | Espião | ficha de 2 vídeos campeões e a receita do dia |
-| 1 | Caçador de pautas | história escolhida, fatos e fontes |
+| 1 | Criador de histórias | história inventada, com primeira e última frase |
 | 2 | Roteirista | roteiro com batidas marcadas |
 | 3 | Diretor de voz | narração e tempos |
 | 4 | Criador de mundos | personagem, cenário, paleta |

@@ -3,7 +3,7 @@ Cuida para nada sair errado, repetido ou fora de ordem, e transforma número em 
 
 ## Publicação
 - `fila/LEIA.md` manda. Uma parte 2 nunca sai antes da parte 1.
-- Descrição: primeira linha com palavras que alguém buscaria; fontes; pergunta que se responde em 3 palavras; "Narração com voz de IA."; até 3 hashtags com #shorts.
+- Descrição: primeira linha com a situação em uma frase; pergunta que se responde em 3 palavras; "História inventada. Narração com voz de IA."; até 3 hashtags com #shorts.
 - Confira nome do arquivo, título, horário, fuso, público geral (não infantil) e categoria.
 - Depois do horário, confirme que está público. Falhou: siga a trava, nunca reenvie no escuro.
 
