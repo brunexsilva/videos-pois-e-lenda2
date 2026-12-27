@@ -39,4 +39,13 @@ function cena(t){const b=fala(t),k=pis(t);h.visible=false;lag.visible=false;h.sc
 function ui(t){const placa=(a,b,cor)=>{g.font='700 50px FR';let W2=g.measureText(a).width/2;g.font='700 82px FR';W2=Math.max(230,W2+50,g.measureText(b).width/2+50);g.fillStyle='rgba(26,19,48,.82)';g.beginPath();g.roundRect(540-W2,150,W2*2,170,46);g.fill();contorno(g,a,540,200,50,'#ffffff',0);contorno(g,b,540,268,82,cor,0)};
  if(t<X[1])placa('PATINHOS','PARTE 2','#ff8a7a');else if(t<X[2]){const u=P(t,X[1]+.4,3.4);placa('PRESOS NO GELO','1,6 km por dia','#8fe3ff')}else if(t>X[3]&&t<X[4])placa('ACHADOS NA PRAIA','CENTENAS!','#7dff9a');else if(t>X[5]&&t<X[6])placa('OUTRO LADO','DO MUNDO?','#ffd21f');else if(t>X[6]+1.5&&t<X[7])placa('AINDA PERDIDOS','A MAIORIA','#ff8a7a');
  for(const x of X.slice(1)){const d=t-x;if(d>=0&&d<.12){g.fillStyle=`rgba(255,255,255,${.55*(1-d/.12)})`;g.fillRect(0,0,1080,1920)}}}
-window.draw=t=>{cena(t);g.drawImage(p.render(),0,0,1080,1920);const v=g.createRadialGradient(540,900,560,540,900,1250);v.addColorStop(0,'rgba(10,6,30,0)');v.addColorStop(1,'rgba(10,6,30,.42)');g.fillStyle=v;g.fillRect(0,0,1080,1920);ui(t);desLeg(g,LG,t)};window.FIM=FIM;window.OK=1;
+const QX=[[1.7,2.34,(u,t)=>p.cam([L(.55,.2,u),1.45,L(3,2.5,u)],[0,1.32,0],40,.06)],
+[5.3,6.5,(u,t)=>p.cam([L(-.1,-.35,u),L(1.35,1.25,u),L(4.9,4.5,u)],[-.72,1,1],40)],
+[9.75,X[3],(u,t)=>p.cam([L(-.2,.2,u),3.3,L(5,4.4,u)],[.15,3.15,-3],46)],
+[12.85,X[4],(u,t)=>p.cam([L(1.9,1.2,u),1.1,L(7.2,6.6,u)],[-.1,.85,.6],42,-.04)],
+[16.45,X[5],(u,t)=>p.cam([L(.3,.1,u),2.5,L(4,3.6,u)],[-.35,2.32,1.2],40)],
+[19.75,X[6],(u,t)=>{const v=mini.position,n=v.clone().normalize();const d=n.multiplyScalar(L(6.6,5.6,u));p.cam([d.x+.6,d.y-1,d.z],[v.x,v.y+.1,v.z],42)}],
+[23.15,X[7],(u,t)=>p.cam([L(3,5,u),L(17,21,u),L(9,10,u)],[0,0,-2],42)],
+[26.85,99,(u,t)=>p.cam([Math.sin(u*9)*.15,1.2,L(6,5.55,cl(u*36))],[0,1.05,3.1],40)]];
+const corte=t=>{const q=QX.find(q=>t>=q[0]&&t<q[1]);q&&q[2]((t-q[0])/(q[1]-q[0]),t)};
+window.draw=t=>{cena(t);corte(t);g.drawImage(p.render(),0,0,1080,1920);const v=g.createRadialGradient(540,900,560,540,900,1250);v.addColorStop(0,'rgba(10,6,30,0)');v.addColorStop(1,'rgba(10,6,30,.42)');g.fillStyle=v;g.fillRect(0,0,1080,1920);ui(t);desLeg(g,LG,t)};window.FIM=FIM;window.OK=1;

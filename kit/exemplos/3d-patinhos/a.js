@@ -55,4 +55,13 @@ function ui(t){ // contador = o que está em jogo
  else if(t>s[7]&&t<s[8]-.12)placa('AMIGOS','SUMIDOS','#ff6b5e');
  if(t>s[8]+2.05){const q=back(P(t,s[8]+2.05,.3));g.save();g.translate(540,330);g.scale(q,q);g.rotate(-.05);g.fillStyle='#ff4a3d';g.beginPath();g.roundRect(-330,-105,660,210,50);g.fill();contorno(g,'PARTE 2',0,-6,150,'#fff',24);g.restore()}
  const c=[s[1]-.1,s[2]-.1,s[3]-.1,s[4]-.1,s[5]-.12,s[6]-.1,s[6]+2.95,s[7]-.12,s[8]-.12];for(const x of c){const d=t-x;if(d>=0&&d<.12){g.fillStyle=`rgba(255,255,255,${.55*(1-d/.12)})`;g.fillRect(0,0,1080,1920)}}}
-window.draw=t=>{cena(t);g.drawImage(p.render(),0,0,1080,1920);const v=g.createRadialGradient(540,900,560,540,900,1250);v.addColorStop(0,'rgba(10,6,30,0)');v.addColorStop(1,'rgba(10,6,30,.42)');g.fillStyle=v;g.fillRect(0,0,1080,1920);ui(t);desLeg(g,LG,t)};window.FIM=FIM;window.OK=1;
+const QX=[[1.75,3.05,(u,t)=>p.cam([L(1.5,3,u),L(15,19,u),L(9,11,u)],[0,0,0],40)],
+[3.05,s[1]-.1,(u,t)=>p.cam([L(3.1,2.4,u),L(.95,1.1,u),L(5.2,4.7,u)],[.05,1.02,.1],42,.05)],
+[6.7,7.9,(u,t)=>p.cam([L(8.5,7.6,u),L(1.9,2.2,u),L(10,9,u)],[-1,2.4,-.5],46,-.06)],
+[9.15,s[3]-.1,(u,t)=>p.cam([3.3,L(2.6,2.2,u),L(10,9,u)],[2.3,.5,4.6],42)],
+[11.55,12.75,(u,t)=>p.cam([L(1.2,.2,u),1.75,L(4.6,3.9,u)],[-1.2,.9,-5],50)],
+[19.3,s[6]+2.95,(u,t)=>{const v=mini.position,n=v.clone().normalize();const d=n.multiplyScalar(L(7.8,7.3,u));p.cam([d.x+.6,d.y-2.6,d.z],[v.x,v.y+.1,v.z],42)}],
+[22.15,s[7]-.12,(u,t)=>p.cam([L(.3,.1,u),1.15,L(6.1,5.6,u)],[.15,.98,2.6],40)],
+[25.25,s[8]-.12,(u,t)=>p.cam([L(1.6,.9,u),1.9,L(-12.6,-11.8,u)],[0,.35,-3],44)]];
+const corte=t=>{const q=QX.find(q=>t>=q[0]&&t<q[1]);q&&q[2]((t-q[0])/(q[1]-q[0]),t)};
+window.draw=t=>{cena(t);corte(t);g.drawImage(p.render(),0,0,1080,1920);const v=g.createRadialGradient(540,900,560,540,900,1250);v.addColorStop(0,'rgba(10,6,30,0)');v.addColorStop(1,'rgba(10,6,30,.42)');g.fillStyle=v;g.fillRect(0,0,1080,1920);ui(t);desLeg(g,LG,t)};window.FIM=FIM;window.OK=1;

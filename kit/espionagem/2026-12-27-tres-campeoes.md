@@ -36,3 +36,6 @@ Vistos no Instagram, sem som, em quadros a cada 1,5 s. Visualizações pela list
 
 ## Só dele, não usar
 Os três assuntos, as piadas, a aparência realista dos bonecos, as camisetas, o nome e a sequência de cenas.
+
+## Já aplicado
+Patinhos, partes 1 e 2: a primeira troca de plano demorava cerca de 4 s. Entraram 16 planos de câmera novos (vista do alto, rente à água, close, por dentro do gelo), sem mexer na narração. Técnica: tabela `QX` no fim de `a.js` e `b.js`, com início, fim e câmera de cada plano. Depois de 7 dias, compare com vídeos de corte mais lento, como o do peixe.
