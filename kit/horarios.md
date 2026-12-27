@@ -1,16 +1,19 @@
 # Horários de publicação (Brasília)
 
-O dono do canal decidiu em 25/12/2026: **1 vídeo por dia**, porque o Windsor grátis só envia 1 por dia.
+Em 27/12/2026 o dono do canal pediu **2 vídeos por dia, automáticos**, usando o Windsor e o Buffer, os dois no plano grátis.
 
-| Dia | Horário |
-|---|---|
-| Sexta | 16:00 |
-| Todos os outros | 19:00 |
+| Horário | Ferramenta | Dias |
+|---|---|---|
+| 09:00 | Buffer | todos |
+| 19:00 (sexta: 16:00) | Windsor | todos |
+
+Enquanto o YouTube não estiver conectado no Buffer, vale só o segundo horário. Regras de envio em `fila/LEIA.md`.
 
 Ponto de partida: estudo da Buffer de 2026 com 1,8 milhão de vídeos.
 
 - Assuntos: curiosidades variadas. Pode ter Natal e Ano Novo quando a data estiver perto, sem se prender a eles: nunca dois vídeos seguidos com tema de data.
-- Alterne voz feminina e masculina de um dia para o outro.
+- Os dois vídeos do dia: assuntos, estilos e protagonistas diferentes; uma voz feminina e uma masculina.
+- História em duas partes: parte 1 às 19h (sexta 16h) e parte 2 às 9h do dia seguinte.
 - Só mude os horários depois de 21 vídeos públicos com pelo menos 7 dias cada. Aos domingos, compare visualizações e tempo médio assistido; mude um dia por vez, até 2 horas, e anote aqui.
 
 ## Mudanças

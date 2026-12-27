@@ -1,4 +1,22 @@
-# Fila de publicação
-Um arquivo por dia: `AAAA-MM-DD.md`, no formato dos que já estão aqui.
-Situação: `aguardando envio` ou `agendado (id do YouTube)`.
-Apague os arquivos com mais de 3 dias que já foram agendados.
+# Fila de publicação: a única lista que vale
+Um arquivo por vídeo: `AAAA-MM-DD-09h.md` ou `AAAA-MM-DD-19h.md` (sexta: `-16h.md`). Campos: Data, Publicar às, Ordem, Arquivo, Enviar por, Situação, Título, Descrição.
+
+## Quem envia
+- Só a tarefa "enviar os vídeos do dia" envia, e mais ninguém. A tarefa de produção nunca envia.
+- **09:00 → Buffer. 19:00 (sexta 16:00) → Windsor.** Cada vídeo vai por UMA ferramenta só. Nunca mande o mesmo vídeo pelas duas.
+
+## Trava contra repetição
+1. Antes de enviar, procure o título em três lugares: vídeos do canal no YouTube, posts do Buffer (agendados, enviando e enviados) e esta fila com `publicados.md`. Achou em qualquer um: não envie, só acerte a situação.
+2. Mude a situação para `enviando (ferramenta, hora)`, faça commit e push. Só depois chame a ferramenta, uma vez.
+3. Deu certo: `agendado (ferramenta, código)`. Deu erro ou não respondeu: confira os três lugares antes de qualquer nova tentativa, no máximo uma.
+4. Encontrou `enviando` de uma execução anterior: confira os três lugares; se não estiver em nenhum, volte para `aguardando envio`.
+5. Um vídeo que falhou por uma ferramenta só pode ir pela outra depois de confirmado que não está em nenhum dos três lugares e que o post da primeira não está agendado.
+
+## Ordem
+- `Ordem` é um número que só cresce. Envie sempre do menor para o maior, e nunca agende um vídeo para antes de outro de número menor.
+- Pelo menos 5 horas entre dois vídeos, e no máximo 2 por dia.
+- Parte 2 só é enviada depois de confirmar que a parte 1 está publicada ou agendada para antes. Nenhum outro vídeo entra entre a parte 1 e a parte 2.
+- Se um vídeo atrasar, empurre os seguintes de número maior para os próximos horários livres. Não pule nem junte.
+- Sem canal do YouTube conectado no Buffer: use só o horário das 19h (sexta 16h), 1 por dia, mantendo a ordem.
+
+Apague os arquivos com mais de 3 dias que já foram publicados.
