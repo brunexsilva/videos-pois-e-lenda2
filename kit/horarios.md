@@ -17,3 +17,6 @@ Ponto de partida: estudo da Buffer de 2026 com 1,8 milhão de vídeos.
 
 ## Mudanças
 (nenhuma)
+
+## Revisões de domingo
+- 27/12/2026: horários mantidos. São 4 vídeos públicos, todos com menos de 7 dias, e a regra pede 21 com pelo menos 7 dias cada.

@@ -53,3 +53,21 @@ A queda parece maior do que é, porque os vídeos têm idades diferentes: compar
 
 ### Leitura de 27/12/2026, 16h03
 Peixe: 3 visualizações com 7 horas de vida, contra 291 do Papai Noel com pouco mais de 5 horas. Quase ninguém viu, então não dá para dizer que o público rejeitou: o YouTube não distribuiu. Possíveis causas: subiu e publicou no mesmo minuto; resto da falha geral do Shorts confirmada pelo YouTube em 20/12/2026 (dada como resolvida em 21/12, com criadores ainda reclamando); canal misturando estilos. Teste: comparar os próximos vídeos, todos 3D e enviados com antecedência, nas mesmas horas de vida.
+
+### Leitura de 27/12/2026, 18h45 (medição de domingo)
+| Vídeo | Idade | Visualizações | Curtidas | Assistido em média | Passaram do começo* |
+|---|---|---|---|---|---|
+| Panetone | 3 dias | 2.089 | 25 | 83% | 45% |
+| Jingle Bells | 2,4 dias | 1.239 | 17 | 61% | 38% |
+| Papai Noel | 21 horas | 460 | 6 | ainda sem dado | ainda sem dado |
+| Peixe | 10 horas | 8 | 2 | ainda sem dado | ainda sem dado |
+
+*`engaged_views` dividido por `views`, no mesmo período (o relatório detalhado atrasa em relação ao total público). Canal: 7 inscritos. Quase todas as visualizações vieram da aba Shorts (2.917 de 2.977 no relatório).
+
+O que dá para usar já:
+- **O começo é o ponto fraco:** mais da metade desliza antes de a visualização contar como engajada. Capriche no quadro 0 e na primeira frase antes de qualquer outra coisa.
+- **O panetone é o melhor em tudo.** Repita o tipo de abertura (te contaram algo errado, com o próprio personagem em cena), agora em história inventada e 3D. Nada de repetir o assunto.
+- Jingle Bells perde gente no meio (61%): piore o problema mais cedo.
+- Curtidas e inscritos ainda são poucos para comparar vídeos. São indícios, não prova.
+- Papai Noel tinha 423 com 14 horas e 460 com 21: já estava parando. O peixe continua sem distribuição.
+- Próxima medição: patinhos e Socorro com 48 horas de vida.
