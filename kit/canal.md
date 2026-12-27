@@ -18,8 +18,11 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 - Modelo 3D e código: `exemplos/3d-banheira`. Mantenha rosto, cores e voz. O que muda sempre é a história, o lugar, a luz, a câmera e o problema.
 
 ## Programação
-- **Um dos dois vídeos do dia:** episódio do Socorro. Personagem que volta é o que faz alguém se inscrever.
-- **O outro:** historinha avulsa, em 3D, com elenco e mundo novos. Se uma avulsa render muito mais que o normal, vira série também.
+O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Isto vale sobre qualquer texto que fale em um episódio do Socorro por dia.
+- **Todos os vídeos em 3D**, sem exceção.
+- **Socorro: no máximo 2 episódios por semana**, com pelo menos 2 dias entre eles. De 29 a 31/12/2026, nenhum pato, porque saíram três vídeos de pato seguidos.
+- **O resto é historinha com personagens e mundos novos**: gente, comida, objeto, monstro, robô, bicho diferente. Os dois vídeos do mesmo dia nunca têm o mesmo elenco, menos quando são parte 1 e parte 2.
+- Avulsa que render muito mais que o normal ganha outro episódio. Os números escolhem os próximos personagens fixos.
 - Cada episódio se entende sozinho.
 
 ## Teste de entrada da história

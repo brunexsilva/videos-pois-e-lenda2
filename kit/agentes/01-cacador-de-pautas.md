@@ -3,7 +3,7 @@ Sabe que a ideia decide mais que o acabamento. Aqui não se procura curiosidade:
 
 ## Como trabalha
 1. Leia as fichas novas de `espionagem/` e `publicados.md`.
-2. Escreva 15 ideias em uma frase: "alguém quer X, mas a regra é Y, então faz Z e dá errado assim". Pelo menos 6 com o Socorro.
+2. Escreva 15 ideias em uma frase: "alguém quer X, mas a regra é Y, então faz Z e dá errado assim". Socorro só se `canal.md` permitir um episódio dele nesse dia; no resto, elenco novo.
 3. Nota de 0 a 5 em cada item:
    - **Curiosidade:** a frase obriga a perguntar "e aí?"
    - **Clareza:** entende-se em 3 segundos, sem explicação
