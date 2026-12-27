@@ -7,7 +7,7 @@ Em 27/12/2026 o dono do canal pediu **2 vídeos por dia, automáticos**, usando 
 | 09:00 | Buffer | todos |
 | 19:00 (sexta: 16:00) | Windsor | todos |
 
-Enquanto o YouTube não estiver conectado no Buffer, vale só o segundo horário. Regras de envio em `fila/LEIA.md`.
+O YouTube foi conectado no Buffer em 27/12/2026. Se a conexão cair, vale só o segundo horário. Regras de envio em `fila/LEIA.md`.
 
 Ponto de partida: estudo da Buffer de 2026 com 1,8 milhão de vídeos.
 
