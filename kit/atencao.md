@@ -50,3 +50,6 @@ Compare no próprio canal: `engaged_views`, `average_view_percentage`, curtidas,
 | Peixe | 23 minutos | ainda sem contagem |
 
 A queda parece maior do que é, porque os vídeos têm idades diferentes: compare sempre com a mesma idade. Mesmo assim, nenhum estourou, e o dono reprovou o visual fora do 3D. Hipótese em teste: 3D, personagem que volta e história inventada rendem mais. Compare os patinhos e o episódio 1 do Socorro com 48 horas de vida.
+
+### Leitura de 27/12/2026, 16h03
+Peixe: 3 visualizações com 7 horas de vida, contra 291 do Papai Noel com pouco mais de 5 horas. Quase ninguém viu, então não dá para dizer que o público rejeitou: o YouTube não distribuiu. Possíveis causas: subiu e publicou no mesmo minuto; resto da falha geral do Shorts confirmada pelo YouTube em 20/12/2026 (dada como resolvida em 21/12, com criadores ainda reclamando); canal misturando estilos. Teste: comparar os próximos vídeos, todos 3D e enviados com antecedência, nas mesmas horas de vida.

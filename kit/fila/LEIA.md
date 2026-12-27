@@ -14,6 +14,15 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Só a tarefa "enviar os vídeos do dia" envia, e mais ninguém. A tarefa de produção nunca envia.
 - **09:00 → Buffer. 19:00 (sexta 16:00) → Windsor.** Cada vídeo vai por UMA ferramenta só. Nunca mande o mesmo vídeo pelas duas.
 
+## Jeito novo de mandar pelo Buffer (27/12/2026)
+O vídeo do peixe subiu e ficou público no mesmo minuto, às 9h, e passou 7 horas com 3 visualizações. Os que subiram horas antes, privados, não tiveram isso. Não dá para provar que foi a causa, mas o jeito mais seguro é subir antes:
+1. Cedo, `create_post` no Buffer com `mode: shareNow` e `privacy: private`.
+2. Pegue o código do vídeo (`externalLink` em `get_post`, ou a lista do canal no Windsor).
+3. No Windsor, `youtube_update_video_details` com `privacy_status: private` e `publish_at` no horário da fila. Isso não gasta o envio diário do Windsor. O próprio YouTube publica.
+4. Confirme no canal que está privado e grave `agendado (Buffer, código)`.
+- O Buffer grátis aceita **1 envio por dia** no YouTube, contando o que já saiu no dia.
+- Se o passo 3 falhar duas vezes, use `privacy_status: public` o mais perto possível do horário, e avise.
+
 ## Trava contra repetição
 1. Antes de enviar, procure o título em três lugares: vídeos do canal no YouTube, posts do Buffer (agendados, enviando e enviados) e esta fila com `publicados.md`. Achou em qualquer um: não envie, só acerte a situação.
 2. Mude a situação para `enviando (ferramenta, hora)`, faça commit e push. Só depois chame a ferramenta, uma vez.
