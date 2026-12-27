@@ -17,11 +17,11 @@ Preparo em `ferramentas/3d/LEIA.md`. Visuais para as avulsas: brinquedo brilhant
 ## Formas de contar
 personagem confessa a besteira; regra proibida; contagem regressiva; o objeto conta a própria vida; plano que dá errado três vezes; vingança boba; mistério resolvido com humor; dois lados da mesma briga; mundo com uma lei maluca; tribunal dos objetos; bilhete achado; o vilão explica por que fez.
 
-## Vozes gratuitas (padrão)
+## Vozes gratuitas (bichos, objetos e reserva)
 Femininas: st0, st1 (viva), st2 (grave), st3 (rápida), st4, pf_dora. Masculinas: st5 (expressiva), st6 (grave), st7 (rápida), st8, st9 (mais grave), pm_alex, pm_santa.
 Mude também a velocidade (0,9 a 1,15) e o jeito de escrever a fala. Dois personagens conversando, com duas vozes, dão muita vida.
 
-## Vozes do ElevenLabs (só com plano pago, modelo eleven_v4, generations_count 1)
+## Vozes do ElevenLabs (só para pessoas; na conta grátis, crédito no título conforme `canal.md`; modelo eleven_v4, generations_count 1)
 | Voz | voice_id | Combina com |
 |---|---|---|
 | Ana Dias | MZxV5lN3cv7hi1376O0m | jornal, documentário |
