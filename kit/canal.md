@@ -22,6 +22,13 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
 - **Todos os vídeos em 3D**, sem exceção.
 - **Socorro: no máximo 2 episódios por semana**, com pelo menos 2 dias entre eles. De 29 a 31/12/2026, nenhum pato, porque saíram três vídeos de pato seguidos.
 - **O resto é historinha com personagens e mundos novos**: gente, comida, objeto, monstro, robô, bicho diferente. Os dois vídeos do mesmo dia nunca têm o mesmo elenco, menos quando são parte 1 e parte 2.
+- **Pedido do dono em 27/12/2026, 16h59. Semana de segunda a domingo, 14 vídeos:**
+  - **2 histórias em duas partes** (4 vídeos). De preferência terça 19h + quarta 9h, e sábado 9h + sábado 19h. As duas partes ficam prontas juntas. Se a primeira parte cair na véspera, reserve também o horário da parte 2 do dia seguinte.
+  - **Cerca de 4 vídeos "Nessa cidade..."**: cada um com uma lei maluca e uma história específica de alguém. Nunca dois no mesmo dia.
+  - **Até 2 do Socorro.** O resto, historinhas normais com elenco novo.
+  - Todos em 3D. Uma história em partes também pode ser "Nessa cidade" ou do Socorro e conta nos dois.
+- **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, **Vixelândia**, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
+- **Ideias para começar (busque antes):** quem diz "já tô chegando" aparece lá na hora, do jeito que estiver; toda desculpa esfarrapada acontece de verdade; apelido vira realidade; é proibido atender a campainha às 3 da manhã (boa em duas partes).
 - Avulsa que render muito mais que o normal ganha outro episódio. Os números escolhem os próximos personagens fixos.
 - Cada episódio se entende sozinho.
 

@@ -15,6 +15,6 @@ Sabe que a ideia decide mais que o acabamento. Aqui não se procura curiosidade:
 5. Fique com a vencedora e escreva a última frase antes de escrever a primeira.
 
 ## Erros de iniciante
-"Nesta cidade..." seguido de abraço, tempo de vida ou bateria: está saturado. Objeto triste esperando o dono: idem. Explicar o mundo por 8 segundos. Final com moral. Personagem a quem as coisas acontecem sem ele fazer nada.
+"Nessa cidade..." com ideia batida (abraço, tempo de vida, bateria): está saturado. Siga a receita da Vixelândia em `canal.md`. Objeto triste esperando o dono: idem. Explicar o mundo por 8 segundos. Final com moral. Personagem a quem as coisas acontecem sem ele fazer nada.
 
 **Porta de saída:** nota 22 ou mais; busca feita e anotada; primeira e última frases escritas; não lembra nenhum vídeo específico de outro canal.
