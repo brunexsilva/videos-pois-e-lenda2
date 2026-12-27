@@ -8,11 +8,11 @@ O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. 
 3. **Quem assiste entra na história:** fale com a pessoa, faça o personagem olhar para ela, pedir ajuda, avisar algo.
 4. **Abra uma pergunta e não responda logo.** Uma caixa fechada, um segredo, um sumiço. Dê uma pista no meio e a resposta só no fim.
 5. **Quando a pessoa parou, piore o problema** ("calma, que piora"). A situação sobe pelo menos duas vezes antes da virada.
-6. **Troque a cena antes de cansar:** lugar, câmera ou tamanho muda a cada 2 a 4 segundos. Um exagero visual engraçado por vídeo.
+6. **Troque a cena antes de cansar:** lugar, câmera ou tamanho muda a cada 1,7 a 3 segundos, e a primeira troca vem até 2,4 s. Um exagero visual engraçado por vídeo.
 7. **Contador na tela** com o que está em jogo (dias, quilômetros, quantos faltam), quando combinar.
 8. **História de verdade:** alguém quer algo, algo atrapalha, há uma virada e um final com emoção (riso, espanto ou ternura). Fato solto não segura.
-9. **Personagem fala em primeira pessoa** ou dois personagens discutem. Humor de situação do dia a dia.
-10. **Legenda:** 1 a 3 palavras por vez, grande, contorno grosso, palavra importante em outra cor, em cima da fala, por volta de y 1330, sem cobrir rosto.
+9. **Personagem fala em primeira pessoa**, dois personagens discutem, ou a história acontece com quem assiste ("imagina que você..."). Humor de situação do dia a dia.
+10. **Legenda:** 1 a 4 palavras por vez, grande, contorno grosso, palavra importante em outra cor, em cima da fala, por volta de y 1330, sem cobrir rosto.
 11. **Som:** efeito em cada ação, trilha que muda com a emoção, meio segundo de silêncio antes da revelação.
 12. **Final:** a última frase paga a promessa e, se der, emenda com a primeira. No máximo UM pedido, ligado à história ("conta aí se você já achou um"). Nada de "curte, comenta, compartilha e se inscreve".
 

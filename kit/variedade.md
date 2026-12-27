@@ -10,7 +10,7 @@ Leia `publicados.md` e escolha uma combinação que respeite tudo isto:
 - **Protagonista:** novo sempre. Nunca reaproveite personagem.
 - **Trilha:** gênero e andamento não usados nos últimos 5. Componha do zero.
 - **Legenda, transição, abertura e final:** próprios do estilo. Nada de "Te contaram que..." e carimbo em todo vídeo.
-- **Duração:** varie entre 20 e 45 s.
+- **Duração:** em geral 30 a 38 s; fuja disso só quando a história pedir.
 - **Exceção:** história em duas partes mantém estilo, personagem e voz nas duas.
 
 Escreva o código das cenas do zero para o estilo do dia. Os exemplos mostram a **qualidade** esperada; não copie o desenho, a estrutura nem os textos deles. `ferramentas/` serve só para gravar e montar.

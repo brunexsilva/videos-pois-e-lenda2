@@ -24,7 +24,7 @@ O canal é geral: veja os tipos de assunto em `atencao.md`. Não repita o mesmo 
 Conte só o que a fonte sustenta. Dúvida se diz na fala ("teve gente jurando que..."). Exagero visual e piada podem; número, data e fato, não. Crença popular ainda pode ser tema, com veredito honesto.
 
 ## Roteiro
-Siga `atencao.md`. Fale como gente fala. De 300 a 500 caracteres, 25 a 40 segundos.
+Siga `atencao.md`. Fale como gente fala. De 75 a 105 palavras, 30 a 38 segundos (medidas em `agentes/02-roteirista.md`).
 
 ## Visual
 Não há estilo fixo. Siga `variedade.md`. Comum a todos: 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logotipo, personagem protegido ou rosto de pessoa real. Evite luz piscando mais de 3 vezes por segundo. Confira se a letra escolhida tem todos os acentos, inclusive em maiúsculas.
