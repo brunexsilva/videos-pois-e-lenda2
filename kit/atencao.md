@@ -23,7 +23,7 @@ O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. 
 - **Rever:** final que emenda no começo; detalhe escondido no cenário.
 
 ## Histórias em duas partes
-- Faça uma por semana, em dias seguidos. A parte 1 conta uma história completa com uma virada, e deixa uma pergunta maior aberta. Nunca corte no meio só para obrigar.
+- Faça uma ou duas por semana, uma parte logo depois da outra (regra em `fila/LEIA.md`). A parte 1 conta uma história completa com uma virada, e deixa uma pergunta maior aberta. Nunca corte no meio só para obrigar.
 - A parte 2 se entende sozinha nos 3 primeiros segundos.
 - Título com "(Parte 1)" e "(Parte 2)". Na descrição da parte 2, o link da parte 1 (está em `publicados.md`).
 - As duas partes têm o mesmo estilo, personagem e voz. Isso é série, e a regra do YouTube permite.

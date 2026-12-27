@@ -1,6 +1,15 @@
 # Fila de publicação: a única lista que vale
 Um arquivo por vídeo: `AAAA-MM-DD-09h.md` ou `AAAA-MM-DD-19h.md` (sexta: `-16h.md`). Campos: Data, Publicar às, Ordem, Arquivo, Enviar por, Situação, Título, Descrição.
 
+## Regra do dono do canal (27/12/2026, vale sobre qualquer texto mais antigo, inclusive o da tarefa)
+Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
+- **Vídeo da manhã é parte 1:** o segundo do mesmo dia é obrigatoriamente a parte 2.
+- **Parte 1 é o segundo do dia:** a parte 2 é obrigatoriamente o primeiro do dia seguinte.
+- **Sem continuação:** o segundo pode ser qualquer história.
+- **Nunca** uma parte 2 sai antes da parte 1. Se a parte 1 falhar ou atrasar, a parte 2 espera, e um vídeo avulso ocupa o horário.
+- Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
+- Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
+
 ## Quem envia
 - Só a tarefa "enviar os vídeos do dia" envia, e mais ninguém. A tarefa de produção nunca envia.
 - **09:00 → Buffer. 19:00 (sexta 16:00) → Windsor.** Cada vídeo vai por UMA ferramenta só. Nunca mande o mesmo vídeo pelas duas.
