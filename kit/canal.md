@@ -29,7 +29,7 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   - **Cerca de 4 vídeos "Nessa cidade..."**: cada um com uma lei maluca e uma história específica de alguém. Nunca dois no mesmo dia.
   - **Até 2 do Socorro.** O resto, historinhas normais com elenco novo.
   - Todos em 3D. Uma história em partes também pode ser "Nessa cidade" ou do Socorro e conta nos dois.
-- **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, **Vixelândia**, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
+- **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, sem nome, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
 - **Ideias para começar (busque antes):** quem diz "já tô chegando" aparece lá na hora, do jeito que estiver; toda desculpa esfarrapada acontece de verdade; apelido vira realidade; é proibido atender a campainha às 3 da manhã (boa em duas partes).
 - Avulsa que render muito mais que o normal ganha outro episódio. Os números escolhem os próximos personagens fixos.
 - Cada episódio se entende sozinho.
