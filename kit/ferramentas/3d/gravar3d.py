@@ -9,7 +9,7 @@ with sync_playwright() as p:
     x.on("pageerror",lambda e:er.append(str(e)));x.goto(f"http://127.0.0.1:{sv.server_port}/{sys.argv[1]}")
     x.wait_for_function("window.OK||window.ERRO",timeout=90000);e=x.evaluate("window.ERRO||''")
     if e:print(e);sys.exit(1)
-    x.evaluate("ready");fr=lambda t:base64.b64decode(x.evaluate(f"(draw({t}),C.toDataURL('image/jpeg',.92))").split(",")[1])
+    fr=lambda t:base64.b64decode(x.evaluate(f"(draw({t}),C.toDataURL('image/jpeg',.92))").split(",")[1])
     if sys.argv[2]=="q":
         t0=time.time()
         for t in sys.argv[3:]:open(f"q_{float(t):05.2f}.jpg","wb").write(fr(float(t)))

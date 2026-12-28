@@ -29,6 +29,9 @@ Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem
 - **O Sumido:** patinho com barba de fiapo, passou dois anos no ralo.
 - Casa: a banheira. A série pode sair dela (pia, máquina de lavar, quintal, mochila, praia).
 - Modelo 3D e código: `exemplos/3d-banheira`. Mantenha rosto, cores e voz. O que muda sempre é a história, o lugar, a luz, a câmera e o problema.
+- **Genival** (bigode, camisa verde-água, suspensório laranja) vive os Planos Malucos; voz Lucas Social. **Primo Cleiton** (ruivo, camisa rosa, óculos na cabeça, pote azul) é a visita.
+- **Nessa cidade:** **Dona Cidinha** (cabelo branco com bobes, óculos, roupão roxo, chinelo) e o **prefeito** (gorro azul, pijama, faixa amarela, pantufa de coelho). Ele é sonâmbulo e faz todas as leis malucas dormindo. A campainha parte 2 termina com ele carimbando "pão é crime": o vídeo de 31/12 continua daí. Voz Adriano.
+- Modelos desses quatro: `exemplos/3d-casa-e-cidade` (use este como o exemplo 3D a ler).
 
 ## Programação
 O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Isto vale sobre qualquer texto que fale em um episódio do Socorro por dia.

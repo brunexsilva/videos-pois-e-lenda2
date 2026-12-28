@@ -1,0 +1,3 @@
+# Exemplo mais novo (28/12/2026): a = visita que nunca vai embora, b e c = campainha partes 1 e 2
+- `elenco.js`: Genival, primo Cleiton, Dona Cidinha, prefeito, vizinhos, móveis, casinha, roda, pão e o motor de cenas (cortes no tempo exato de cada palavra). `cidade.js`: rua, praça, quarto, corredor, fachada, cozinha e folhas de lei. Usam `mundo.js` e `fontes.css` de `ferramentas/3d`.
+- Ordem: baixar a voz em `x/raw.mp3` e a resposta do ElevenLabs em `x/w.json`; escrever `x/falas.json`; `corta.py x 1.08` (a pasta `asr/` leva o transcritor citado em `ferramentas/voz_local.py`); `folha.py x 9` mostra um quadro por cena; `som.py x`; `grava.sh x` (em segundo plano, 5 a 8 minutos); `montar.sh x x.mp4`; `ouvir.py x/mix.wav`; `inspetor.py x.mp4`.
