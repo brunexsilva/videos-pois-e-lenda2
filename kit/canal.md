@@ -30,6 +30,18 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   - **Até 2 do Socorro.**
   - **O resto, a partir de 29/12/2026: "Plano Maluco" (4 a 5 por semana) e "Fábula com veneno" (1 a 2).** O dono mandou três referências em 27/12, 21h, perguntando por que não fazemos algo que viraliza. Receita em `espionagem/2026-12-27-referencias-do-dono.md`. O vídeo das 19h de 29/12 ou o primeiro horário livre é um Plano Maluco.
   - Todos em 3D. Uma história em partes também pode ser "Nessa cidade" ou do Socorro e conta nos dois.
+- **Grade de 28/12/2026 a 03/01/2027 (vale para esta semana):**
+  | Dia | Manhã, 9h | Noite, 19h (sexta 16h) |
+  |---|---|---|
+  | seg 28 | Patinhos parte 2 | Socorro e a tampa |
+  | ter 29 | Plano Maluco: a visita que nunca vai embora | Nessa cidade: é proibido atender a campainha às 3 da manhã, parte 1 |
+  | qua 30 | campainha, parte 2 | Negócio Maluco: 1 real por desculpa pronta |
+  | qui 31 | Vida Secreta dos Bichos: o cachorro e a senha da cama | Plano Maluco: a última fatia de pizza |
+  | sex 01 | Nessa cidade: pão é crime | Plano Maluco: o irmão que rouba o carregador |
+  | sáb 02 | história nova, parte 1 | a mesma, parte 2 |
+  | dom 03 | Nessa cidade: quem diz "já tô chegando" aparece na hora | Socorro, episódio 2 |
+
+  Busque cada ideia antes. Se já existir igual ou não ficar boa, troque a história e mantenha o formato do horário. Partes 1 e 2 ficam prontas juntas, na véspera da parte 1.
 - **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, sem nome, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
 - **Ideias para começar (busque antes):** quem diz "já tô chegando" aparece lá na hora, do jeito que estiver; toda desculpa esfarrapada acontece de verdade; apelido vira realidade; é proibido atender a campainha às 3 da manhã (boa em duas partes).
 - Avulsa que render muito mais que o normal ganha outro episódio. Os números escolhem os próximos personagens fixos.
