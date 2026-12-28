@@ -1,0 +1,26 @@
+# Referências mandadas pelo dono em 27/12/2026, 21h
+Lido na página do YouTube: título, números, capas e comentários. O vídeo não toca no navegador da nuvem, então ritmo de corte e narração NÃO foram vistos. Não invente esses dados.
+
+| Vídeo | Canal | Inscritos | Duração | Views | Curtidas | Idade |
+|---|---|---|---|---|---|---|
+| Quarto à prova de calor sem ar-condicionado | Nada Funciona Sozinho | 71 mil | 1:53 | 4,2 mi | 180 mil | 4 dias |
+| E se o seu mercado inteiro coubesse dentro de uma cerca? | Explicando 3D | 60 mil | 1:42 | 916 mil | 58 mil | 4 dias |
+| Quem lucra com o seu medo? (raposa, sapos e cobra) | Conscientia | 14 mil | 1:25 | 442 mil | 21 mil | 3 dias |
+
+## O que os números mostram
+- **Tema muda tudo no mesmo canal.** "Nada Funciona Sozinho" tem 35 vídeos: os primeiros, só explicação ("por que sobra água no vaso?"), fizeram 10 a 100 mil. Quando virou problema irritante + invenção exagerada + piada, fez 1 a 6,4 milhões (quarto à prova de barulho de moto 6,4 mi; escorregador 3,9 mi; garagem à prova de ladrão 3,7 mi; galinheiro à prova de gambá 1,4 mi). Mesmo assim alguns param em 6 a 40 mil: não é garantia.
+- **São mais longos que os nossos:** 85 a 113 segundos, contra 32 a 40.
+- **Problema que todo brasileiro já viveu:** calor, barulho, ladrão, falta de dinheiro.
+- **A solução cresce em camadas** e cada camada é maior que a anterior.
+- **O fim é piada de família** com pergunta de dois lados ("deixa entrar ou tranca a porta?").
+- **Fábula:** bichos, um enganador e um que percebe. O público completa com a própria vida nos comentários. Os comentários de lá viraram briga política: a nossa não pode puxar para isso.
+- Capa: personagem 3D grande no meio do problema, cenário brasileiro claro e colorido, etiqueta curta.
+
+## Nossa versão (técnica, sem copiar)
+Não usar: "à prova de..." no título, boneco de gorro e óculos, boneco de camiseta azul, os mesmos temas, falas ou cenas, nem raposa/sapos/cobra.
+
+**Formato "Plano Maluco" (70 a 100 s):** 1) problema irritante já acontecendo no quadro 0; 2) primeira tentativa simples falha em 8 s; 3) quatro a seis invenções, cada uma maior e com um defeito engraçado que cria a próxima; 4) por volta de 70%, funciona bem demais; 5) virada: o próprio exagero cria um problema pior ou a família estraga tudo; 6) pergunta de dois lados.
+Ideias, buscar antes: vizinho que pede açúcar todo dia; última fatia de pizza na geladeira; visita que nunca vai embora; irmão que rouba o carregador; fila do banheiro de manhã; cachorro que come o chinelo; mãe que acha a roupa na cadeira; churrasco com penetra.
+
+**Formato "Fábula com veneno" (60 a 90 s):** bichos ou objetos, um espertalhão, uma pista plantada cedo, revelação e troco engraçado. Tema do dia a dia (dinheiro emprestado, falso amigo, preguiçoso do grupo). Sem política e sem moral falada.
+Invenções são absurdas de propósito: nada que alguém possa imitar e se machucar.

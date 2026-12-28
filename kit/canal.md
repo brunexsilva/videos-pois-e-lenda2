@@ -27,7 +27,8 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
 - **Pedido do dono em 27/12/2026, 16h59. Semana de segunda a domingo, 14 vídeos:**
   - **2 histórias em duas partes** (4 vídeos). De preferência terça 19h + quarta 9h, e sábado 9h + sábado 19h. As duas partes ficam prontas juntas. Se a primeira parte cair na véspera, reserve também o horário da parte 2 do dia seguinte.
   - **Cerca de 4 vídeos "Nessa cidade..."**: cada um com uma lei maluca e uma história específica de alguém. Nunca dois no mesmo dia.
-  - **Até 2 do Socorro.** O resto, historinhas normais com elenco novo.
+  - **Até 2 do Socorro.**
+  - **O resto, a partir de 29/12/2026: "Plano Maluco" (4 a 5 por semana) e "Fábula com veneno" (1 a 2).** O dono mandou três referências em 27/12, 21h, perguntando por que não fazemos algo que viraliza. Receita em `espionagem/2026-12-27-referencias-do-dono.md`. O vídeo das 19h de 29/12 ou o primeiro horário livre é um Plano Maluco.
   - Todos em 3D. Uma história em partes também pode ser "Nessa cidade" ou do Socorro e conta nos dois.
 - **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, sem nome, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
 - **Ideias para começar (busque antes):** quem diz "já tô chegando" aparece lá na hora, do jeito que estiver; toda desculpa esfarrapada acontece de verdade; apelido vira realidade; é proibido atender a campainha às 3 da manhã (boa em duas partes).
@@ -48,7 +49,7 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
 Família em geral, a partir de uns 10 anos, com piada que adulto também pega. Não é canal feito para criança pequena: nada de aula, musiquinha infantil ou "amiguinhos".
 
 ## Roteiro
-Siga `atencao.md` e `agentes/02-roteirista.md`. 85 a 120 palavras, 32 a 40 segundos.
+Siga `atencao.md` e `agentes/02-roteirista.md`. 85 a 120 palavras, 32 a 40 segundos. **Plano Maluco e Fábula: 60 a 100 segundos, 170 a 270 palavras**, com situação nova a cada 8 a 12 segundos; se não houver situação nova, corte. Isto vale sobre os limites de duração dos outros manuais. Antes, compare o número de letras com o crédito de voz. Com 7 dias, compare com os curtos: fica o que render mais.
 
 ## Visual
 Só 3D. 1080x1920, legenda legível, nada importante abaixo de y 1600, sem logotipo ou personagem protegido. Evite luz piscando mais de 3 vezes por segundo.
