@@ -71,3 +71,15 @@ O que dá para usar já:
 - Curtidas e inscritos ainda são poucos para comparar vídeos. São indícios, não prova.
 - Papai Noel tinha 423 com 14 horas e 460 com 21: já estava parando. O peixe continua sem distribuição.
 - Próxima medição: patinhos e Socorro com 48 horas de vida.
+
+### Leitura de 27/12/2026, 21h12
+| Vídeo | Idade | Visualizações |
+|---|---|---|
+| Patinhos parte 1 (3D) | 1,5 h às 20h29 | 406 |
+| Patinhos parte 1 (3D) | 2,2 h | 518 |
+| Peixe | 12 h | 8 (não distribuído) |
+| Papai Noel | 23 h | 470 (parado) |
+| Jingle Bells | 2,5 dias | 1,2 mil |
+| Panetone | 3 dias | 2 mil |
+
+Patinhos passou o Papai Noel em 2,2 h. O ritmo já caiu: 406 na primeira 1,5 h e mais 112 em 43 minutos. É um vídeo só; confirme com a parte 2 e o Socorro na mesma idade. Nome e @ do canal já aparecem como Conto Maluco e @contomaluco3d. 7 inscritos.
