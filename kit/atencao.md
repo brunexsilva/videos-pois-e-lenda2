@@ -129,3 +129,10 @@ Patinhos parte 2: 883 com 4,6 h (parte 1 tinha 518 com 2,2 h e 1.345 com 11,5 h)
 ### Patinhos parte 1, YouTube Studio, 28/12/2026, 14h31 (19,5 h de vida)
 676 visualizações intencionais, duração média 0:24 de 0:31 (cerca de 77%), 10 curtidas (1,5 a cada 100 intencionais), 1 compartilhamento. Subiu forte nas primeiras 5 a 6 horas, depois quase parou e voltou a subir devagar de manhã.
 Leitura: quem entra fica bastante; o que falta é vontade de curtir e mandar para alguém. **Todo vídeo novo precisa de um "motivo para mandar":** uma cena ou frase que lembre alguém conhecido ("manda para aquela visita que nunca vai embora"), dentro da piada final, sem pedir curtida. Meta: 3 curtidas a cada 100 intencionais e 5 compartilhamentos nas primeiras 24 h.
+
+## Leitura de 28/12/2026, 19h45 (página do canal)
+Visualizações: panetone 2,1 mil, patinhos 1 1,5 mil, jingle 1,2 mil, patinhos 2 1,1 mil, Papai Noel 613, peixe 13. Socorro ep. 1 tinha saído havia 45 minutos.
+- O horário não explica: saiu às 19h e deu 1,5 mil, saiu às 9h27 e deu 1,1 mil. Os dois param perto de mil, que parece ser o lote de teste. O que passa daí tem de segurar mais gente (melhor até hoje: 52% continuaram; meta 60%).
+- **Abertura, regra nova:** a primeira palavra já é a ordem, o susto ou o absurdo. Nada de pergunta ou cena de preparação antes. O rosto ou o problema ocupa mais da metade do quadro 0, com movimento forte. O vídeo da visita começava com 1,7 s de conversa parada; foi cortado para abrir em "NUNCA ofereça café!".
+- **Teste antes de entregar:** tire os 2 primeiros segundos do vídeo pronto. Se a história continuar fazendo sentido, corte-os de verdade.
+- Nada de rua vazia ou cenário sem personagem por mais de 1 segundo.
