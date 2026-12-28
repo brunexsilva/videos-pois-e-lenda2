@@ -6,6 +6,17 @@
 
 O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o YouTube ainda mostrar um nome antigo, o dono ainda não trocou; não cite nome de canal nos vídeos.
 
+## MODO ECONOMIA (vale de 28/12 até quinta, 31/12/2026, meia-noite)
+Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem que durar até quinta à meia-noite. Pode postar sem perguntar nada a ele. Vale sobre qualquer texto, inclusive o das tarefas. Depois de quinta, ignore esta seção.
+- Os dois vídeos por dia continuam. Se perceber que não dá para os dois, faça primeiro o que sai mais cedo e entregue um bem feito. Prioridade: parte 2 de história já começada, Mega da Virada (30/12, 19h) e Ano-Novo (01/01, 9h).
+- Sem ajudantes (subagentes), sem espionagem, sem pesquisa na internet, sem navegador e sem relatório de números. A grade já está decidida.
+- Se há roteiro em `roteiros/`, siga como está. Se não há, escreva uma versão só.
+- Leia só: este arquivo, `atencao.md`, `fila/LEIA.md`, o roteiro do dia e UM exemplo 3D. Reaproveite cenário, personagem, luz e trilha do exemplo.
+- Olhe poucas imagens: uma folha única com 8 a 10 quadros pequenos antes de gravar e outra no fim. Corrija só o que estiver quebrado, ilegível ou feio de verdade. Uma gravação final por vídeo.
+- Não imprima arquivos nem registros longos na tela. Espere a gravação com um comando só, sem ficar conferindo.
+- O que NÃO se corta: voz conferida, `inspetor.py`, crédito da voz no título, postar uma vez só e na ordem.
+- Resumo ao dono: no máximo 3 linhas.
+
 ## O canal
 - **Nome:** Conto Maluco
 - **Frase:** Historinhas em 3D todo dia
