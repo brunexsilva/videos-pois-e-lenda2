@@ -16,6 +16,24 @@ O dono do canal pediu para usar isto como o "pacote de inteligência" do canal. 
 11. **Som:** efeito em cada ação, trilha que muda com a emoção, meio segundo de silêncio antes da revelação.
 12. **Final:** a última frase paga a promessa e, se der, emenda com a primeira. No máximo UM pedido, ligado à história ("conta aí se você já achou um"). Nada de "curte, comenta, compartilha e se inscreve".
 
+## Onde o público do canal sai (curva real, lida em 28/12/2026). Obrigatório
+Base: `audience_watch_ratio` do Panetone e do Jingle Bells. São só 2 vídeos e fora do 3D, mas a queda bate com o que estava na tela.
+| Momento | O que aconteceu | O que fazer |
+|---|---|---|
+| 0 a 1 s | 55% (Panetone) e 62% (Jingle) nem contaram como visualização engajada. Quadro 0 do Panetone: boneco pequeno e tela vazia. Do Jingle: cortina fechada, sem personagem. | Quadro 0 com o personagem grande, a confusão JÁ acontecendo e a primeira palavra falada até 0,15 s. Nada entrando, abrindo ou crescendo. |
+| 4 a 6,5 s | Panetone: 1,23 → 1,05 logo depois de responder "é lenda!". | Nunca responda a pergunta da abertura antes de 80% do vídeo. Quem já sabe, sai. |
+| 9 a 10 s | Panetone: 0,98 → 0,87 na tela de "provas", sem personagem. | Nenhuma cena sem personagem ou sem algo acontecendo com ele. |
+| 7,6 a 12,6 s | Jingle: 0,90 → 0,46, metade saiu em 5 segundos, durante data, lugar e quase a mesma tela parada. | Nada de explicação, data ou lugar. A imagem muda de verdade a cada 2,5 s no máximo. |
+| Fim | Panetone 0,50; Jingle 0,27. | Última piada nos 2 s finais e corta. Sem despedida. |
+
+**Regras que saem disso, com conferência antes de entregar:**
+1. Aos **4 s**, o problema piora (primeira virada). Aos **8 a 10 s**, vem uma surpresa maior que a abertura. É onde perdemos gente.
+2. Nos vídeos de 60 a 100 s, uma virada nova a cada 7 a 8 s, e por volta da metade uma promessa em aberto ("e eu ainda nem tinha visto o porão").
+3. Escreva ao lado de cada frase do roteiro: "por que a pessoa fica para a próxima?". Sem resposta, corte a frase.
+4. Olhe os quadros de 0, 1, 2, 4, 6, 8, 10 e 12 s lado a lado. Se dois vizinhos parecerem o mesmo, refaça.
+5. Se a história aguenta só 45 s, faça 45 s. Não estique para chegar a 60.
+Meta: passar de 50% de engajadas (hoje 45% e 38%) e terminar acima de 0,60. Quando a curva dos patinhos sair (demora uns 2 dias), compare e corrija esta tabela.
+
 ## O que faz cada coisa
 - **Inscrever:** série em partes, com a próxima já marcada; promessa clara do canal.
 - **Compartilhar:** surpresa que dá vontade de contar para alguém; piada com que a pessoa se identifica.
@@ -92,3 +110,6 @@ Patinhos passou o Papai Noel em 2,2 h. O ritmo já caiu: 406 na primeira 1,5 h e
 | Papai Noel | 35,5 h | 564 | 7 |
 | Jingle Bells | 2,9 dias | 1.244 | 17 |
 | Panetone | 3,6 dias | 2.108 | 25 |
+
+### Leitura de 28/12/2026, 14h (canal)
+Patinhos parte 2: 883 com 4,6 h (parte 1 tinha 518 com 2,2 h e 1.345 com 11,5 h). Patinhos parte 1: 1,4 mil. Papai Noel 588. Peixe 12. 8 inscritos.
