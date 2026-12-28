@@ -83,3 +83,12 @@ O que dá para usar já:
 | Panetone | 3 dias | 2 mil |
 
 Patinhos passou o Papai Noel em 2,2 h. O ritmo já caiu: 406 na primeira 1,5 h e mais 112 em 43 minutos. É um vídeo só; confirme com a parte 2 e o Socorro na mesma idade. Nome e @ do canal já aparecem como Conto Maluco e @contomaluco3d. 7 inscritos.
+
+### Leitura de 28/12/2026, 6h28 (números do Buffer)
+| Vídeo | Idade | Visualizações | Curtidas |
+|---|---|---|---|
+| Patinhos parte 1 (3D) | 11,5 h | 1.345 | 10 |
+| Peixe | 18,5 h | 8 (não distribuído) | 2 |
+| Papai Noel | 35,5 h | 564 | 7 |
+| Jingle Bells | 2,9 dias | 1.244 | 17 |
+| Panetone | 3,6 dias | 2.108 | 25 |

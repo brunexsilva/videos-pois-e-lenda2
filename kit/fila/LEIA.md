@@ -20,7 +20,7 @@ O vídeo do peixe subiu e ficou público no mesmo minuto, às 9h, e passou 7 hor
 2. Pegue o código do vídeo (`externalLink` em `get_post`, ou a lista do canal no Windsor).
 3. No Windsor, `youtube_update_video_details` com `privacy_status: private` e `publish_at` no horário da fila. Isso não gasta o envio diário do Windsor. O próprio YouTube publica.
 4. Confirme no canal que está privado e grave `agendado (Buffer, código)`.
-- O Buffer grátis aceita **1 envio por dia** no YouTube, contando o que já saiu no dia.
+- O Buffer grátis aceita **1 envio por dia** no YouTube: são **24 horas corridas** desde o último envio feito pelo Buffer (em 28/12/2026 ele recusou às 06h39 porque o anterior saiu às 09h01 do dia 27). Antes disso, nem tente: veja `sentAt` do último post com `via: buffer`.
 - Se o passo 3 falhar duas vezes, use `privacy_status: public` o mais perto possível do horário, e avise.
 
 ## Trava contra repetição
