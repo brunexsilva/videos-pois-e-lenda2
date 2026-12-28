@@ -33,3 +33,13 @@ Invenções são absurdas de propósito: nada que alguém possa imitar e se mach
 
 **Nossa versão, dentro do Plano Maluco (1 a 2 por semana): "Negócio Maluco".** Alguém abre um negócio simples com uma ideia absurda, ganha dinheiro, cresce rápido demais e o próprio truque derruba tudo. Ex.: cobra 1 real por desculpa pronta; aluga lugar na fila; vende silêncio para vizinho barulhento. É história, não aula: sem conselho de dinheiro, sem promessa de ganho, sem golpe ensinado. Termine com "que negócio eu abro agora?", para o público escolher o próximo.
 **Personagem fixo novo:** crie um adulto brasileiro nosso, com nome e visual próprios (sem boné e sem uniforme azul-marinho), que viva os Planos Malucos e os Negócios Malucos. Guarde modelo, cores e voz em `exemplos/` e registre em `canal.md`.
+
+## Quinta referência (27/12, 21h06)
+"Carro na contramão? NUNCA jogue pra esquerda", canal O Mundo Não É Um Morango: só 5,95 mil inscritos, 1:06, 1,6 milhão de views, 33 mil curtidas, 2 dias.
+- Prova de que canal pequeno estoura: o tema pesou mais que o número de inscritos.
+- Quem assiste está DENTRO do perigo ("você") e precisa escolher em segundos. O título proíbe a reação natural.
+- Comentário fixado do canal: "Você desvia pra ESQUERDA ou DIREITA?". Muita gente conta a própria história.
+
+**Nossa versão: não é formato novo, é ABERTURA** para Plano Maluco, Fábula e "Nessa cidade". Pelo menos 2 por semana começam com "você" dentro de uma enrascada absurda, uma escolha de dois lados e um "NUNCA faça..." que o personagem faz. Ex.: "A visita sentou no sofá. NUNCA ofereça café." Na última cena, repita a escolha.
+Não fazer dica real de trânsito, emergência ou saúde: o canal é de história inventada, e dica errada machuca gente.
+O comentário fixado é o dono quem coloca, se quiser: ponha a pergunta pronta no resumo.
