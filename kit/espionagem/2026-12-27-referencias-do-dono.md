@@ -43,3 +43,13 @@ Invenções são absurdas de propósito: nada que alguém possa imitar e se mach
 **Nossa versão: não é formato novo, é ABERTURA** para Plano Maluco, Fábula e "Nessa cidade". Pelo menos 2 por semana começam com "você" dentro de uma enrascada absurda, uma escolha de dois lados e um "NUNCA faça..." que o personagem faz. Ex.: "A visita sentou no sofá. NUNCA ofereça café." Na última cena, repita a escolha.
 Não fazer dica real de trânsito, emergência ou saúde: o canal é de história inventada, e dica errada machuca gente.
 O comentário fixado é o dono quem coloca, se quiser: ponha a pergunta pronta no resumo.
+
+## Sexta referência (27/12, 21h07)
+"Você foi comprar dipirona", canal Igor Eckert: 68,6 mil inscritos, 2:29, 4,3 milhões de views, 262 mil curtidas, 2.866 comentários, 2 semanas. É a maior em views das seis.
+- Título com ação banal e "você": quem lê já fez aquilo.
+- Assunto que todo brasileiro tem em casa e DEFENDE. Os comentários mais curtidos são gente defendendo (11 mil e 9,8 mil curtidas).
+- Curtida alta para as views: cerca de 6 em cada 100.
+
+**Nossa versão: turbina o "Nessa cidade".** Título e primeira fala: "Você foi [ação banal]... mas nessa cidade isso é proibido." A lei proíbe uma paixão do brasileiro, para dar vontade de defender: pão de queijo, café passado, chinelo, feijão, farofa, sentar na calçada, pôr arroz em cima do feijão, tomar dois banhos por dia. Uma pessoa quebra a lei, é perseguida, e a virada mostra o motivo absurdo da proibição.
+**Primeiro a fazer:** "Você foi comprar pão... mas nessa cidade pão é crime". Buscar antes.
+Não fazer: remédio, saúde, indústria ou país como vilão. O nosso é inventado.
