@@ -24,3 +24,12 @@ Ideias, buscar antes: vizinho que pede açúcar todo dia; última fatia de pizza
 
 **Formato "Fábula com veneno" (60 a 90 s):** bichos ou objetos, um espertalhão, uma pista plantada cedo, revelação e troco engraçado. Tema do dia a dia (dinheiro emprestado, falso amigo, preguiçoso do grupo). Sem política e sem moral falada.
 Invenções são absurdas de propósito: nada que alguém possa imitar e se machucar.
+
+## Quarta referência (27/12, 21h04)
+"Como uma hamburgueria dá lucro?", canal Nata Digital: 14,3 mil inscritos, 2:11, 625 mil views, 37 mil curtidas, 3 dias.
+- Dinheiro + comida + negócio pequeno que todo mundo conhece. Pergunta curta no título.
+- Tem personagem fixo com nome, e o público fala com ele e pede o próximo ("faz de loja de roupa", "faz de sorveteria").
+- Um comentário elogiado cita o grito do começo: som forte no primeiro segundo chama atenção.
+
+**Nossa versão, dentro do Plano Maluco (1 a 2 por semana): "Negócio Maluco".** Alguém abre um negócio simples com uma ideia absurda, ganha dinheiro, cresce rápido demais e o próprio truque derruba tudo. Ex.: cobra 1 real por desculpa pronta; aluga lugar na fila; vende silêncio para vizinho barulhento. É história, não aula: sem conselho de dinheiro, sem promessa de ganho, sem golpe ensinado. Termine com "que negócio eu abro agora?", para o público escolher o próximo.
+**Personagem fixo novo:** crie um adulto brasileiro nosso, com nome e visual próprios (sem boné e sem uniforme azul-marinho), que viva os Planos Malucos e os Negócios Malucos. Guarde modelo, cores e voz em `exemplos/` e registre em `canal.md`.
