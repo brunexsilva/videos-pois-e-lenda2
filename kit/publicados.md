@@ -7,7 +7,7 @@
 | 2026-12-25 | Jingle Bells nasceu como música de Natal | LENDA | música | teatro de sombras | st1 | o objeto conta a própria história | sininho | caixinha de música e cravo | 7ZKM7cgWuMU | Boston University, Snopes, History.com |
 | 2026-12-27 (9h) | Peixe só tem memória de três segundos | LENDA | bichos | azulejo | st0 (vel. 0,98) | documentário de natureza | peixinho dourado pintado em azulejo | choro com violão, flauta e pandeiro (104 bpm) | fxZc8R6Z5T8 | Discover Wildlife, ScienceBlog, NPR, Phys.org, Live Science |
 | 2026-12-27 (19h) | 29 mil brinquedos caíram no mar em 1992 (parte 1) | VERDADE | história | 3D brinquedo brilhante | st7 com tom agudo | o personagem pede socorro e conta | pato de banheira | polca com acordeão | kYvAwcBoUqA | Johns Hopkins Magazine, Science Museum Group, Big Think, ScienceBlog |
-| 2026-12-28 (9h) | Os patinhos presos no gelo do Ártico (parte 2) | VERDADE | história | 3D brinquedo brilhante | st7 com tom agudo | continuação | pato de banheira | celesta e marimba | na fila | as mesmas da parte 1 |
+| 2026-12-28 (9h) | Os patinhos presos no gelo do Ártico (parte 2) | VERDADE | história | 3D brinquedo brilhante | st7 com tom agudo | continuação | pato de banheira | celesta e marimba | VFwBfJ9QN44 | as mesmas da parte 1 |
 | 2026-12-28 (19h) | Socorro e a tampa do ralo (episódio 1) | história inventada | banheira | 3D brinquedo brilhante | st7 com tom 1,26 e st9 no ralo | regra proibida e nome mal entendido | pato Socorro | clarinete furtivo, terror cômico, polca | na fila | não se aplica |
 
 A partir de 28/12/2026 às 19h o canal só tem história inventada em 3D. Os anteriores ficam como registro.
