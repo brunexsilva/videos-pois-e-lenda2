@@ -9,5 +9,6 @@
 | 2026-12-27 (19h) | 29 mil brinquedos caíram no mar em 1992 (parte 1) | VERDADE | história | 3D brinquedo brilhante | st7 com tom agudo | o personagem pede socorro e conta | pato de banheira | polca com acordeão | kYvAwcBoUqA | Johns Hopkins Magazine, Science Museum Group, Big Think, ScienceBlog |
 | 2026-12-28 (9h) | Os patinhos presos no gelo do Ártico (parte 2) | VERDADE | história | 3D brinquedo brilhante | st7 com tom agudo | continuação | pato de banheira | celesta e marimba | VFwBfJ9QN44 | as mesmas da parte 1 |
 | 2026-12-28 (19h) | Socorro e a tampa do ralo (episódio 1) | história inventada | banheira | 3D brinquedo brilhante | st7 com tom 1,26 e st9 no ralo | regra proibida e nome mal entendido | pato Socorro | clarinete furtivo, terror cômico, polca | -6uYrPfZSXU | não se aplica |
+| 2026-12-29 (9h) | Plano Maluco: a visita que nunca vai embora | história inventada | casa | 3D brinquedo brilhante, casa que se transforma e foge | Lucas Social (ElevenLabs) | plano que dá errado cinco vezes, em primeira pessoa | Genival e o primo Cleiton | polca, tensa, celesta | (na fila) | não se aplica |
 
 A partir de 28/12/2026 às 19h o canal só tem história inventada em 3D. Os anteriores ficam como registro.
