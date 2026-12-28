@@ -10,18 +10,22 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
-## Quem envia
-- Só a tarefa "enviar os vídeos do dia" envia, e mais ninguém. A tarefa de produção nunca envia.
-- **09:00 → Buffer. 19:00 (sexta 16:00) → Windsor.** Cada vídeo vai por UMA ferramenta só. Nunca mande o mesmo vídeo pelas duas.
+## Quem envia (mudou em 28/12/2026; vale a partir dos vídeos de 29/12)
+- **09:00 → Windsor**, na tarefa das 06h38. O limite do Windsor zera por volta das 5h.
+- **19:00 (sexta 16:00) → Buffer**, na tarefa das 12h38.
+- Motivo: o Buffer grátis só aceita 1 envio a cada **24 horas corridas**. Às 06h38 ele recusaria todo dia; às 12h38 sobra tempo até a noite.
+- Isto vale mais que o campo "Enviar por" de arquivo antigo. Só em 28/12/2026 ficou ao contrário (manhã pelo Buffer às 09h04, noite pelo Windsor).
+- Cada vídeo vai por UMA ferramenta só. A tarefa de produção nunca envia. O vídeo da noite só é enviado depois de o da manhã estar publicado ou agendado.
 
-## Jeito novo de mandar pelo Buffer (27/12/2026)
-O vídeo do peixe subiu e ficou público no mesmo minuto, às 9h, e passou 7 horas com 3 visualizações. Os que subiram horas antes, privados, não tiveram isso. Não dá para provar que foi a causa, mas o jeito mais seguro é subir antes:
-1. Cedo, `create_post` no Buffer com `mode: shareNow` e `privacy: private`.
-2. Pegue o código do vídeo (`externalLink` em `get_post`, ou a lista do canal no Windsor).
-3. No Windsor, `youtube_update_video_details` com `privacy_status: private` e `publish_at` no horário da fila. Isso não gasta o envio diário do Windsor. O próprio YouTube publica.
-4. Confirme no canal que está privado e grave `agendado (Buffer, código)`.
-- O Buffer grátis aceita **1 envio por dia** no YouTube: são **24 horas corridas** desde o último envio feito pelo Buffer (em 28/12/2026 ele recusou às 06h39 porque o anterior saiu às 09h01 do dia 27). Antes disso, nem tente: veja `sentAt` do último post com `via: buffer`.
-- Se o passo 3 falhar duas vezes, use `privacy_status: public` o mais perto possível do horário, e avise.
+## Como mandar
+**Windsor (manhã):** `youtube_upload_video`, conta 259751, `video_url` = https://raw.githubusercontent.com/brunexsilva/videos-pois-e-lenda2/main/ + arquivo, título e descrição da fila, `category_id` "24", `made_for_kids` false, `privacy_status` private e `publish_at` hoje às 09:00:00-03:00. Se já passou das 08:50, 20 minutos a partir de agora.
+
+**Buffer (noite), subindo antes e escondido:**
+1. Em `list_posts`, veja o `sentAt` do último post com `via: buffer`. Se ainda não fez 24 horas, espere completar 24 horas e 2 minutos antes de tentar.
+2. `upload_asset` com a mesma URL; espere `ready` em `list_assets`; `create_post` com schedulingType automatic, mode `shareNow`, text = descrição, metadata.youtube: type short, title = título, categoryId "24", privacy "private", madeForKids false.
+3. Pegue o código (`externalLink` em `get_post`, ou a lista do canal no Windsor).
+4. No Windsor, `youtube_update_video_details` com `privacy_status: private` e `publish_at` no horário da fila. Não gasta o envio diário.
+5. Confirme no canal que está privado e grave `agendado (Buffer, código)`. Se o passo 4 falhar duas vezes, use `privacy_status: public` o mais perto possível do horário, e avise.
 
 ## Trava contra repetição
 1. Antes de enviar, procure o título em três lugares: vídeos do canal no YouTube, posts do Buffer (agendados, enviando e enviados) e esta fila com `publicados.md`. Achou em qualquer um: não envie, só acerte a situação.
@@ -38,6 +42,6 @@ Quem vai produzir primeiro cria o arquivo do horário na fila com `Situação: p
 - Pelo menos 5 horas entre dois vídeos, e no máximo 2 por dia.
 - Parte 2 só é enviada depois de confirmar que a parte 1 está publicada ou agendada para antes. Nenhum outro vídeo entra entre a parte 1 e a parte 2.
 - Se um vídeo atrasar, empurre os seguintes de número maior para os próximos horários livres. Não pule nem junte.
-- Sem canal do YouTube conectado no Buffer: use só o horário das 19h (sexta 16h), 1 por dia, mantendo a ordem.
+- Sem canal do YouTube conectado no Buffer: use só o horário das 9h, pelo Windsor, 1 por dia, mantendo a ordem. O vídeo da noite passa para as 9h do dia seguinte.
 
 Apague os arquivos com mais de 3 dias que já foram publicados.
