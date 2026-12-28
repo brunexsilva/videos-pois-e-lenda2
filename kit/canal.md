@@ -35,7 +35,7 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   |---|---|---|
   | seg 28 | Patinhos parte 2 | Socorro e a tampa |
   | ter 29 | Plano Maluco: a visita que nunca vai embora | Nessa cidade: é proibido atender a campainha às 3 da manhã, parte 1 |
-  | qua 30 | campainha, parte 2 | **Mega da Virada: ganhei 1 bilhão e só comprei besteira** (roteiro pronto em `roteiros/2026-12-30-mega-da-virada.md`, pedido do dono) |
+  | qua 30 | campainha, parte 2 | **Mega da Virada: ganhei 1 bilhão e comprei tudo (luxo)** (roteiro pronto em `roteiros/2026-12-30-mega-da-virada.md`, pedido do dono) |
   | qui 31 | Vida Secreta dos Bichos: o cachorro e a senha da cama | Nessa cidade: pão é crime |
   | sex 01 | **Ano novo: 14 parentes dormindo na sala** (roteiro pronto em `roteiros/2027-01-01-ano-novo.md`, pedido do dono) | Plano Maluco: o irmão que rouba o carregador |
   | sáb 02 | história nova, parte 1 | a mesma, parte 2 |
