@@ -32,7 +32,7 @@ Base: `audience_watch_ratio` do Panetone e do Jingle Bells. São só 2 vídeos e
 3. Escreva ao lado de cada frase do roteiro: "por que a pessoa fica para a próxima?". Sem resposta, corte a frase.
 4. Olhe os quadros de 0, 1, 2, 4, 6, 8, 10 e 12 s lado a lado. Se dois vizinhos parecerem o mesmo, refaça.
 5. Se a história aguenta só 45 s, faça 45 s. Não estique para chegar a 60.
-Meta: passar de 50% de engajadas (hoje 45% e 38%) e terminar acima de 0,60. Quando a curva dos patinhos sair (demora uns 2 dias), compare e corrija esta tabela.
+Meta: **60% em "Continuaram assistindo"** (número do YouTube Studio; o melhor até agora é 52,2%, Patinhos parte 1) e terminar acima de 0,60. O `engaged_views/views` do Windsor é parecido, mas não igual: não misture os dois. Quando a curva dos patinhos sair (demora uns 2 dias), compare e corrija esta tabela.
 
 ## O que faz cada coisa
 - **Inscrever:** série em partes, com a próxima já marcada; promessa clara do canal.
@@ -113,3 +113,15 @@ Patinhos passou o Papai Noel em 2,2 h. O ritmo já caiu: 406 na primeira 1,5 h e
 
 ### Leitura de 28/12/2026, 14h (canal)
 Patinhos parte 2: 883 com 4,6 h (parte 1 tinha 518 com 2,2 h e 1.345 com 11,5 h). Patinhos parte 1: 1,4 mil. Papai Noel 588. Peixe 12. 8 inscritos.
+
+### YouTube Studio, print do dono em 28/12/2026, 14h07 (até 27/12)
+| Vídeo | Visualizações | Continuaram assistindo |
+|---|---|---|
+| Patinhos parte 1 (3D) | 1.349 | **52,2%** |
+| Panetone | 2.117 | 49,5% |
+| Jingle Bells | 1.244 | 36,6% |
+| Peixe | 7 | 30,0% (amostra pequena demais) |
+| Papai Noel | 568 | 28,6% |
+| Canal | 5.285 | 44,3% |
+
+61 curtidas e +6 inscritos no período. O primeiro vídeo em 3D é o que mais segura no começo. Papai Noel (pixel, texto em caixa) é o pior: nada de abertura que precise ser lida.
