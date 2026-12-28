@@ -36,10 +36,12 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   | seg 28 | Patinhos parte 2 | Socorro e a tampa |
   | ter 29 | Plano Maluco: a visita que nunca vai embora | Nessa cidade: é proibido atender a campainha às 3 da manhã, parte 1 |
   | qua 30 | campainha, parte 2 | Negócio Maluco: 1 real por desculpa pronta |
-  | qui 31 | Vida Secreta dos Bichos: o cachorro e a senha da cama | Plano Maluco: a última fatia de pizza |
-  | sex 01 | Nessa cidade: pão é crime | Plano Maluco: o irmão que rouba o carregador |
+  | qui 31 | Vida Secreta dos Bichos: o cachorro e a senha da cama | Nessa cidade: pão é crime |
+  | sex 01 | **Ano novo: 14 parentes dormindo na sala** (roteiro pronto em `roteiros/2027-01-01-ano-novo.md`, pedido do dono) | Plano Maluco: o irmão que rouba o carregador |
   | sáb 02 | história nova, parte 1 | a mesma, parte 2 |
   | dom 03 | Nessa cidade: quem diz "já tô chegando" aparece na hora | Socorro, episódio 2 |
+
+  A história da última fatia de pizza foi descartada pelo dono em 28/12: não fazer.
 
   Busque cada ideia antes. Se já existir igual ou não ficar boa, troque a história e mantenha o formato do horário. Partes 1 e 2 ficam prontas juntas, na véspera da parte 1.
 - **Como fazer "Nessa cidade" sem ser cópia:** é sempre a mesma cidade nossa, sem nome, com praça, padaria, escola e prefeito, e cada episódio revela uma lei nova. A lei vem na primeira frase e nasce de uma mania brasileira. O episódio é sobre UMA pessoa com um motivo para quebrar a lei, tem virada e termina em piada ou susto. Busque a lei no YouTube antes. Lotado, não usar: abraço, tempo de vida, bateria, sombra, mentira que faz crescer, mãe que diz "tô bem", chuva.
