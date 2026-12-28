@@ -62,3 +62,15 @@ Não fazer: remédio, saúde, indústria ou país como vilão. O nosso é invent
 
 **Nossa versão: "Vida Secreta dos Bichos" (até 1 por semana, dentro das Fábulas).** O motivo é inventado e claramente absurdo. Ex.: o cachorro late para o carteiro porque os dois são rivais desde outra vida; o gato derruba o copo porque está testando a gravidade para o chefe; o cachorro gira antes de deitar para digitar a senha da cama. Feche com carinho e pergunta: "cachorro ou gato?".
 Não apresentar como fato nem dar conselho de saúde ou adestramento.
+
+## Oitava referência (27/12, 21h09)
+"Terreno de esquina com a casa no meio é quintal jogado no lixo", canal Explicando 3D: 60,1 mil inscritos, 1:37, 1,2 milhão de views em 1 dia, 82 mil curtidas, 557 comentários. A mais rápida das oito. No mesmo canal, outros vídeos recentes estão em 2 a 22 mil.
+- Título é OPINIÃO forte que cutuca quem fez diferente. Os comentários discordam e contam casos.
+- Tudo é visual: antes e depois no mesmo terreno, dá para entender sem som.
+- **Casa é o tema que mais se repete no que o dono manda:** quarto do calor, sítio, terreno de esquina.
+
+**Nossa versão:**
+1. Pelo menos metade dos Planos Malucos acontece numa CASA sendo transformada, com antes e depois no mesmo ângulo de câmera. A casa cresce, gira, dobra ou ganha andares na frente do público.
+2. Um título de opinião por semana, sobre bobagem. Ex.: "Sala de visita é o cômodo mais inútil da casa"; "Quem inventou a escada odiava a sua avó".
+3. História inventada e obra absurda: nada de planta, medida ou conselho de construção como se fosse de verdade.
+**Primeiro Plano Maluco (29/12): a visita que nunca vai embora, e o dono que transforma a casa inteira para expulsar ela.**
