@@ -125,3 +125,7 @@ Patinhos parte 2: 883 com 4,6 h (parte 1 tinha 518 com 2,2 h e 1.345 com 11,5 h)
 | Canal | 5.285 | 44,3% |
 
 61 curtidas e +6 inscritos no período. O primeiro vídeo em 3D é o que mais segura no começo. Papai Noel (pixel, texto em caixa) é o pior: nada de abertura que precise ser lida.
+
+### Patinhos parte 1, YouTube Studio, 28/12/2026, 14h31 (19,5 h de vida)
+676 visualizações intencionais, duração média 0:24 de 0:31 (cerca de 77%), 10 curtidas (1,5 a cada 100 intencionais), 1 compartilhamento. Subiu forte nas primeiras 5 a 6 horas, depois quase parou e voltou a subir devagar de manhã.
+Leitura: quem entra fica bastante; o que falta é vontade de curtir e mandar para alguém. **Todo vídeo novo precisa de um "motivo para mandar":** uma cena ou frase que lembre alguém conhecido ("manda para aquela visita que nunca vai embora"), dentro da piada final, sem pedir curtida. Meta: 3 curtidas a cada 100 intencionais e 5 compartilhamentos nas primeiras 24 h.
