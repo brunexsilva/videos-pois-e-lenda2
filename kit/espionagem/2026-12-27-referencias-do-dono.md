@@ -53,3 +53,12 @@ O comentário fixado é o dono quem coloca, se quiser: ponha a pergunta pronta n
 **Nossa versão: turbina o "Nessa cidade".** Título e primeira fala: "Você foi [ação banal]... mas nessa cidade isso é proibido." A lei proíbe uma paixão do brasileiro, para dar vontade de defender: pão de queijo, café passado, chinelo, feijão, farofa, sentar na calçada, pôr arroz em cima do feijão, tomar dois banhos por dia. Uma pessoa quebra a lei, é perseguida, e a virada mostra o motivo absurdo da proibição.
 **Primeiro a fazer:** "Você foi comprar pão... mas nessa cidade pão é crime". Buscar antes.
 Não fazer: remédio, saúde, indústria ou país como vilão. O nosso é inventado.
+
+## Sétima referência (27/12, 21h08)
+"Seu cachorro faz isso por um motivo raro!" (título visto em inglês, tradução minha), canal Pedro Salviano: 1,52 milhão de inscritos, 0:58, 1,3 milhão de views, 64 mil curtidas, 608 comentários, 7 dias. Canal grande: o número de inscritos ajuda, então pesa menos como prova.
+- Bicho de estimação + coisa que todo cachorro faz + segredo guardado no título.
+- Emoção: gente contando do próprio bicho, e cachorro contra gato nos comentários.
+- 58 segundos bastam: não estique história curta.
+
+**Nossa versão: "Vida Secreta dos Bichos" (até 1 por semana, dentro das Fábulas).** O motivo é inventado e claramente absurdo. Ex.: o cachorro late para o carteiro porque os dois são rivais desde outra vida; o gato derruba o copo porque está testando a gravidade para o chefe; o cachorro gira antes de deitar para digitar a senha da cama. Feche com carinho e pergunta: "cachorro ou gato?".
+Não apresentar como fato nem dar conselho de saúde ou adestramento.
