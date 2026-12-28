@@ -18,7 +18,7 @@ R=[]
 def t(n,ok,av,m):R.append(n);print(('OK        ' if ok else 'ATENÇÃO   ' if av else 'REPROVADO ')+n+': '+m)
 t('tamanho',(vi['width'],vi['height'])==(1080,1920),False,f"{vi['width']}x{vi['height']}")
 t('peso',mb<=90,False,f'{mb:.1f} MB (até 90)')
-t('duração',28<=d<=42,d<=60,f'{d:.1f} s (alvo 30 a 38)')
+t('duração',28<=d<=42 or 60<=d<=100,28<=d<=115,f'{d:.1f} s (curto 30 a 38; Plano Maluco e Fábula 60 a 100)')
 t('trocas de imagem',len(c)/d*60>=18,True,f'{len(c)} ({len(c)/d*60:.0f} por minuto; alvo 21 ou mais)')
 t('primeira troca',g[0]<=2.6,True,f'{g[0]:.1f} s (alvo até 2,4)')
 t('trecho mais longo',mx<=3.6,True,f'{mx:.1f} s, a partir de {p[i]:.1f} s (alvo até 3)')
