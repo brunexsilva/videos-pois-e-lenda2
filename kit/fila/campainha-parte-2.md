@@ -1,7 +1,7 @@
-- Data: 2026-12-30
-- Publicar às: 19:00
+- Data: sem data (ver plano de 29/12 no LEIA)
+- Publicar às: sem hora
 - Ordem: 10
-- Enviar por: Buffer (se recusar de novo: Windsor, 31/12 às 09:00)
+- Enviar por: conforme o plano de 29/12 no LEIA
 - Arquivo: videos/2026-12-30-campainha-parte-2.mp4
 - Situação: aguardando envio
 - Nota para quem envia (não vai na descrição): só enviar com a parte 1 publicada. Acrescente à descrição a linha "Parte 1: https://youtube.com/shorts/CÓDIGO" com o código da parte 1.

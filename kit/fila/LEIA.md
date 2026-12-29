@@ -10,6 +10,22 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
+## PLANO DE 29/12/2026: O BUFFER GRÁTIS PAROU (vale sobre todo o resto deste arquivo, os textos das tarefas e o número de Ordem)
+Em 29/12 o Buffer passou a recusar YouTube automático no plano grátis ("not available on the Free plan right now"); outras contas receberam o mesmo aviso no mesmo dia. **Não tente mais enviar pelo Buffer.** Não contratar plano. Sobra o Windsor, com 1 envio por dia, às 09:00. O dono vai conectar o Zernio (YouTube e TikTok).
+**Horários de data marcada têm prioridade no único envio do dia:**
+| Dia, 09:00, Windsor | Vídeo |
+|---|---|
+| qua 30/12 | Mega da Virada, se a campainha parte 1 NÃO estiver no canal até 06h38. Se estiver, campainha parte 2 |
+| qui 31/12 | Você gela o refri errado. (Se a Mega ainda não saiu, sai a Mega) |
+| sex 01/01 | Ano-Novo |
+| sáb 02/01 em diante | campainha 1 e depois 2, depois o que estiver na fila |
+- **Hoje, 29/12, 19h:** o dono pode postar a campainha parte 1 à mão, com o mesmo título. Procure no canal por "campainha às 3 da manhã"; se estiver lá, marque publicado.
+- **Produção de 29/12, 18h13:** o horário de 30/12 NÃO está ocupado pela campainha. Produza a Mega da Virada e só ela.
+- **Produção de 30/12:** o refri. O vizinho do som só se já houver segundo conector funcionando. **Produção de 31/12:** o Ano-Novo; o do carregador, só com segundo conector.
+- **Tarefa das 12h38:** sem segundo conector, não envie nada e termine com uma linha.
+- Segundo conector funcionando (anotado aqui por quem testou): a noite volta às 19:00, na ordem normal.
+- Vídeo com data que passou do dia não sai mais: Mega só até 01/01, 09:00.
+
 ## Quem envia (mudou em 28/12/2026; vale a partir dos vídeos de 29/12)
 - **09:00 → Windsor**, na tarefa das 06h38. O limite do Windsor zera por volta das 5h.
 - **19:00 (sexta 16:00) → Buffer**, na tarefa das 12h38.
