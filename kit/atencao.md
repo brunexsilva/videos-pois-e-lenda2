@@ -136,3 +136,4 @@ Visualizações: panetone 2,1 mil, patinhos 1 1,5 mil, jingle 1,2 mil, patinhos 
 - **Abertura, regra nova:** a primeira palavra já é a ordem, o susto ou o absurdo. Nada de pergunta ou cena de preparação antes. O rosto ou o problema ocupa mais da metade do quadro 0, com movimento forte. O vídeo da visita começava com 1,7 s de conversa parada; foi cortado para abrir em "NUNCA ofereça café!".
 - **Teste antes de entregar:** tire os 2 primeiros segundos do vídeo pronto. Se a história continuar fazendo sentido, corte-os de verdade.
 - Nada de rua vazia ou cenário sem personagem por mais de 1 segundo.
+- 28/12, 21h19: Socorro ep. 1 com 485 em 2h18. Patinhos 1 tinha cerca de 518 em 2h12. Ritmo parecido, não foi fracasso.

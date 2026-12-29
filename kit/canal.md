@@ -6,6 +6,13 @@
 
 O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o YouTube ainda mostrar um nome antigo, o dono ainda não trocou; não cite nome de canal nos vídeos.
 
+## META DO DONO (28/12/2026, 21h18)
+500 inscritos e 3 milhões de visualizações até 30/01/2027, com pelo menos um vídeo de 1,5 milhão. É muito difícil e não se promete; serve para decidir o que fazer. Ponto de partida: 7 vídeos, cerca de 7 mil visualizações, 10 inscritos. Os 500 + 3 milhões em 90 dias não acabam em fevereiro: só a entrada para ganhar com anúncio sobe em 01/02/2027.
+- **Cada vídeo é uma tentativa de estourar.** Só entram os três formatos que passaram de 1 milhão nas referências: (1) ordem ou proibição, "NUNCA...", "É PROIBIDO..."; (2) problema irritante que todo brasileiro tem + invenção absurda que piora; (3) "Você..." em situação do dia a dia. Situação que a pessoa reconhece em 1 segundo e quer mandar para alguém.
+- **Dobrar o que funcionar:** com 48 horas de vida, compare os vídeos. O que passar de 3 mil, ou de 60% em "Continuaram assistindo", ganha em até 2 dias outro vídeo do mesmo formato, com história, personagem e cenário novos. Formato que ficar em último duas vezes sai.
+- **Pedir inscrição** só pela história: gancho para o próximo vídeo no último segundo, sem parar a cena.
+- As duas histórias em duas partes por semana, pedidas pelo dono, continuam; cada parte precisa funcionar sozinha para quem não viu a outra.
+
 ## MODO ECONOMIA (vale de 28/12 até quinta, 31/12/2026, meia-noite)
 Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem que durar até quinta à meia-noite. Pode postar sem perguntar nada a ele. Vale sobre qualquer texto, inclusive o das tarefas. Depois de quinta, ignore esta seção.
 - Os dois vídeos por dia continuam. Se perceber que não dá para os dois, faça primeiro o que sai mais cedo e entregue um bem feito. Prioridade: parte 2 de história já começada, Mega da Virada (30/12, 19h) e Ano-Novo (01/01, 9h).
