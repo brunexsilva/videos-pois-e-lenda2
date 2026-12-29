@@ -137,3 +137,16 @@ Visualizações: panetone 2,1 mil, patinhos 1 1,5 mil, jingle 1,2 mil, patinhos 
 - **Teste antes de entregar:** tire os 2 primeiros segundos do vídeo pronto. Se a história continuar fazendo sentido, corte-os de verdade.
 - Nada de rua vazia ou cenário sem personagem por mais de 1 segundo.
 - 28/12, 21h19: Socorro ep. 1 com 485 em 2h18. Patinhos 1 tinha cerca de 518 em 2h12. Ritmo parecido, não foi fracasso.
+
+### Leitura de 29/12/2026, 6h41 (canal, pelo Windsor)
+| Vídeo | Idade | Visualizações | Curtidas |
+|---|---|---|---|
+| Socorro ep. 1 (3D) | 11,7 h | 1.409 | 25 |
+| Patinhos parte 2 (3D) | 21,2 h | 1.256 | 19 |
+| Patinhos parte 1 (3D) | 35,7 h | 1.565 | 12 |
+| Peixe | 45,7 h | 16 (não distribuído: 8 com 12 h) | 4 |
+| Papai Noel | 2,5 dias | 619 | 10 |
+| Jingle Bells | 3,9 dias | 1.254 | 20 |
+| Panetone | 4,6 dias | 2.139 | 28 |
+
+Os dois vídeos de 28/12 foram distribuídos. Na mesma idade, o Socorro está perto da Patinhos parte 1 (1.409 com 11,7 h contra 1.345 com 11,5 h) e tem mais curtidas (25 contra 10). É um vídeo só: indício, não prova.
