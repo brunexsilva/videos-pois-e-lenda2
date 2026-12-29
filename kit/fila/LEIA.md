@@ -10,21 +10,17 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
-## PLANO DE 29/12/2026: O BUFFER GRÁTIS PAROU (vale sobre todo o resto deste arquivo, os textos das tarefas e o número de Ordem)
-Em 29/12 o Buffer passou a recusar YouTube automático no plano grátis ("not available on the Free plan right now"); outras contas receberam o mesmo aviso no mesmo dia. **Não tente mais enviar pelo Buffer.** Não contratar plano. Sobra o Windsor, com 1 envio por dia, às 09:00. O dono vai conectar o Zernio (YouTube e TikTok).
-**Horários de data marcada têm prioridade no único envio do dia:**
-| Dia, 09:00, Windsor | Vídeo |
-|---|---|
-| qua 30/12 | Mega da Virada, se a campainha parte 1 NÃO estiver no canal até 06h38. Se estiver, campainha parte 2 |
-| qui 31/12 | Você gela o refri errado. (Se a Mega ainda não saiu, sai a Mega) |
-| sex 01/01 | Ano-Novo |
-| sáb 02/01 em diante | campainha 1 e depois 2, depois o que estiver na fila |
-- **Hoje, 29/12, 19h:** o dono pode postar a campainha parte 1 à mão, com o mesmo título. Procure no canal por "campainha às 3 da manhã"; se estiver lá, marque publicado.
-- **Produção de 29/12, 18h13:** o horário de 30/12 NÃO está ocupado pela campainha. Produza a Mega da Virada e só ela.
-- **Produção de 30/12:** o refri. O vizinho do som só se já houver segundo conector funcionando. **Produção de 31/12:** o Ano-Novo; o do carregador, só com segundo conector.
-- **Tarefa das 12h38:** sem segundo conector, não envie nada e termine com uma linha.
-- Segundo conector funcionando (anotado aqui por quem testou): a noite volta às 19:00, na ordem normal.
-- Vídeo com data que passou do dia não sai mais: Mega só até 01/01, 09:00.
+## MUDOU EM 29/12/2026, 13h: ZERNIO NO LUGAR DO BUFFER (vale sobre o resto deste arquivo e das tarefas)
+O Buffer grátis parou de postar no YouTube. **Não use mais o Buffer.** O dono conectou o Zernio, com o canal ligado (conta 6b33d83fab3ccb4b0611fee2).
+- **09:00 → Windsor** (tarefa das 06h38, 1 envio por dia). **19:00, sexta 16:00 → Zernio** (tarefa das 12h23).
+- Grade normal de volta, 2 por dia: 30/12 campainha parte 2 (9h, pronta) e Mega (19h, produzir em 29/12); 31/12 refri e vizinho do som; 01/01 Ano-Novo e carregador.
+- **Horário ainda sem arquivo na fila deve ser produzido.** Em 29/12, 18h13, falta só a Mega, para 30/12, 19:00.
+
+**Zernio (noite):** `mcp__Zernio__call_tool`, name `posts_create_post`, arguments: `content` = descrição; `media_items` = [{type: "video", url: "https://raw.githubusercontent.com/brunexsilva/videos-pois-e-lenda2/main/" + arquivo}]; `platforms` = [{platform: "youtube", accountId: "6b33d83fab3ccb4b0611fee2", platformSpecificData: {title, visibility: "public", madeForKids: false, categoryId: "24"}}]; `scheduled_for` = "AAAA-MM-DDT19:00:00"; `timezone` = "America/Sao_Paulo". Testado em 29/12: aceitou e agendou. O vídeo sobe até 15 minutos antes da hora, então só aparece no canal perto do horário: não confunda isso com falha.
+
+**Falha:** se o Windsor falhar de manhã, a tarefa das 12h23 manda o da manhã para as 13:00 e o da noite no horário normal, os dois pelo Zernio, com 5 horas de distância. Se o Zernio falhar, o vídeo passa para as 9h do dia seguinte, pelo Windsor.
+**Vídeo de data tem prioridade se sobrar um horário só:** Mega (só até 01/01, 9h), refri (31/12), Ano-Novo (01/01, 9h).
+Na trava, confira também os posts do Zernio.
 
 ## Quem envia (mudou em 28/12/2026; vale a partir dos vídeos de 29/12)
 - **09:00 → Windsor**, na tarefa das 06h38. O limite do Windsor zera por volta das 5h.

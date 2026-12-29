@@ -6,7 +6,7 @@
 
 O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o YouTube ainda mostrar um nome antigo, o dono ainda não trocou; não cite nome de canal nos vídeos.
 
-**29/12, 13h: o Buffer grátis parou de postar no YouTube. Antes de produzir ou enviar, leia o PLANO DE 29/12 em `fila/LEIA.md`; ele vale sobre a grade abaixo.**
+**29/12, 13h: o Buffer parou; a noite agora vai pelo Zernio, e a grade de 2 por dia continua. Regras no começo de `fila/LEIA.md`.**
 
 ## META DO DONO (28/12/2026, 21h18)
 500 inscritos e 3 milhões de visualizações até 30/01/2027, com pelo menos um vídeo de 1,5 milhão. É muito difícil e não se promete; serve para decidir o que fazer. Ponto de partida: 7 vídeos, cerca de 7 mil visualizações, 10 inscritos. Os 500 + 3 milhões em 90 dias não acabam em fevereiro: só a entrada para ganhar com anúncio sobe em 01/02/2027.
