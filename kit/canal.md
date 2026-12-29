@@ -13,6 +13,18 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 - **Pedir inscrição** só pela história: gancho para o próximo vídeo no último segundo, sem parar a cena.
 - As duas histórias em duas partes por semana, pedidas pelo dono, continuam; cada parte precisa funcionar sozinha para quem não viu a outra.
 
+## O QUE MUDOU EM 29/12/2026 (análise pedida pelo dono; vale sobre a grade e os textos antigos)
+Números de 29/12, 12h31: visita 849 em 3,5 horas, com 15 inscritos no canal (eram 10 na véspera à noite); Socorro 1,4 mil; patinhos 1,5 e 1,2 mil; panetone 2,1 mil.
+Referência: Nada Funciona Sozinho, 83,8 mil inscritos com 36 vídeos. Os primeiros, de explicação, têm de 11 a 100 mil. **Problema chato de brasileiro + solução exagerada** faz de 1 a 6,6 milhões (moto barulhenta, ladrão, calor, luz de Natal queimada). No mesmo canal, terremoto no Japão fez 37 mil: problema que o brasileiro não vive não pega.
+"Nessa cidade é proibido" está cheio de cópia: os Shorts desta semana na busca têm de 500 a 1,1 mil, um só com 18 mil.
+1. **Plano Maluco vira o formato principal:** pelo menos 1 por dia. "Nessa cidade" cai para no máximo 1 história a cada duas semanas depois da campainha e do pão.
+2. **Escolha do problema:** todo brasileiro já passou, dá raiva e dá para contar em 5 palavras. Se precisa explicar, não serve.
+3. **Cada solução é uma obra grande que se VÊ:** casa cortada ao meio mostrando por dentro, peça se montando, máquina funcionando, antes e depois no mesmo ângulo. Uma nova a cada 7 a 9 segundos, sempre maior.
+4. **Cenário brasileiro reconhecível:** rua com poste e fio, portão, laje, varal, área de serviço, filtro de barro. Nada de sala genérica o vídeo todo: pelo menos 3 lugares.
+5. **Título:** a raiva primeiro, o exagero depois. Ex.: "O vizinho ligou o som às 7 da manhã... e eu exagerei 😂".
+6. **Fim:** a solução dá certo demais e cria um problema pior; feche com escolha de dois lados.
+Não copiar: "à prova de" no título, boneco de gorro e óculos, temas e cenas daquele canal. Nada que alguém possa imitar e se machucar.
+
 ## MODO ECONOMIA (vale de 28/12 até quinta, 31/12/2026, meia-noite)
 Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem que durar até quinta à meia-noite. Pode postar sem perguntar nada a ele. Vale sobre qualquer texto, inclusive o das tarefas. Depois de quinta, ignore esta seção.
 - Os dois vídeos por dia continuam. Se perceber que não dá para os dois, faça primeiro o que sai mais cedo e entregue um bem feito. Prioridade: parte 2 de história já começada, Mega da Virada (30/12, 19h) e Ano-Novo (01/01, 9h).
@@ -57,10 +69,10 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   | seg 28 | Patinhos parte 2 | Socorro e a tampa |
   | ter 29 | Plano Maluco: a visita que nunca vai embora | Nessa cidade: é proibido atender a campainha às 3 da manhã, parte 1 |
   | qua 30 | campainha, parte 2 | **Mega da Virada: ganhei 1 bilhão e comprei tudo (luxo)** (roteiro pronto em `roteiros/2026-12-30-mega-da-virada.md`, pedido do dono) |
-  | qui 31 | Vida Secreta dos Bichos: o cachorro e a senha da cama | Nessa cidade: pão é crime |
+  | qui 31 | **Plano Maluco: o vizinho que liga o som às 7 da manhã** (roteiro em `roteiros/2026-12-31-vizinho-do-som.md`) | Nessa cidade: pão é crime (só esta; o dono escolheu o dia) |
   | sex 01 | **Ano novo: 14 parentes dormindo na sala** (roteiro pronto em `roteiros/2027-01-01-ano-novo.md`, pedido do dono) | Plano Maluco: o irmão que rouba o carregador |
-  | sáb 02 | história nova, parte 1 | a mesma, parte 2 |
-  | dom 03 | Nessa cidade: quem diz "já tô chegando" aparece na hora | Socorro, episódio 2 |
+  | sáb 02 | Plano Maluco em duas partes: o sofá novo não passa na porta, parte 1 | o sofá, parte 2 |
+  | dom 03 | Plano Maluco: o chuveiro só tem duas temperaturas, polo norte e vulcão | Socorro, episódio 2 |
 
   A história da desculpa de 1 real saiu da grade em 28/12; só volta se ele pedir. **Cor (pedido do dono em 28/12):** cenários vivos e coloridos; nada de cinza ou apagado.
   A história da última fatia de pizza foi descartada pelo dono em 28/12: não fazer.
