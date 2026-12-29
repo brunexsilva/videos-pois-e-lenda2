@@ -26,7 +26,17 @@ Referência: Nada Funciona Sozinho, 83,8 mil inscritos com 36 vídeos. Os primei
 Não copiar: "à prova de" no título, boneco de gorro e óculos, temas e cenas daquele canal. Nada que alguém possa imitar e se machucar.
 
 **Liberdade para trocar (dono, 29/12, 12h33: "se precisar mudar os videos pra gerar visualização, faça"):** pode trocar tema, ordem e formato dos vídeos ainda não enviados, sem perguntar. Continuam valendo: tudo em 3D, 2 por dia, parte 1 antes da 2, voz e crédito, Mega da Virada em 30/12 e Ano-Novo em 01/01. Avise a troca em uma linha no resumo.
-**Decisão marcada para a produção de quarta, 30/12, 18h13:** compare a campainha parte 1 com a visita na mesma idade (visita: 849 em 3,5 h; veja também a página do canal). Se a campainha estiver com menos de 70% da visita, troque "pão é crime" (31/12, 19h) por "o chuveiro só tem duas temperaturas" e ponha outro Plano Maluco no domingo de manhã. Se estiver igual ou melhor, mantenha o pão. Esta consulta de números é permitida no modo economia.
+**Decisão marcada para a produção de sábado, 02/01:** compare a campainha parte 1 com a visita na mesma idade (visita: 849 em 3,5 h). Se a campainha tiver ido igual ou melhor, "pão é crime" sai no domingo, 9h. Se tiver ido pior, sai o chuveiro e o pão fica guardado.
+
+## FORMATO "VOCÊ FAZ ERRADO" (dono, 29/12, 12h48: "quero q viralize assim")
+Referência: "Como usar o ventilador corretamente", canal Isso é normal..., 3,83 mil inscritos, 18 vídeos, 48 s, 977 mil views e 21 mil curtidas em 1 dia. No mesmo canal: vulcão ao lado da casa da vó 169 mil, bicicleta 33 mil, feira de ciências 3,8 mil. O assunto decide: objeto que todo mundo tem em casa, no dia em que mais precisa (calor).
+O que dá para ver (o vídeo não toca aqui; só capa, título e comentários): rosto suado ocupando a tela, legenda "ventilador errado a...", cores fortes, 3D arredondado e brilhante. Os comentários discutem se funciona e perguntam "e quem tem ventilador de teto?". Discussão empurra o vídeo.
+1. **1 a 3 por semana, 42 a 50 s.** Primeira frase: "Você [usa/faz] X errado a vida inteira!"
+2. **O truque tem que ser VERDADEIRO**, simples, seguro, com coisa que já existe em casa e pelo menos duas fontes abertas. É exceção à regra de só história inventada: os personagens são inventados, o truque não. Sem fonte, não faz. Nada de remédio, saúde, gás, tomada, produto químico misturado ou altura.
+3. **Mostre por dentro:** raio X, corte ao meio, calor e ar virando bichinhos.
+4. Erro comum, por que falha, truque, exagero engraçado, pergunta de dois lados que dá briga boa.
+Próximas ideias, conferir antes: guardar banana, dobrar lençol de elástico, descascar alho, secar roupa em dia de chuva, tirar cheiro do tênis.
+Não copiar: personagens, cenas, frases e o tema do ventilador daquele canal.
 
 ## MODO ECONOMIA (vale de 28/12 até quinta, 31/12/2026, meia-noite)
 Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem que durar até quinta à meia-noite. Pode postar sem perguntar nada a ele. Vale sobre qualquer texto, inclusive o das tarefas. Depois de quinta, ignore esta seção.
@@ -72,10 +82,10 @@ O dono pediu em 27/12/2026, 12h56: tudo em 3D e "pode sair um pouco do pato". Is
   | seg 28 | Patinhos parte 2 | Socorro e a tampa |
   | ter 29 | Plano Maluco: a visita que nunca vai embora | Nessa cidade: é proibido atender a campainha às 3 da manhã, parte 1 |
   | qua 30 | campainha, parte 2 | **Mega da Virada: ganhei 1 bilhão e comprei tudo (luxo)** (roteiro pronto em `roteiros/2026-12-30-mega-da-virada.md`, pedido do dono) |
-  | qui 31 | **Plano Maluco: o vizinho que liga o som às 7 da manhã** (roteiro em `roteiros/2026-12-31-vizinho-do-som.md`) | Nessa cidade: pão é crime (só esta; o dono escolheu o dia) |
+  | qui 31 | **Você faz errado: o refri quente** (`roteiros/2026-12-31-refri-quente.md`) | **Plano Maluco: o vizinho que liga o som às 7 da manhã** (`roteiros/2026-12-31-vizinho-do-som.md`) |
   | sex 01 | **Ano novo: 14 parentes dormindo na sala** (roteiro pronto em `roteiros/2027-01-01-ano-novo.md`, pedido do dono) | Plano Maluco: o irmão que rouba o carregador |
   | sáb 02 | Plano Maluco em duas partes: o sofá novo não passa na porta, parte 1 | o sofá, parte 2 |
-  | dom 03 | Plano Maluco: o chuveiro só tem duas temperaturas, polo norte e vulcão | Socorro, episódio 2 |
+  | dom 03 | Plano Maluco: o chuveiro só tem duas temperaturas (ou "pão é crime", ver decisão marcada) | Socorro, episódio 2 |
 
   A história da desculpa de 1 real saiu da grade em 28/12; só volta se ele pedir. **Cor (pedido do dono em 28/12):** cenários vivos e coloridos; nada de cinza ou apagado.
   A história da última fatia de pizza foi descartada pelo dono em 28/12: não fazer.
