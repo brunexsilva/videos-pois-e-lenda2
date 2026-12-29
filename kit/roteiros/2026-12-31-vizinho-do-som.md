@@ -16,5 +16,6 @@ Formato Plano Maluco. Assunto do dia: véspera de Ano-Novo, todo mundo com vizin
 | 30-39 s | Plano quatro: amarrei dois mil balões e mandei a casa pro céu! | A casa sobe colorida, a rua fica pequenininha. |
 | 39-46 s | Lá em cima, silêncio total. Um dia. Dois dias. No terceiro... eu tava cantando a música dele. | Ele sozinho na janela, balançando o pé sem querer. |
 | 46-54 s | Estourei os balões, caí no quintal dele e gritei: "Aumenta ISSO!" | Queda, poeira, silêncio; os dois se olham; a batida explode e a rua inteira dança. |
-| 54-61 s | Só que agora são sete da manhã... e quem liga o som sou EU. | Novo vizinho voa da cama, igual ao quadro 0. |
-| 61-65 s | E você? Pede pra abaixar... ou desce pra dançar? | Genival e Seu Adilson em cima da caixa. |
+| 54-60 s | E no outro dia... SETE da manhã! E o vizinho ligou o SOM! | O vizinho agora é Genival, e um morador novo voa da cama no mesmo enquadramento do quadro 0. Corta seco: emenda com o começo. |
+
+**Mudou em 29/12, 15h40:** saiu a pergunta final, que avisava que ia acabar. A pergunta fica só na descrição. Ponha a mãe do Genival no plano três, enterrada junto na mesa de café: "Eu falei pra comprar um apartamento!".

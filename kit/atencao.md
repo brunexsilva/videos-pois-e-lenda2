@@ -150,3 +150,13 @@ Visualizações: panetone 2,1 mil, patinhos 1 1,5 mil, jingle 1,2 mil, patinhos 
 | Panetone | 4,6 dias | 2.139 | 28 |
 
 Os dois vídeos de 28/12 foram distribuídos. Na mesma idade, o Socorro está perto da Patinhos parte 1 (1.409 com 11,7 h contra 1.345 com 11,5 h) e tem mais curtidas (25 contra 10). É um vídeo só: indício, não prova.
+
+## AS 3 PRISÕES DE VIEWS (vídeo de Matheus Celtic, mandado pelo dono em 29/12/2026: "analisa e marcha, usa as técnicas"). Obrigatório
+Fonte: guia escrito do autor, https://matheusceltic.com/guias/shorts-travados-mil-views/ (o vídeo não toca aqui). É a experiência dele com 10 vídeos, não prova; ele vende curso.
+**Nós estamos na prisão 1:** quase todos entre 1,1 e 2,1 mil. No canal dele os três primeiros travaram em 1,8 e 1,9 mil com tema de jogador; quando passou para tema de FAMÍLIA (a mãe, o pai), foram a 113, 133 e 322 mil.
+1. **Prisão de mil: o grupo de teste não pediu mais.** Postar mais do mesmo não resolve: mude o assunto ou o jeito de verdade. Regra nossa: **mãe, pai, vó, irmão ou sogra no título ou na primeira frase em pelo menos 1 vídeo por dia**, e um parente ativo na história em quase todos. Dois vídeos seguidos nunca com mesmo assunto, cenário e estrutura.
+2. **Prisão de dez mil: quem é de fora não entende.** Teste da porta: uma pessoa que nunca viu o canal entende o problema nos 3 primeiros segundos, sem nome de personagem, sem episódio anterior? Vale em dobro para parte 2 e para o Socorro.
+3. **Prisão de trinta mil: vazamento num segundo exato.** Ache o segundo da queda na curva e tire o que está ali. Queda no começo: abertura. No meio: ficou chato. No fim: o vídeo avisou que ia acabar. No dele, um pedido de inscrição perto dos 22 s derrubou a curva de 72% para uns 30%.
+   - **Nenhum pedido de inscrição, curtida ou comentário dentro do vídeo.**
+   - **Acabou a pergunta final falada.** Isto vale sobre qualquer regra antiga daqui, de `canal.md` ou dos roteiros que mande fechar com escolha de dois lados: a pergunta vai só na descrição. O vídeo termina na piada mais forte ou emenda com a primeira cena.
+**Medida:** 48 horas depois, anote em qual prisão cada vídeo parou (mil, dez mil, trinta mil) e aplique a saída dela no próximo.

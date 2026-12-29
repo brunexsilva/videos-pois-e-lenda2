@@ -8,6 +8,8 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 
 **29/12, 13h: o Buffer parou; a noite agora vai pelo Zernio, e a grade de 2 por dia continua. Regras no começo de `fila/LEIA.md`.**
 
+**29/12, 15h40: leia "AS 3 PRISÕES DE VIEWS" em `atencao.md`. Família no centro, nada de pedido nem pergunta falada no fim do vídeo. Títulos dos próximos: "MEU PAI comprou um sofá que não passa na porta" (02/01) e "Quando a SUA MÃE liga a torneira e você tá no banho" (chuveiro, 03/01).**
+
 ## META DO DONO (28/12/2026, 21h18)
 500 inscritos e 3 milhões de visualizações até 30/01/2027, com pelo menos um vídeo de 1,5 milhão. É muito difícil e não se promete; serve para decidir o que fazer. Ponto de partida: 7 vídeos, cerca de 7 mil visualizações, 10 inscritos. Os 500 + 3 milhões em 90 dias não acabam em fevereiro: só a entrada para ganhar com anúncio sobe em 01/02/2027.
 - **Cada vídeo é uma tentativa de estourar.** Só entram os três formatos que passaram de 1 milhão nas referências: (1) ordem ou proibição, "NUNCA...", "É PROIBIDO..."; (2) problema irritante que todo brasileiro tem + invenção absurda que piora; (3) "Você..." em situação do dia a dia. Situação que a pessoa reconhece em 1 segundo e quer mandar para alguém.
@@ -24,7 +26,7 @@ Referência: Nada Funciona Sozinho, 83,8 mil inscritos com 36 vídeos. Os primei
 3. **Cada solução é uma obra grande que se VÊ:** casa cortada ao meio mostrando por dentro, peça se montando, máquina funcionando, antes e depois no mesmo ângulo. Uma nova a cada 7 a 9 segundos, sempre maior.
 4. **Cenário brasileiro reconhecível:** rua com poste e fio, portão, laje, varal, área de serviço, filtro de barro. Nada de sala genérica o vídeo todo: pelo menos 3 lugares.
 5. **Título:** a raiva primeiro, o exagero depois. Ex.: "O vizinho ligou o som às 7 da manhã... e eu exagerei 😂".
-6. **Fim:** a solução dá certo demais e cria um problema pior; feche com escolha de dois lados.
+6. **Fim:** a solução dá certo demais e cria um problema pior; feche na piada mais forte (a pergunta fica na descrição).
 Não copiar: "à prova de" no título, boneco de gorro e óculos, temas e cenas daquele canal. Nada que alguém possa imitar e se machucar.
 
 **Liberdade para trocar (dono, 29/12, 12h33: "se precisar mudar os videos pra gerar visualização, faça"):** pode trocar tema, ordem e formato dos vídeos ainda não enviados, sem perguntar. Continuam valendo: tudo em 3D, 2 por dia, parte 1 antes da 2, voz e crédito, Mega da Virada em 30/12 e Ano-Novo em 01/01. Avise a troca em uma linha no resumo.
@@ -36,7 +38,7 @@ O que dá para ver (o vídeo não toca aqui; só capa, título e comentários): 
 1. **1 a 3 por semana, 42 a 50 s.** Primeira frase: "Você [usa/faz] X errado a vida inteira!"
 2. **O truque tem que ser VERDADEIRO**, simples, seguro, com coisa que já existe em casa e pelo menos duas fontes abertas. É exceção à regra de só história inventada: os personagens são inventados, o truque não. Sem fonte, não faz. Nada de remédio, saúde, gás, tomada, produto químico misturado ou altura.
 3. **Mostre por dentro:** raio X, corte ao meio, calor e ar virando bichinhos.
-4. Erro comum, por que falha, truque, exagero engraçado, pergunta de dois lados que dá briga boa.
+4. Erro comum, por que falha, truque, exagero engraçado e corte seco; a pergunta que dá briga boa fica na descrição.
 Próximas ideias, conferir antes: guardar banana, dobrar lençol de elástico, descascar alho, secar roupa em dia de chuva, tirar cheiro do tênis.
 Não copiar: personagens, cenas, frases e o tema do ventilador daquele canal.
 
