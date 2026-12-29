@@ -25,6 +25,9 @@ Referência: Nada Funciona Sozinho, 83,8 mil inscritos com 36 vídeos. Os primei
 6. **Fim:** a solução dá certo demais e cria um problema pior; feche com escolha de dois lados.
 Não copiar: "à prova de" no título, boneco de gorro e óculos, temas e cenas daquele canal. Nada que alguém possa imitar e se machucar.
 
+**Liberdade para trocar (dono, 29/12, 12h33: "se precisar mudar os videos pra gerar visualização, faça"):** pode trocar tema, ordem e formato dos vídeos ainda não enviados, sem perguntar. Continuam valendo: tudo em 3D, 2 por dia, parte 1 antes da 2, voz e crédito, Mega da Virada em 30/12 e Ano-Novo em 01/01. Avise a troca em uma linha no resumo.
+**Decisão marcada para a produção de quarta, 30/12, 18h13:** compare a campainha parte 1 com a visita na mesma idade (visita: 849 em 3,5 h; veja também a página do canal). Se a campainha estiver com menos de 70% da visita, troque "pão é crime" (31/12, 19h) por "o chuveiro só tem duas temperaturas" e ponha outro Plano Maluco no domingo de manhã. Se estiver igual ou melhor, mantenha o pão. Esta consulta de números é permitida no modo economia.
+
 ## MODO ECONOMIA (vale de 28/12 até quinta, 31/12/2026, meia-noite)
 Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem que durar até quinta à meia-noite. Pode postar sem perguntar nada a ele. Vale sobre qualquer texto, inclusive o das tarefas. Depois de quinta, ignore esta seção.
 - Os dois vídeos por dia continuam. Se perceber que não dá para os dois, faça primeiro o que sai mais cedo e entregue um bem feito. Prioridade: parte 2 de história já começada, Mega da Virada (30/12, 19h) e Ano-Novo (01/01, 9h).
