@@ -1,3 +1,5 @@
+**A partir de 31/12/2026: 3 por dia, às 9h (Windsor), 13h e 19h (Zernio), todos os dias. Vale sobre a tabela abaixo.**
+
 # Horários de publicação (Brasília)
 
 Em 27/12/2026 o dono do canal pediu **2 vídeos por dia, automáticos**, usando o Windsor e o Buffer, os dois no plano grátis.

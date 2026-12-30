@@ -10,6 +10,13 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
+## TRÊS POR DIA A PARTIR DE 31/12/2026 (vale sobre todo o resto deste arquivo)
+- **09:00 → Windsor** (tarefa das 06h38). **13:00 e 19:00 → Zernio**, os dois agendados pela tarefa das 12h23. Sexta também é 19:00.
+- Arquivos da fila: `AAAA-MM-DD-09h.md`, `-13h.md`, `-19h.md`. Máximo de 3 por dia, com pelo menos 3h30 entre eles, sempre na `Ordem`.
+- 30/12 continua com 2: campainha parte 2 (9h) e Mega (19h).
+- Se faltar o das 13h, não puxe o das 19h: o dia fica com 2.
+- Se o Windsor falhar de manhã, a tarefa das 12h23 manda o das 9h para as 13:00, e o das 13h passa para as 9h do dia seguinte, a não ser que tenha data marcada. Partes 1 e 2 seguem coladas e na ordem.
+
 ## MUDOU EM 29/12/2026, 13h: ZERNIO NO LUGAR DO BUFFER (vale sobre o resto deste arquivo e das tarefas)
 O Buffer grátis parou de postar no YouTube. **Não use mais o Buffer.** O dono conectou o Zernio, com o canal ligado (conta 6b33d83fab3ccb4b0611fee2).
 - **09:00 → Windsor** (tarefa das 06h38, 1 envio por dia). **19:00, sexta 16:00 → Zernio** (tarefa das 12h23).
