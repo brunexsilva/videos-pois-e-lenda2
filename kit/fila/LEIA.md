@@ -10,6 +10,12 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
+## AGENDAR TUDO DE UMA VEZ, SÓ NA COTA GRÁTIS (dono, 30/12/2026, 12h07; vale sobre todo o resto deste arquivo)
+- Assim que os vídeos do dia seguinte ficam prontos, a tarefa das **21h37** agenda **todos** pelo Zernio, com data e hora. A das **12h37** só pega o que sobrou.
+- **Tarefa das 06h38 (Windsor): é reserva.** Se o vídeo das 9h já estiver "agendado" ou "publicado", não envie nada: só confira se está certo. Só envie pelo Windsor se o das 9h ainda estiver "aguardando envio" e não existir em lugar nenhum (canal, Zernio, Windsor).
+- **Cotas grátis, nunca passar:** Zernio = posts ilimitados, no máximo 2 contas ligadas (a terceira pede cartão), até 50 por dia. Windsor = 1 envio por dia. ElevenLabs = o crédito grátis do mês. Buffer = não serve mais. Nunca comprar, pôr cartão, trocar de conta ou usar função paga (no Zernio, `support_ask` é paga). Apareceu cobrança ou limite: pare e avise.
+- O arquivo do vídeo não pode sair do repositório nem mudar de nome antes de publicar.
+
 ## TRÊS POR DIA A PARTIR DE 31/12/2026 (vale sobre todo o resto deste arquivo)
 - **09:00 → Windsor** (tarefa das 06h38). **13:00 e 19:00 → Zernio**, os dois agendados pela tarefa das 12h23. Sexta também é 19:00.
 - Arquivos da fila: `AAAA-MM-DD-09h.md`, `-13h.md`, `-19h.md`. Máximo de 3 por dia, com pelo menos 3h30 entre eles, sempre na `Ordem`.
