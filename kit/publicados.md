@@ -13,5 +13,6 @@
 | 2026-12-29 (19h) | Nessa cidade: proibido atender a campainha às 3 da manhã (parte 1) | história inventada | cidade à noite | 3D brinquedo brilhante, noite colorida | Adriano (ElevenLabs) | regra proibida e mistério | Dona Cidinha | furtiva, coração batendo | CMmVsNNY2yI | não se aplica |
 | 2026-12-30 (9h) | Campainha (parte 2): o prefeito é sonâmbulo e faz as leis dormindo | história inventada | quarto, cozinha e praça | 3D brinquedo brilhante | Adriano (ElevenLabs) | mistério resolvido com humor | Dona Cidinha e o prefeito | tensa, polca | luplcGRKHTA | não se aplica |
 | 2026-12-30 (19h) | Mega da Virada: ganhei 1 bilhão e comprei tudo | história inventada | mansão, rua, céu, ilha e cozinha | 3D brinquedo brilhante, um mundo de cada cor | Lucas Social e Raquel (ElevenLabs) | cada compra de luxo quebra na frase seguinte; era sonho | Genival, a mãe dele e o mordomo | alegre, furtiva | (na fila) | não se aplica |
+| 2026-12-31 (9h) | Você faz errado: sua mãe gela o refri errado | truque verdadeiro (gelo, água e sal) com personagens inventados | cozinha, balde em corte, piscina | 3D brinquedo brilhante | st1 e st2 (gratuitas) | erro comum, raio X, a vó resolve | mãe, vó e Genival | alegre, polca | (na fila) | não se aplica |
 
 A partir de 28/12/2026 às 19h o canal só tem história inventada em 3D. Os anteriores ficam como registro.
