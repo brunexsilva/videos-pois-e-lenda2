@@ -160,3 +160,14 @@ Fonte: guia escrito do autor, https://matheusceltic.com/guias/shorts-travados-mi
    - **Nenhum pedido de inscrição, curtida ou comentário dentro do vídeo.**
    - **Acabou a pergunta final falada.** Isto vale sobre qualquer regra antiga daqui, de `canal.md` ou dos roteiros que mande fechar com escolha de dois lados: a pergunta vai só na descrição. O vídeo termina na piada mais forte ou emenda com a primeira cena.
 **Medida:** 48 horas depois, anote em qual prisão cada vídeo parou (mil, dez mil, trinta mil) e aplique a saída dela no próximo.
+
+### Leitura de 30/12/2026, 6h39 (canal, pelo Windsor)
+| Vídeo | Idade | Visualizações | Curtidas |
+|---|---|---|---|
+| Campainha parte 1 (3D) | 8,7 h | 1.316 | 19 |
+| Visita que nunca vai embora (3D) | 17,7 h | 1.330 | 22 |
+| Socorro ep. 1 (3D) | 32,7 h | 1.413 | 28 |
+| Patinhos parte 2 (3D) | 42,2 h | 1.274 | 20 |
+| Patinhos parte 1 (3D) | 56,7 h | 1.578 | 11 |
+
+Os dois vídeos de 29/12 foram distribuídos.
