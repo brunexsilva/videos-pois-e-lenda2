@@ -12,6 +12,10 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 
 **VOZ (dono, 31/12/2026, 9h11: "que voz é essa meu amigo? apaga lá e faz com a voz do eleven labs, credo"):** a voz gratuita foi reprovada. Vídeo novo só com voz do ElevenLabs. Sem crédito para o roteiro inteiro, deixe o vídeo sem narração pronta, não agende e avise o dono; não publique com voz gratuita. Isto vale sobre qualquer outra linha.
 
+**MARCA D'ÁGUA (dono, 31/12/2026):** todo vídeo novo leva `@contomaluco3d` pequeno e meio transparente no canto. Último passo da montagem: `bash kit/ferramentas/marca.sh pronto.mp4 final.mp4`. Só agende o `final.mp4`.
+
+**DE ONDE VEM A VOZ (31/12/2026):** o conector do ElevenLabs está ligado a uma segunda conta grátis: não gere nada por ele enquanto `account_get_usage` mostrar `free` com renovação em 31/01/2027. Quem grava é o dono, no site, e os áudios ficam em `kit/vozes/AAAA-MM-DD-nome/` (um mp3 por personagem). Sem os áudios lá, deixe o vídeo animado pronto para encaixar a voz, não agende e escreva no fim, para ele, as falas por personagem com o link de cada voz. Encaixe: `exemplos/3d-familia/vozn.py`.
+
 **O dono pediu os próximos vídeos mais ajeitados (31/12/2026): cumpra `acabamento.md` em todo vídeo novo, a começar pelo de Ano-Novo.**
 
 **Antes de criar qualquer vídeo, leia `relatorios/ATUAL.md`, do agente Analytics (criado pelo dono em 31/12/2026), inclusive no modo economia. As ordens dele valem para todos os agentes. Quem produz não precisa consultar os números de novo.**

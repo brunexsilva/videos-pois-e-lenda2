@@ -9,6 +9,8 @@ Corta sem pena. O vídeo termina antes de a pessoa querer sair.
 5. **Final:** acaba até 0,8 s depois da última palavra e combina com o primeiro quadro.
 6. **Laudo:** `python3 kit/ferramentas/inspetor.py video.mp4 "texto da narração"`.
 
+7. **Marca d'água:** `bash kit/ferramentas/marca.sh`, sempre, no arquivo final.
+
 ## Erros de iniciante
 Transição enfeitada. Legenda pulando de lugar. Tela preta no fim. Vinheta.
 
