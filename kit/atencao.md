@@ -171,3 +171,14 @@ Fonte: guia escrito do autor, https://matheusceltic.com/guias/shorts-travados-mi
 | Patinhos parte 1 (3D) | 56,7 h | 1.578 | 11 |
 
 Os dois vídeos de 29/12 foram distribuídos.
+
+### Leitura de 31/12/2026, 6h39 (canal, pelo Windsor)
+| Vídeo | Idade | Visualizações | Curtidas |
+|---|---|---|---|
+| Mega da Virada (3D) | 8,7 h | 1.917 | 21 |
+| Campainha parte 2 (3D) | 18,7 h | 1.205 | 18 |
+| Campainha parte 1 (3D) | 32,7 h | 1.346 | 19 |
+| Visita que nunca vai embora (3D) | 41,6 h | 1.336 | 21 |
+| Socorro ep. 1 (3D) | 56,7 h | 1.416 | 27 |
+
+Os dois vídeos de 30/12 foram distribuídos. Com 8,7 h, a Mega tem 1.917 contra 1.316 da Campainha parte 1 na mesma idade. É um vídeo só: indício, não prova.
