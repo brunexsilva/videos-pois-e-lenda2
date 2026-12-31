@@ -10,21 +10,23 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 
 **29/12, 15h40: leia "AS 3 PRISÕES DE VIEWS" em `atencao.md`. Família no centro, nada de pedido nem pergunta falada no fim do vídeo. Títulos dos próximos: "MEU PAI comprou um sofá que não passa na porta" (02/01) e "Quando a SUA MÃE liga a torneira e você tá no banho" (chuveiro, 03/01).**
 
-## TRÊS VÍDEOS POR DIA (dono, 29/12/2026, 22h55: "pode começar a mandar 3 videos por dia"). Vale sobre a grade e os textos antigos
-Começa na quinta, 31/12 (produzidos em 30/12, 18h13). Horários iguais todos os dias, inclusive sexta: **9h, 13h e 19h**.
-| Dia | 9h | 13h | 19h |
-|---|---|---|---|
-| qui 31 | SUA MÃE gela o refri errado (roteiro pronto) | A SUA VÓ falou "come só mais um pouquinho" | O vizinho do som (roteiro pronto) |
-| sex 01 | Ano-Novo, 14 parentes (roteiro pronto) | SEU PAI na estrada e você pediu pra ir no banheiro | Plano Maluco: o irmão que rouba o carregador |
-| sáb 02 | MEU PAI comprou um sofá que não passa na porta, parte 1 | o sofá, parte 2 | SUA MÃE falou: "e se eu for aí e achar?" |
-| dom 03 | Quando a SUA MÃE liga a torneira e você tá no banho | Vida Secreta: o cachorro que descobriu a senha da cama | Socorro, episódio 2 |
+## DOIS VÍDEOS POR DIA, 16H E 20H (dono, 31/12/2026, 8h02: "cancela os 3 videos por dia, só dois, nos horarios q explodem"). Vale sobre qualquer grade ou texto antigo
+| Dia | 16h | 20h |
+|---|---|---|
+| qui 31 | 13h: Sua mãe gela o refri errado (agendado) | 18h: A sua vó, "só mais um pouquinho" (agendado) |
+| sex 01 | Ano-Novo, 14 parentes (roteiro pronto; produzir em 31/12) | O vizinho do som (pronto e agendado) |
+| sáb 02 | MEU PAI comprou um sofá que não passa na porta, parte 1 | o sofá, parte 2 |
+| dom 03 | Quando a SUA MÃE liga a torneira e você tá no banho | SUA MÃE falou: "e se eu for aí e achar?" |
+| seg 04 | Socorro, episódio 2 | SEU PAI na estrada e você pediu pra ir no banheiro |
+| ter 05 | Plano Maluco: o irmão que rouba o carregador | Vida Secreta: o cachorro que descobriu a senha da cama |
+Só em 31/12 os horários são 13h e 18h, porque à noite é a virada. Primeiro resultado a favor da família: "Mãe, ganhei 1 bilhão na Mega" fez 1,9 mil em 13 horas, o melhor dos em 3D.
 Ideia de cada um dos novos:
 - **Vó:** cada "não, obrigado" vira mais uma colher; o prato cresce até furar o teto, você come para baixo como elevador, chega no fundo... e lá tem a vó com a sobremesa.
 - **Pai na estrada:** "já já para" aos 5 km, aos 500, atravessando o deserto, a lua; quando enfim para, é só para ele fazer xixi, e vai embora sem você.
 - **Mãe que acha tudo:** você revira a casa inteira, chama escavadeira e detetive; ela abre a mesma gaveta e tira de lá a meia, o cachorro perdido e o tio que sumiu em 2009.
 - **Cachorro:** a cama tem senha, câmera e laser; ele tem uma equipe de gatos.
-**Ordem de produção e economia:** faça primeiro o das 9h, depois o das 19h, e só então o das 13h, publicando cada um no repositório ao terminar. Assim, se o uso acabar, só falta o terceiro. Se a qualidade cair, entregue 2. Vídeos do mesmo dia nunca com mesmo cenário, personagem principal e estrutura. Partes 1 e 2: faça as duas primeiro.
-**Voz:** o crédito grátis do ElevenLabs não dá para três. Use ElevenLabs em 9h e 19h enquanto houver, com 900 créditos guardados para o Ano-Novo; o das 13h vai com voz gratuita de `voz_local.py`, sem crédito no título. Acabou o crédito: avise o dono no resumo (ele pediu) e siga com a voz gratuita em todos.
+**Voz:** em 31/12, 8h, restavam 1.812 créditos do ElevenLabs: guarde para o Ano-Novo (uns 900) e use o resto em mais um vídeo. Depois, voz gratuita, sem crédito no título, até o dono trocar de plano ou o crédito renovar em 22/01.
+**Puxar para outro vídeo nosso** (dono: "coloca os meus videos como sugeridos"): o "Vídeo relacionado" só se liga à mão no YouTube Studio. No resumo da produção, diga em uma linha qual par ligar: parte 1 com parte 2, mãe com mãe, vó com mãe.
 
 ## META DO DONO (28/12/2026, 21h18)
 500 inscritos e 3 milhões de visualizações até 30/01/2027, com pelo menos um vídeo de 1,5 milhão. É muito difícil e não se promete; serve para decidir o que fazer. Ponto de partida: 7 vídeos, cerca de 7 mil visualizações, 10 inscritos. Os 500 + 3 milhões em 90 dias não acabam em fevereiro: só a entrada para ganhar com anúncio sobe em 01/02/2027.

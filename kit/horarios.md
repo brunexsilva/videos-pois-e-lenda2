@@ -1,4 +1,4 @@
-**A partir de 31/12/2026: 3 por dia, às 9h (Windsor), 13h e 19h (Zernio), todos os dias. Vale sobre a tabela abaixo.**
+**Desde 31/12/2026: 2 por dia, às 16h e 20h, pelo Zernio (pedido do dono: "nos horarios q explodem"). Vale sobre o resto deste arquivo.** Estudo da Buffer (1,8 milhão de vídeos): Shorts vão melhor do fim da tarde à noite, com pico na sexta às 16h; segunda a quarta, 19h a 21h. No canal: das 9h, os 3D fizeram 1,2 a 1,3 mil; à noite, 1,3 a 1,9 mil; o recorde, 2,1 mil, saiu às 16h45. O YouTube diz que o horário não muda o resultado a longo prazo: é ajuda pequena.
 
 # Horários de publicação (Brasília)
 

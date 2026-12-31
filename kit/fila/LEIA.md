@@ -10,6 +10,13 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 - Parte 1 só entra na fila com a parte 2 já pronta, também na fila.
 - Se um vídeo não ficar bom, refaça ou troque por uma história mais simples, para o dia não ficar com um só. Só entregue um se não houver mesmo jeito, e avise.
 
+## DOIS POR DIA, 16:00 E 20:00, TUDO PELO ZERNIO (dono, 31/12/2026; vale sobre todo o resto deste arquivo)
+- Arquivos: `AAAA-MM-DD-16h.md` e `-20h.md`. Máximo de 2 por dia, com 4 horas entre eles. Não existe mais 9h, 13h nem 19h (exceção: 31/12 sai às 13h e 18h).
+- A tarefa das 21h37 agenda os dois do dia seguinte. A das 12h37 pega o que sobrou.
+- **A tarefa das 06h38 não envia nada.** Só anota os números e confere se os dois do dia estão agendados no Zernio.
+- Windsor (1 envio por dia) é reserva: só se o Zernio falhar duas vezes.
+- Partes 1 e 2: 16h e 20h do mesmo dia.
+
 ## AGENDAR TUDO DE UMA VEZ, SÓ NA COTA GRÁTIS (dono, 30/12/2026, 12h07; vale sobre todo o resto deste arquivo)
 - Assim que os vídeos do dia seguinte ficam prontos, a tarefa das **21h37** agenda **todos** pelo Zernio, com data e hora. A das **12h37** só pega o que sobrou.
 - **Tarefa das 06h38 (Windsor): é reserva.** Se o vídeo das 9h já estiver "agendado" ou "publicado", não envie nada: só confira se está certo. Só envie pelo Windsor se o das 9h ainda estiver "aguardando envio" e não existir em lugar nenhum (canal, Zernio, Windsor).
