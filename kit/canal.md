@@ -1,4 +1,6 @@
-# IDENTIDADE DO CANAL: Conto Maluco
+# IDENTIDADE DO CANAL: Exagerei 3D
+
+**NOVO NOME, escolhido pelo dono em 31/12/2026: Exagerei 3D (@exagerei3d).** Vale daqui pra frente em tudo; "Conto Maluco" é o nome antigo (o canal, os inscritos e a conta no Zernio são os mesmos). Foto, capa e fontes em `kit/perfil/`. A marca d'água já é a foto nova (`kit/ferramentas/marca.png`). Frase do canal: "a história é simples, a gente é que exagera". O dono é quem troca o nome no YouTube Studio; até ele trocar, o link antigo @contomaluco3d continua valendo.
 
 **Nome escolhido pelo dono em 27/12/2026:** Conto Maluco (@contomaluco3d). Onde algum texto ou tarefa disser "Vixe, Que História!" como nome do canal, leia Conto Maluco. O dono achou "Vixelândia" feio: não usar como nome do canal nem falar esse nome nos vídeos; nas histórias de cidade, dizer só "nessa cidade".
 
@@ -84,7 +86,7 @@ Pedido do dono em 28/12, 16h47: o uso do Claude que resta (ele falou em 25%) tem
 - Resumo ao dono: no máximo 3 linhas.
 
 ## O canal
-- **Nome:** Conto Maluco
+- **Nome:** Exagerei 3D
 - **Frase:** Historinhas em 3D todo dia
 - **Promessa:** uma historinha inventada, engraçada e com virada, que dá vontade de ver a próxima.
 - **Tom:** humor primeiro, coração no fim. Nunca tristeza pura.
