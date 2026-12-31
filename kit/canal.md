@@ -10,6 +10,8 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 
 **29/12, 15h40: leia "AS 3 PRISÕES DE VIEWS" em `atencao.md`. Família no centro, nada de pedido nem pergunta falada no fim do vídeo. Títulos dos próximos: "MEU PAI comprou um sofá que não passa na porta" (02/01) e "Quando a SUA MÃE liga a torneira e você tá no banho" (chuveiro, 03/01).**
 
+**VOZ (dono, 31/12/2026, 9h11: "que voz é essa meu amigo? apaga lá e faz com a voz do eleven labs, credo"):** a voz gratuita foi reprovada. Vídeo novo só com voz do ElevenLabs. Sem crédito para o roteiro inteiro, deixe o vídeo sem narração pronta, não agende e avise o dono; não publique com voz gratuita. Isto vale sobre qualquer outra linha.
+
 **O dono pediu os próximos vídeos mais ajeitados (31/12/2026): cumpra `acabamento.md` em todo vídeo novo, a começar pelo de Ano-Novo.**
 
 **Antes de criar qualquer vídeo, leia `relatorios/ATUAL.md`, do agente Analytics (criado pelo dono em 31/12/2026), inclusive no modo economia. As ordens dele valem para todos os agentes. Quem produz não precisa consultar os números de novo.**
