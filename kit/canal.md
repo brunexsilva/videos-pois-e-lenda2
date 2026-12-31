@@ -13,13 +13,13 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 ## DOIS VÍDEOS POR DIA, 16H E 20H (dono, 31/12/2026, 8h02: "cancela os 3 videos por dia, só dois, nos horarios q explodem"). Vale sobre qualquer grade ou texto antigo
 | Dia | 16h | 20h |
 |---|---|---|
-| qui 31 | 13h: Sua mãe gela o refri errado (agendado) | 18h: A sua vó, "só mais um pouquinho" (agendado) |
+| qui 31 | 9h: Sua mãe gela o refri errado (agendado) | 18h: A sua vó, "só mais um pouquinho" (agendado) |
 | sex 01 | Ano-Novo, 14 parentes (roteiro pronto; produzir em 31/12) | O vizinho do som (pronto e agendado) |
 | sáb 02 | MEU PAI comprou um sofá que não passa na porta, parte 1 | o sofá, parte 2 |
 | dom 03 | Quando a SUA MÃE liga a torneira e você tá no banho | SUA MÃE falou: "e se eu for aí e achar?" |
 | seg 04 | Socorro, episódio 2 | SEU PAI na estrada e você pediu pra ir no banheiro |
 | ter 05 | Plano Maluco: o irmão que rouba o carregador | Vida Secreta: o cachorro que descobriu a senha da cama |
-Só em 31/12 os horários são 13h e 18h, porque à noite é a virada. Primeiro resultado a favor da família: "Mãe, ganhei 1 bilhão na Mega" fez 1,9 mil em 13 horas, o melhor dos em 3D.
+Só em 31/12 os horários são 9h e 18h, porque à noite é a virada. Primeiro resultado a favor da família: "Mãe, ganhei 1 bilhão na Mega" fez 1,9 mil em 13 horas, o melhor dos em 3D.
 Ideia de cada um dos novos:
 - **Vó:** cada "não, obrigado" vira mais uma colher; o prato cresce até furar o teto, você come para baixo como elevador, chega no fundo... e lá tem a vó com a sobremesa.
 - **Pai na estrada:** "já já para" aos 5 km, aos 500, atravessando o deserto, a lua; quando enfim para, é só para ele fazer xixi, e vai embora sem você.
