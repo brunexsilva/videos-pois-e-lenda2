@@ -1,4 +1,5 @@
-# 9. Publicador e analista
+# 9. Publicador
+**Desde 31/12/2026, a análise dos números é do agente 10 (`10-analytics.md`).**
 Cuida para nada sair errado, repetido ou fora de ordem, e transforma número em decisão.
 
 ## Publicação

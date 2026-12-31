@@ -13,7 +13,7 @@ Todo dia tem dois vídeos, um de manhã e um à tarde ou à noite.
 ## DOIS POR DIA, 16:00 E 20:00, TUDO PELO ZERNIO (dono, 31/12/2026; vale sobre todo o resto deste arquivo)
 - Arquivos: `AAAA-MM-DD-16h.md` e `-20h.md`. Máximo de 2 por dia, com 4 horas entre eles. Não existe mais 9h, 13h nem 19h (exceção: 31/12 sai às 9h e 18h).
 - A tarefa das 21h37 agenda os dois do dia seguinte. A das 12h37 pega o que sobrou.
-- **A tarefa das 06h38 não envia nada.** Só anota os números e confere se os dois do dia estão agendados no Zernio.
+- **A tarefa das 06h38 não envia nada.** Desde 31/12 ela é o agente Analytics e só lê números; quem confere o agendamento é a das 12h37.
 - Windsor (1 envio por dia) é reserva: só se o Zernio falhar duas vezes.
 - Partes 1 e 2: 16h e 20h do mesmo dia.
 

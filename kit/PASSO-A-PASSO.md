@@ -1,3 +1,5 @@
+**Passo zero: leia `relatorios/ATUAL.md` e cumpra as ordens do Analytics.**
+
 # Como produzir o vídeo do dia
 
 1. Leia `canal.md`, `atencao.md`, `publicados.md` e `agentes/LEIA.md`. **Antes de cada etapa, abra o manual da função em `agentes/` e só siga com a porta de saída cumprida.** Comece pelo Espião (`agentes/00-espiao.md`).

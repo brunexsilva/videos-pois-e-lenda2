@@ -10,6 +10,8 @@ O canal começou como "Pois é Lenda" e quase virou "Pior Que É Verdade". Se o 
 
 **29/12, 15h40: leia "AS 3 PRISÕES DE VIEWS" em `atencao.md`. Família no centro, nada de pedido nem pergunta falada no fim do vídeo. Títulos dos próximos: "MEU PAI comprou um sofá que não passa na porta" (02/01) e "Quando a SUA MÃE liga a torneira e você tá no banho" (chuveiro, 03/01).**
 
+**Antes de criar qualquer vídeo, leia `relatorios/ATUAL.md`, do agente Analytics (criado pelo dono em 31/12/2026), inclusive no modo economia. As ordens dele valem para todos os agentes. Quem produz não precisa consultar os números de novo.**
+
 ## DOIS VÍDEOS POR DIA, 16H E 20H (dono, 31/12/2026, 8h02: "cancela os 3 videos por dia, só dois, nos horarios q explodem"). Vale sobre qualquer grade ou texto antigo
 | Dia | 16h | 20h |
 |---|---|---|

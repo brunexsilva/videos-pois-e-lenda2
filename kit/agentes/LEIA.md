@@ -15,3 +15,5 @@ Dez funções, cumpridas em ordem, uma por vez. Antes de cada etapa, abra o manu
 | 9 | Publicador | texto, fila e registro |
 
 Ordem de desempate quando duas regras brigam: verdade e segurança > regras do dono do canal > clareza > retenção > beleza.
+
+**10. Analytics** (`10-analytics.md`): lê os números todo dia às 6h38 e escreve `relatorios/ATUAL.md`, com ordens para cada agente. Todos leem antes de trabalhar.
