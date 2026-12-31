@@ -45,6 +45,16 @@ def banda(a,b,bpm,seq,modo,mel=None,v=1):
             for j,n in enumerate((c[0]+12,c[2]+12,c[1]+12,c[2]+12)):add(mu,mar(n),t+j*q/4*(1 if j%2==0 else 1.1),.2*v)
             if k%2==0:add(mu,tub(c[0]-12),t,.42*v);add(mu,tum(),t,.3*v)
             else:add(mu,cx(),t,.16*v)
+        if modo=="funk":
+            for j in range(4):
+                st=k*4+j;tt=t+j*q/4;b2=(i//4)%2
+                if st in(0,8,11):add(mu,tum(.42,58),tt,1.05*v)
+                if st in(3,6,12)or(b2 and st==14):add(mu,cx()+.5*np.pad(ru(.09,1500,6000)*np.exp(-t_(.09)*30),(0,len(cx())-len(t_(.09)))),tt,.34*v)
+                if st in(3,6,10,13):add(mu,des(330 if st%2 else 250,150,.13),tt,.34*v)
+                if j%2==0:add(mu,ch(),tt,.1*v)
+                m={0:12,3:12,6:15,10:19,12:17}if not b2 else{0:15,3:15,6:12,10:10,12:12,14:7}
+                if st in m:add(mu,cel(c[0]+m[st]+(12 if c[0]<56 else 0),.35),tt,.24*v)
+            if k in(0,2):add(mu,tub(c[0]-24+(12 if c[0]<53 else 0),.3),t,.55*v)
         i+=1
     if mel:
         t=a
