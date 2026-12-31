@@ -12,4 +12,4 @@ Corta sem pena. O vídeo termina antes de a pessoa querer sair.
 ## Erros de iniciante
 Transição enfeitada. Legenda pulando de lugar. Tela preta no fim. Vinheta.
 
-**Porta de saída:** laudo sem REPROVADO; cada ATENÇÃO corrigida ou explicada; vídeo visto quadro a quadro, um por segundo.
+**Porta de saída:** conferência de `acabamento.md` feita; laudo sem REPROVADO; cada ATENÇÃO corrigida ou explicada; vídeo visto quadro a quadro, um por segundo.

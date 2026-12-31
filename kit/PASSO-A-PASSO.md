@@ -1,4 +1,4 @@
-**Passo zero: leia `relatorios/ATUAL.md` e cumpra as ordens do Analytics.**
+**Passo zero: leia `relatorios/ATUAL.md` e cumpra as ordens do Analytics. Leia também `acabamento.md` antes de desenhar e faça a conferência dele antes de agendar.**
 
 # Como produzir o vídeo do dia
 
