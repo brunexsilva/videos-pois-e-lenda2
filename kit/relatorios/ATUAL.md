@@ -1,57 +1,76 @@
-# Relatório do Analytics, 31/12/2026, 8h15
-Todos os agentes leem isto antes de trabalhar. Relatório detalhado do YouTube até 28/12 (o resto é provisório); contagem pública de 31/12, 5h27.
+# Relatório do Analytics, 01/01/2027, 6h38
+Todos os agentes leem isto antes de trabalhar. Relatório detalhado do YouTube até 29/12 (dias recentes ainda podem mudar); contagem pública de 01/01, perto das 6h40.
 
 ## Resumo
-1. 11 vídeos, 22 inscritos, cerca de 14 mil visualizações, 26 horas assistidas até 28/12.
-2. **Quem assiste é adulto e, na maioria, mulher:** 59% mulheres; 25 a 44 anos somam 57%; 13 a 17 anos, 23%. Brasil 93%, Portugal 6%.
-3. **Perdemos gente em dois pontos:** no primeiro segundo (de 52% a 69% passam direto) e entre 4,5 e 10 segundos. Depois dos 12 s a queda fica lenta.
-4. **Quase ninguém compartilha:** 3 em 8,3 mil visualizações.
-5. Mega, a primeira com "mãe" no título, foi o melhor começo dos 3D: 1,9 mil em 10,5 horas.
+1. 13 vídeos públicos, **34 inscritos** (ontem, 22), 20,2 mil visualizações, 38 horas assistidas até 29/12.
+2. **Saímos da faixa de mil:** Mega chegou a 3.496 e Vó a 3.036 com só 12,6 horas. O recorde antigo era 2.140.
+3. Os dois têm **família no título, exagero que cresce e saíram à noite**. Refri tem "mãe", mas é dica e saiu de manhã: 1.381, igual aos outros da manhã.
+4. **Visita teve a melhor abertura dos 3D (51% ficaram) e perdeu quase metade entre 4 e 10 s.** Campainha 1 foi o contrário: abertura fraca (43%) e o melhor miolo.
+5. **Quase ninguém compartilha:** 3 em 10,9 mil. É o número mais fraco do canal.
 
 ## Vídeos
-| Vídeo | Saiu | Público | Ficaram | Assistido | Curtidas/mil | Inscritos |
+| Vídeo | Saiu | Público | Ficaram | Assistido | Curtidas/mil | Inscritos | Faixa |
+|---|---|---|---|---|---|---|---|
+| Mega | qua 19h | 3.496 | sem dado | sem dado | 7 | sem dado | passou de mil, ainda sobe |
+| Vó | qui 18h | 3.036 | sem dado | sem dado | 8 | sem dado | cedo (12,6 h) |
+| Panetone | qui 16h45 | 2.140 | 46% | 83% | 13 | 1 | mil |
+| Patinhos 1 | dom 19h | 1.623 | 47% | 76% | 7 | 0 | mil |
+| Socorro | seg 19h | 1.431 | 43% | 70% | 19 | 5 | mil |
+| Refri | qui 10h09 | 1.381 | sem dado | sem dado | 16 | sem dado | cedo (20,5 h) |
+| Visita (64 s) | ter 9h | 1.353 | **51%** | 48% | 16 | 2 | mil |
+| Campainha 1 | ter 19h | 1.352 | 43% | 80% | 14 | 4 | mil |
+| Patinhos 2 | seg 9h27 | 1.303 | 47% | 62% | 17 | 2 | mil |
+| Jingle Bells | sex 9h | 1.255 | 38% | 65% | 14 | 1 | mil |
+| Campainha 2 | qua 9h | 1.207 | sem dado | sem dado | 15 | sem dado | mil |
+| Papai Noel | sáb 19h | 626 | 31% | 75% | 14 | 4 | abaixo |
+| Peixe | dom 9h | 15 | não distribuído | | | 0 | |
+
+"Ficaram" = engajadas / visualizações (aproximado). "Inscritos" só conta até 29/12.
+**Mesma idade, perto de 11 h:** Vó 3.036 (12,6 h), Mega 1.897 (10,5 h), Socorro 1.409 (11,7 h), Patinhos 1 1.345 (11,5 h).
+**Mega ganhou 1,6 mil entre 10,5 e 35,6 h.** Os outros 3D quase pararam depois de 12 h. Não julgue vídeo antes de 48 h.
+**Público:** 60% mulheres; 25 a 44 anos, 57%; 13 a 17, 22%. Brasil 89%, Portugal 6,5%. Celular 70%, **TV 23%**, tablet 7%. Shorts 97%, busca 2%. Só 25 visualizações foram de inscritos.
+
+## Onde as pessoas saem (curvas novas; as de Socorro e Patinhos não mudaram)
+| Vídeo | Começo | 4 s | 10 s | Meio | Fim | Maior vazamento |
 |---|---|---|---|---|---|---|
-| Panetone | qui 16h45 | 2.140 | 46% | 83% | 13 | 1 |
-| Mega | qua 19h | 1.897 | sem dado | sem dado | 11 | sem dado |
-| Patinhos 1 | dom 19h | 1.605 | 47% | 76% | 7 | 0 |
-| Socorro | seg 19h | 1.416 | 43% | 70% | 19 | 5 |
-| Campainha 1 | ter 19h | 1.346 | sem dado | sem dado | 14 | sem dado |
-| Visita | ter 9h | 1.336 | sem dado | sem dado | 16 | sem dado |
-| Patinhos 2 | seg 9h27 | 1.283 | 48% | 63% | 16 | 2 |
-| Jingle Bells | sex 9h | 1.255 | 38% | 65% | 14 | 1 |
-| Campainha 2 | qua 9h | 1.205 | sem dado | sem dado | 15 | sem dado |
-| Papai Noel | sáb 19h | 625 | 31% | 76% | 14 | 4 |
-| Peixe | dom 9h | 14 | não distribuído | | | 0 |
+| Visita | 1,26 | 1,16 | **0,67** | 0,40 | 0,29 | 4,5 a 5,5 s |
+| Campainha 1 | 1,59 | 1,21 | **0,88** | 0,69 | 0,59 | 0,5 a 2,5 s |
+| Socorro | 1,46 | 1,18 | 0,83 | 0,61 | 0,44 | 0,5 a 1,5 s |
+| Patinhos 1 | 1,36 | 1,20 | 0,81 | 0,69 | 0,39 | corte final; antes, 4 a 8 s |
+| Patinhos 2 | 1,32 | 1,23 | 0,60 | 0,51 | 0,32 | 4,5 a 7 s |
 
-97% das visualizações vêm da aba Shorts; busca 1,6%; quase nenhuma de inscrito.
-
-## Onde as pessoas saem (curvas reais)
-| Vídeo | Começo | Pior trecho | No meio | Fim |
-|---|---|---|---|---|
-| Patinhos 1 (32 s) | 1,36 | 4,5 a 9 s: 1,18 para 0,84 | 0,70 | 0,55 |
-| Socorro (38 s) | 1,45 | 0,4 a 1,5 s e 4,6 a 10 s: 1,18 para 0,82 | 0,61 | 0,48 |
-| Patinhos 2 (29 s) | 1,32 | 4,6 a 7,5 s: 1,19 para 0,73 | 0,51 | 0,36 |
+- **Visita, 4,5 a 5,5 s:** acaba "hoje já é domingo!" e entra o primo parado segurando o pote por uns 2,5 s ("só veio devolver um pote"). Causa provável: apresentação de personagem no lugar de um problema novo, tudo na mesma sala até os 12 s.
+- **Campainha 1, 0,5 a 2,5 s:** "Nessa cidade, é..." com o mesmo quadro por 1,5 s. Causa provável: duas palavras de preparação antes do "proibido". Depois há cerca de 3 s sem personagem (botão e rua vazia) e mais uma queda aos 5 s. Do meio em diante o mistério segura.
+- **Duração:** as duas foram assistidas por uns 35 s em média, com 64 s e com 38 s. Alongar não rendeu mais tempo (pista, 1 vídeo longo).
 
 ## O que aprendemos
-- **Forte (5 vídeos no mesmo sentido):** o buraco dos 4 aos 12 s aparece em Panetone, Jingle, Patinhos 1 e 2 e Socorro. A abertura prende, e a continuação não entrega algo maior a tempo.
-- **Pista:** família no título (1 vídeo, Mega). Combina com um público de maioria feminina, de 25 a 44 anos. Confirmar com refri e vó.
-- **Pista:** noite e fim de tarde (5 vídeos, média de 1,7 mil, sem o Papai Noel) contra manhã (4 vídeos, média de 1,3 mil, sem o peixe). O tema também mudou, então não dá para separar.
-- **Pista:** Socorro foi o que mais trouxe curtida e inscrito entre os 3D. Personagem com nome e carinho pode fazer a pessoa voltar.
-- **Ainda não dá para dizer:** duração ideal, voz do ElevenLabs contra a gratuita.
+- **Prova (6 vídeos com curva lida):** o buraco dos 4 aos 10 s se repete em Jingle, Patinhos 1 e 2, Socorro, Visita e Panetone. Na Campainha 1 ele é menor.
+- **Pista forte:** família + exagero que cresce + noite (2 vídeos, média de 3,3 mil) contra outros 3D à noite (3, média de 1,5 mil) e 3D de manhã (4, média de 1,3 mil). Tema, formato e horário mudaram juntos: não dá para separar.
+- **Pista:** "mãe" no título sozinha não basta (Refri).
+- **Pista:** abrir com uma ordem ("NUNCA...") segura mais no começo. Visita teve 51%; a Vó também abre assim, falta a curva.
+- **Pista:** parte 2 rende menos que a parte 1: 20% menos nos Patinhos, 11% na Campainha (2 pares, as duas de manhã).
+- **Pista:** os que mais rodam têm menos curtida por mil (Mega 7, Vó 8).
+
+## As ordens de ontem foram cumpridas?
+Nenhum vídeo público foi feito depois delas: Mega, Refri e Vó já estavam escritos. Meta ainda **sem prova**. Conferi pelos quadros os que estão na fila:
+- **Sofá 1:** casa quebrando aos 6 s, mas mesmo quintal até 9 s. **Sofá 2:** casa em cima do sofá aos 5 s. **Torneira:** lava no 1º segundo, neve aos 9 s. Cumprem quase tudo.
+- **E se eu achar:** a mãe parada fala dos 3 aos 5 s; a bagunça só vem aos 6 s. Cumpre em parte.
+- **Ano-Novo** (roteiro anterior): relógio sem personagem de 1 a 2 s e pavê sozinho de 7 a 8 s. Se a curva cair aí, a regra ganha mais uma prova.
 
 ## Ordens
-- **Caçador de pautas:** escreva para um adulto de 25 a 44 anos que vai mandar o vídeo no grupo da família. A mãe pode estar certa no fim. Antes de aprovar, complete: "vou mandar isso para ___ porque ___".
-- **Roteirista:** aos **4 s** algo dá errado de verdade; aos **7 s** vem uma surpresa maior que a abertura. Nenhuma explicação entre 4 e 10 s.
-- **Mundos e animador:** lugar novo ou transformação grande entre 4 e 5 s, e outra entre 7 e 8 s. O quadro 0 precisa se entender sem som.
-- **Montador:** tire tudo o que não faz a história andar até os 12 s. Confira os quadros de 4, 5, 6, 7, 8, 9 e 10 s: nenhum par parecido.
-- **Voz:** português simples, que Portugal também entenda.
-- **Publicador:** 16h e 20h.
-**Meta desta rodada:** a curva aos 10 s acima de 0,95 (hoje, 0,60 a 0,82); ficaram, 55%; 2 compartilhamentos por mil.
+- **Caçador de pautas (MANTIDA, mais precisa):** pelo menos 1 por dia com **parente no título + frase que ele sempre diz + exagero que cresce**. Nada de dica. A Mega e a Vó passaram de 3 mil: pela regra de `canal.md`, o formato se repete em até 2 dias. Sofá (02/01), Torneira e E se eu achar (03/01) já cobrem isso: não troque. Nos próximos roteiros, mude parente, lugar e final. Prova: 3 mil em 48 h.
+- **Caçador e Roteirista (NOVA, compartilhar):** a piada final precisa descrever alguém que todos conhecem ("isso é a minha tia"), sem pedir nada. Prova: 2 compartilhamentos por mil (hoje, 0,3).
+- **Roteirista (MANTIDA, sem prova ainda):** aos 4 s algo dá errado; aos 7 s, surpresa maior. **NOVA:** primeira palavra = ordem ou absurdo; proibido "Nessa cidade", "Hoje" e afins. Personagem novo entra causando problema, nunca sendo apresentado. Prova: ficaram 55%; curva acima de 0,95 aos 10 s (melhor até hoje, 0,88).
+- **Roteirista e Montador:** 35 a 45 s até segunda ordem. Prova: assistido acima de 80%.
+- **Mundos e Animador:** lugar novo ou transformação grande entre 4 e 5 s. Nenhum quadro sem personagem por mais de 1 s, nem pose parada por mais de 1,5 s. Prova: nenhuma queda de 0,10 em 1 s depois dos 3 s.
+- **Capista e Montador:** 23% assistem na TV: confira o quadro 0 e a legenda também de longe. Prova: ficaram 55%.
+- **Voz:** português simples, que Portugal entenda; a primeira palavra até 0,15 s. Prova: ficaram 55%.
+- **Publicador:** mantenha 16h e 20h. Atualize Vó em `publicados.md` (o1_OOUumHYo). O ET é do dono e ainda está privado: não mexa nem conte como vaga. Prova: fila igual ao canal.
 
 ## Próximos testes
-1. Refri e vó (31/12): confirmam ou derrubam "família no título".
-2. Ano-Novo (01/01, sexta 16h): horário mais forte da semana nos estudos.
-3. Sofá, em duas partes: a parte 2 perde para a parte 1 como nos patinhos?
+1. **Hoje, 20h, Vizinho:** exagero à noite **sem** parente no título. Perto de 3 mil, o que puxa é o formato ou a hora; perto de 1,4 mil, é a família. **Hoje, 16h, Ano-Novo:** "parentes" no título. Compare os dois com 12 e 48 h.
+2. **02/01, Sofá 1 e 2:** "MEU PAI" nos dois títulos. A parte 2 perde de novo?
+3. Curvas da Mega e da Vó, esperadas entre 02 e 03/01: o que aconteceu aos 4 e 7 s?
 
 ## Falta
-"Continuaram assistindo" exato e horário do público: só no YouTube Studio. Com um print por semana do dono, isso entra aqui.
+Curvas e "ficaram" de Campainha 2, Mega, Refri e Vó (o YouTube ainda não liberou). "Continuaram assistindo" exato, impressões e horário do público só existem no YouTube Studio.
